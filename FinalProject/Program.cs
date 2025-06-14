@@ -1,4 +1,5 @@
 using FinalProject.DataAccesLayer;
+using FluentValidation;
 using Microsoft.EntityFrameworkCore;
 
 namespace FinalProject
@@ -10,11 +11,13 @@ namespace FinalProject
 			var builder = WebApplication.CreateBuilder(args);
 
 
+			builder.Services.AddDbContext<AppDbContext>(opt =>
+			{
+				opt.UseSqlServer(builder.Configuration.GetConnectionString("MSSQL"));
+			});
+			builder.Services.AddValidatorsFromAssemblyContaining(typeof(Program));
 			// Add services to the container.
 			builder.Services.AddControllersWithViews();
-
-            builder.Services.AddDbContext<AppDbContext>(opt =>
-				opt.UseSqlServer(builder.Configuration.GetConnectionString("MSSQL")));
 
             var app = builder.Build();
 

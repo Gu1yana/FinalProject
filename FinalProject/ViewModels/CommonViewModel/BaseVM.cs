@@ -1,0 +1,7 @@
+﻿namespace FinalProject.ViewModels
+{
+    public class BaseVM
+    {
+        public int Id { get; set; }
+    }
+}
