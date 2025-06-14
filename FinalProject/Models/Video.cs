@@ -1,0 +1,25 @@
+﻿using FinalProject.Models.Common;
+using Microsoft.EntityFrameworkCore.Storage.ValueConversion.Internal;
+using System.Security.Cryptography.Xml;
+
+namespace FinalProject.Models;
+public class Video : BaseEntity
+{
+    public string Title { get; set; } = null!;
+    public string Description { get; set; } = null!;
+    public TimeSpan Duration { get; set; }
+    public DateTime ReleaseDate { get; set; }
+    public DateTime CreatedAt { get; set; }
+    public string VideoUrl { get; set; } = null!;
+    public string? TrailerUrl { get; set; }
+    public bool IsSlider { get; set; }
+    public string ThumbnailImage { get; set; } = null!;
+    public double Rating { get; set; }
+    public string Language { get; set; } = null!;
+    public byte? AgeRestriction { get; set; }
+    public ICollection<WatchList> WatchLists { get; set; } = new List<WatchList>();
+    public ICollection<Comment> Comments { get; set; } = new List<Comment>();
+    public ICollection<VideoActor> VideoActors { get; set; } = new List<VideoActor>();
+    public ICollection<VideoTag> VideoTags { get; set; } = new List<VideoTag>();
+    public ICollection<VideoGenre> VideoGenres { get; set; } = new List<VideoGenre>();
+}

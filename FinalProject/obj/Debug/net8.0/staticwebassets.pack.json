@@ -1,0 +1,1457 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\.vscode\\settings.json",
+      "PackagePath": "staticwebassets\\.vscode\\settings.json"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\css\\all.min.css",
+      "PackagePath": "staticwebassets\\css\\all.min.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\css\\animate.min.css",
+      "PackagePath": "staticwebassets\\css\\animate.min.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\css\\bootstrap.min-old.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap.min-old.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\css\\dark.css",
+      "PackagePath": "staticwebassets\\css\\dark.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\css\\flatpickr.min.css",
+      "PackagePath": "staticwebassets\\css\\flatpickr.min.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\css\\magnific-popup.css",
+      "PackagePath": "staticwebassets\\css\\magnific-popup.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\css\\movies.css",
+      "PackagePath": "staticwebassets\\css\\movies.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\css\\owl.carousel.min.css",
+      "PackagePath": "staticwebassets\\css\\owl.carousel.min.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\css\\remixicon.css",
+      "PackagePath": "staticwebassets\\css\\remixicon.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\css\\responsive.css",
+      "PackagePath": "staticwebassets\\css\\responsive.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\css\\select2-bootstrap4.min.css",
+      "PackagePath": "staticwebassets\\css\\select2-bootstrap4.min.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\css\\select2.min.css",
+      "PackagePath": "staticwebassets\\css\\select2.min.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\css\\spacer.css",
+      "PackagePath": "staticwebassets\\css\\spacer.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\css\\style.css",
+      "PackagePath": "staticwebassets\\css\\style.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\css\\swiper.css",
+      "PackagePath": "staticwebassets\\css\\swiper.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\css\\swiper.min.css",
+      "PackagePath": "staticwebassets\\css\\swiper.min.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\css\\typography-rtl.css",
+      "PackagePath": "staticwebassets\\css\\typography-rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\css\\typography.css",
+      "PackagePath": "staticwebassets\\css\\typography.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\css\\variable.css",
+      "PackagePath": "staticwebassets\\css\\variable.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\css\\video-js.css",
+      "PackagePath": "staticwebassets\\css\\video-js.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\fonts\\Flaticon.eot",
+      "PackagePath": "staticwebassets\\fonts\\Flaticon.eot"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\fonts\\Flaticon.svg",
+      "PackagePath": "staticwebassets\\fonts\\Flaticon.svg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\fonts\\Flaticon.ttf",
+      "PackagePath": "staticwebassets\\fonts\\Flaticon.ttf"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\fonts\\Flaticon.woff",
+      "PackagePath": "staticwebassets\\fonts\\Flaticon.woff"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\fonts\\Flaticon.woff2",
+      "PackagePath": "staticwebassets\\fonts\\Flaticon.woff2"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\fonts\\flexslider-icon.eot",
+      "PackagePath": "staticwebassets\\fonts\\flexslider-icon.eot"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\fonts\\flexslider-icon.svg",
+      "PackagePath": "staticwebassets\\fonts\\flexslider-icon.svg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\fonts\\flexslider-icon.ttf",
+      "PackagePath": "staticwebassets\\fonts\\flexslider-icon.ttf"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\fonts\\flexslider-icon.woff",
+      "PackagePath": "staticwebassets\\fonts\\flexslider-icon.woff"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\fonts\\fontawesome-webfont.eot",
+      "PackagePath": "staticwebassets\\fonts\\fontawesome-webfont.eot"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\fonts\\fontawesome-webfont.svg",
+      "PackagePath": "staticwebassets\\fonts\\fontawesome-webfont.svg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\fonts\\fontawesome-webfont.ttf",
+      "PackagePath": "staticwebassets\\fonts\\fontawesome-webfont.ttf"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\fonts\\fontawesome-webfont.woff",
+      "PackagePath": "staticwebassets\\fonts\\fontawesome-webfont.woff"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\fonts\\fontawesome-webfont.woff2",
+      "PackagePath": "staticwebassets\\fonts\\fontawesome-webfont.woff2"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\fonts\\gilroy\\Gilroy-ExtraBold.woff",
+      "PackagePath": "staticwebassets\\fonts\\gilroy\\Gilroy-ExtraBold.woff"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\fonts\\gilroy\\Gilroy-Light.woff",
+      "PackagePath": "staticwebassets\\fonts\\gilroy\\Gilroy-Light.woff"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\fonts\\helvetica\\Helvetica-Bold.ttf",
+      "PackagePath": "staticwebassets\\fonts\\helvetica\\Helvetica-Bold.ttf"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\fonts\\helvetica\\Helvetica-BoldOblique.ttf",
+      "PackagePath": "staticwebassets\\fonts\\helvetica\\Helvetica-BoldOblique.ttf"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\fonts\\helvetica\\Helvetica-Oblique.ttf",
+      "PackagePath": "staticwebassets\\fonts\\helvetica\\Helvetica-Oblique.ttf"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\fonts\\helvetica\\Helvetica.ttf",
+      "PackagePath": "staticwebassets\\fonts\\helvetica\\Helvetica.ttf"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\fonts\\helvetica\\HelveticaNeueBold.woff",
+      "PackagePath": "staticwebassets\\fonts\\helvetica\\HelveticaNeueBold.woff"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\fonts\\helvetica\\helvetica-compressed-5871d14b6903a.otf",
+      "PackagePath": "staticwebassets\\fonts\\helvetica\\helvetica-compressed-5871d14b6903a.otf"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\fonts\\helvetica\\helvetica-light-587ebe5a59211.ttf",
+      "PackagePath": "staticwebassets\\fonts\\helvetica\\helvetica-light-587ebe5a59211.ttf"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\fonts\\helvetica\\helvetica-rounded-bold-5871d05ead8de.otf",
+      "PackagePath": "staticwebassets\\fonts\\helvetica\\helvetica-rounded-bold-5871d05ead8de.otf"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\fonts\\ionicons.eot",
+      "PackagePath": "staticwebassets\\fonts\\ionicons.eot"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\fonts\\ionicons.svg",
+      "PackagePath": "staticwebassets\\fonts\\ionicons.svg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\fonts\\ionicons.ttf",
+      "PackagePath": "staticwebassets\\fonts\\ionicons.ttf"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\fonts\\ionicons.woff",
+      "PackagePath": "staticwebassets\\fonts\\ionicons.woff"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\fonts\\remixicon.eot",
+      "PackagePath": "staticwebassets\\fonts\\remixicon.eot"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\fonts\\remixicon.svg",
+      "PackagePath": "staticwebassets\\fonts\\remixicon.svg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\fonts\\remixicon.ttf",
+      "PackagePath": "staticwebassets\\fonts\\remixicon.ttf"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\fonts\\remixicon.woff",
+      "PackagePath": "staticwebassets\\fonts\\remixicon.woff"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\fonts\\remixicon.woff2",
+      "PackagePath": "staticwebassets\\fonts\\remixicon.woff2"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\about-us\\01.jpg",
+      "PackagePath": "staticwebassets\\images\\about-us\\01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\about-us\\02.jpg",
+      "PackagePath": "staticwebassets\\images\\about-us\\02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\about-us\\03.jpg",
+      "PackagePath": "staticwebassets\\images\\about-us\\03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\about-us\\04.jpg",
+      "PackagePath": "staticwebassets\\images\\about-us\\04.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\about-us\\05.jpg",
+      "PackagePath": "staticwebassets\\images\\about-us\\05.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\about-us\\06.jpg",
+      "PackagePath": "staticwebassets\\images\\about-us\\06.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\blog\\blog1.jpeg",
+      "PackagePath": "staticwebassets\\images\\blog\\blog1.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\blog\\blog1.jpg",
+      "PackagePath": "staticwebassets\\images\\blog\\blog1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\blog\\blog10.jpeg",
+      "PackagePath": "staticwebassets\\images\\blog\\blog10.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\blog\\blog10.jpg",
+      "PackagePath": "staticwebassets\\images\\blog\\blog10.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\blog\\blog2.jpeg",
+      "PackagePath": "staticwebassets\\images\\blog\\blog2.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\blog\\blog2.jpg",
+      "PackagePath": "staticwebassets\\images\\blog\\blog2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\blog\\blog3.jpeg",
+      "PackagePath": "staticwebassets\\images\\blog\\blog3.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\blog\\blog3.jpg",
+      "PackagePath": "staticwebassets\\images\\blog\\blog3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\blog\\blog4.jpeg",
+      "PackagePath": "staticwebassets\\images\\blog\\blog4.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\blog\\blog4.jpg",
+      "PackagePath": "staticwebassets\\images\\blog\\blog4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\blog\\blog5.jpeg",
+      "PackagePath": "staticwebassets\\images\\blog\\blog5.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\blog\\blog5.jpg",
+      "PackagePath": "staticwebassets\\images\\blog\\blog5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\blog\\blog6.jpeg",
+      "PackagePath": "staticwebassets\\images\\blog\\blog6.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\blog\\blog6.jpg",
+      "PackagePath": "staticwebassets\\images\\blog\\blog6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\blog\\blog7.jpeg",
+      "PackagePath": "staticwebassets\\images\\blog\\blog7.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\blog\\blog7.jpg",
+      "PackagePath": "staticwebassets\\images\\blog\\blog7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\blog\\blog8.jpeg",
+      "PackagePath": "staticwebassets\\images\\blog\\blog8.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\blog\\blog8.jpg",
+      "PackagePath": "staticwebassets\\images\\blog\\blog8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\blog\\blog9.jpeg",
+      "PackagePath": "staticwebassets\\images\\blog\\blog9.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\blog\\blog9.jpg",
+      "PackagePath": "staticwebassets\\images\\blog\\blog9.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\episodes\\01.jpg",
+      "PackagePath": "staticwebassets\\images\\episodes\\01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\episodes\\02.jpg",
+      "PackagePath": "staticwebassets\\images\\episodes\\02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\episodes\\03.jpg",
+      "PackagePath": "staticwebassets\\images\\episodes\\03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\episodes\\04.jpg",
+      "PackagePath": "staticwebassets\\images\\episodes\\04.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\episodes\\05.jpg",
+      "PackagePath": "staticwebassets\\images\\episodes\\05.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\episodes\\06.jpg",
+      "PackagePath": "staticwebassets\\images\\episodes\\06.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\episodes\\07.jpg",
+      "PackagePath": "staticwebassets\\images\\episodes\\07.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\episodes\\08.jpg",
+      "PackagePath": "staticwebassets\\images\\episodes\\08.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\episodes\\09.jpg",
+      "PackagePath": "staticwebassets\\images\\episodes\\09.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\episodes\\10.jpg",
+      "PackagePath": "staticwebassets\\images\\episodes\\10.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\episodes\\old\\01.jpg",
+      "PackagePath": "staticwebassets\\images\\episodes\\old\\01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\episodes\\old\\02.jpg",
+      "PackagePath": "staticwebassets\\images\\episodes\\old\\02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\episodes\\old\\03.jpg",
+      "PackagePath": "staticwebassets\\images\\episodes\\old\\03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\episodes\\old\\04.jpg",
+      "PackagePath": "staticwebassets\\images\\episodes\\old\\04.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\episodes\\old\\05.jpg",
+      "PackagePath": "staticwebassets\\images\\episodes\\old\\05.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\episodes\\old\\06.jpg",
+      "PackagePath": "staticwebassets\\images\\episodes\\old\\06.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\episodes\\old\\07.jpg",
+      "PackagePath": "staticwebassets\\images\\episodes\\old\\07.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\episodes\\old\\08.jpg",
+      "PackagePath": "staticwebassets\\images\\episodes\\old\\08.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\episodes\\old\\09.jpg",
+      "PackagePath": "staticwebassets\\images\\episodes\\old\\09.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\episodes\\old\\10.jpg",
+      "PackagePath": "staticwebassets\\images\\episodes\\old\\10.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\favicon.ico",
+      "PackagePath": "staticwebassets\\images\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\favorite\\01.jpg",
+      "PackagePath": "staticwebassets\\images\\favorite\\01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\favorite\\02.jpg",
+      "PackagePath": "staticwebassets\\images\\favorite\\02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\favorite\\03.jpg",
+      "PackagePath": "staticwebassets\\images\\favorite\\03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\favorite\\04.jpg",
+      "PackagePath": "staticwebassets\\images\\favorite\\04.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\favorite\\04.png",
+      "PackagePath": "staticwebassets\\images\\favorite\\04.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\favorite\\05.jpg",
+      "PackagePath": "staticwebassets\\images\\favorite\\05.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\footer\\01.jpg",
+      "PackagePath": "staticwebassets\\images\\footer\\01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\footer\\02.jpg",
+      "PackagePath": "staticwebassets\\images\\footer\\02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\01.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\02.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\03.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\04.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\04.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\05.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\05.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\06.png",
+      "PackagePath": "staticwebassets\\images\\genre\\06.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\07.png",
+      "PackagePath": "staticwebassets\\images\\genre\\07.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\08.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\08.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\09.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\09.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\10.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\10.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\11.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\11.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\12.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\12.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\13.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\13.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\14.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\14.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\15.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\15.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\16.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\16.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\17.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\17.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\18.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\18.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\19.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\19.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\20.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\20.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\21.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\21.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\22.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\22.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\23.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\23.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\24.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\24.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\25.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\25.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\26.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\26.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\27.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\27.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\28.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\28.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\29.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\29.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\30.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\30.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\31.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\31.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\32.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\32.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\33.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\33.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\34.png",
+      "PackagePath": "staticwebassets\\images\\genre\\34.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\35.png",
+      "PackagePath": "staticwebassets\\images\\genre\\35.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\36.png",
+      "PackagePath": "staticwebassets\\images\\genre\\36.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\37.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\37.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\38.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\38.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\39.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\39.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\40.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\40.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\41.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\41.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\42.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\42.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\43.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\43.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\44.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\44.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\45.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\45.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\46.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\46.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\47.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\47.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\48.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\48.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\49.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\49.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\50.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\50.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\51.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\51.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\52.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\52.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\53.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\53.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\54.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\54.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\55.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\55.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\56.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\56.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\57.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\57.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\genre\\58.jpg",
+      "PackagePath": "staticwebassets\\images\\genre\\58.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\loader.gif",
+      "PackagePath": "staticwebassets\\images\\loader.gif"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\login\\0login.jpg",
+      "PackagePath": "staticwebassets\\images\\login\\0login.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\login\\login.jpg",
+      "PackagePath": "staticwebassets\\images\\login\\login.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\logo-icon.png",
+      "PackagePath": "staticwebassets\\images\\logo-icon.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\logo.png",
+      "PackagePath": "staticwebassets\\images\\logo.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\menu.png",
+      "PackagePath": "staticwebassets\\images\\menu.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\movie-banner\\01.jpg",
+      "PackagePath": "staticwebassets\\images\\movie-banner\\01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\movie-banner\\01.png",
+      "PackagePath": "staticwebassets\\images\\movie-banner\\01.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\movie-banner\\02.jpg",
+      "PackagePath": "staticwebassets\\images\\movie-banner\\02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\movie-banner\\03.jpg",
+      "PackagePath": "staticwebassets\\images\\movie-banner\\03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\movie-banner\\1.jpg",
+      "PackagePath": "staticwebassets\\images\\movie-banner\\1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\movie-banner\\2.jpg",
+      "PackagePath": "staticwebassets\\images\\movie-banner\\2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\movie-banner\\3.jpg",
+      "PackagePath": "staticwebassets\\images\\movie-banner\\3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\movies\\01.jpg",
+      "PackagePath": "staticwebassets\\images\\movies\\01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\movies\\02.jpg",
+      "PackagePath": "staticwebassets\\images\\movies\\02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\movies\\03.jpg",
+      "PackagePath": "staticwebassets\\images\\movies\\03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\movies\\04.jpg",
+      "PackagePath": "staticwebassets\\images\\movies\\04.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\movies\\05.jpg",
+      "PackagePath": "staticwebassets\\images\\movies\\05.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\movies\\06.jpg",
+      "PackagePath": "staticwebassets\\images\\movies\\06.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\movies\\07.jpg",
+      "PackagePath": "staticwebassets\\images\\movies\\07.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\movies\\08.jpg",
+      "PackagePath": "staticwebassets\\images\\movies\\08.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\movies\\09.jpg",
+      "PackagePath": "staticwebassets\\images\\movies\\09.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\movies\\10.jpg",
+      "PackagePath": "staticwebassets\\images\\movies\\10.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\movies\\11.jpg",
+      "PackagePath": "staticwebassets\\images\\movies\\11.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\movies\\12.jpg",
+      "PackagePath": "staticwebassets\\images\\movies\\12.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\movies\\banner1.webp",
+      "PackagePath": "staticwebassets\\images\\movies\\banner1.webp"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\notify\\thumb-1.jpg",
+      "PackagePath": "staticwebassets\\images\\notify\\thumb-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\notify\\thumb-2.jpg",
+      "PackagePath": "staticwebassets\\images\\notify\\thumb-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\notify\\thumb-3.jpg",
+      "PackagePath": "staticwebassets\\images\\notify\\thumb-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\parallax\\P1.png",
+      "PackagePath": "staticwebassets\\images\\parallax\\P1.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\parallax\\p1-2.jpg",
+      "PackagePath": "staticwebassets\\images\\parallax\\p1-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\parallax\\p1.jpg",
+      "PackagePath": "staticwebassets\\images\\parallax\\p1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\parallax\\p1_.jpg",
+      "PackagePath": "staticwebassets\\images\\parallax\\p1_.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\parallax\\p2-back.jpg",
+      "PackagePath": "staticwebassets\\images\\parallax\\p2-back.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\parallax\\p2.jpg",
+      "PackagePath": "staticwebassets\\images\\parallax\\p2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\parallax\\parallax-logo.png",
+      "PackagePath": "staticwebassets\\images\\parallax\\parallax-logo.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\shows-banner\\01.jpg",
+      "PackagePath": "staticwebassets\\images\\shows-banner\\01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\shows-banner\\02.jpg",
+      "PackagePath": "staticwebassets\\images\\shows-banner\\02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\shows-banner\\03.jpg",
+      "PackagePath": "staticwebassets\\images\\shows-banner\\03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\shows-banner\\show-1.jpg",
+      "PackagePath": "staticwebassets\\images\\shows-banner\\show-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\shows-banner\\show-1_.jpg",
+      "PackagePath": "staticwebassets\\images\\shows-banner\\show-1_.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\shows-banner\\show-2.jpg",
+      "PackagePath": "staticwebassets\\images\\shows-banner\\show-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\shows-banner\\show-3.jpg",
+      "PackagePath": "staticwebassets\\images\\shows-banner\\show-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\shows-banner\\show-4.jpg",
+      "PackagePath": "staticwebassets\\images\\shows-banner\\show-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\shows-banner\\single-show.jpg",
+      "PackagePath": "staticwebassets\\images\\shows-banner\\single-show.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\slider\\slider1.jpg",
+      "PackagePath": "staticwebassets\\images\\slider\\slider1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\slider\\slider1_.jpg",
+      "PackagePath": "staticwebassets\\images\\slider\\slider1_.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\slider\\slider2.jpg",
+      "PackagePath": "staticwebassets\\images\\slider\\slider2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\slider\\slider2.png",
+      "PackagePath": "staticwebassets\\images\\slider\\slider2.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\slider\\slider2_.jpg",
+      "PackagePath": "staticwebassets\\images\\slider\\slider2_.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\slider\\slider2__.jpg",
+      "PackagePath": "staticwebassets\\images\\slider\\slider2__.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\slider\\slider3.jpg",
+      "PackagePath": "staticwebassets\\images\\slider\\slider3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\slider\\slider3.png",
+      "PackagePath": "staticwebassets\\images\\slider\\slider3.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\suggested\\01.jpg",
+      "PackagePath": "staticwebassets\\images\\suggested\\01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\suggested\\02.jpg",
+      "PackagePath": "staticwebassets\\images\\suggested\\02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\suggested\\03.jpg",
+      "PackagePath": "staticwebassets\\images\\suggested\\03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\suggested\\04.jpg",
+      "PackagePath": "staticwebassets\\images\\suggested\\04.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\suggested\\05.jpg",
+      "PackagePath": "staticwebassets\\images\\suggested\\05.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tags\\01.jpg",
+      "PackagePath": "staticwebassets\\images\\tags\\01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tags\\02.jpg",
+      "PackagePath": "staticwebassets\\images\\tags\\02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tags\\03.jpg",
+      "PackagePath": "staticwebassets\\images\\tags\\03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tags\\04.jpg",
+      "PackagePath": "staticwebassets\\images\\tags\\04.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tags\\05.jpg",
+      "PackagePath": "staticwebassets\\images\\tags\\05.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tags\\06.jpg",
+      "PackagePath": "staticwebassets\\images\\tags\\06.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tags\\07.jpg",
+      "PackagePath": "staticwebassets\\images\\tags\\07.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tags\\08.jpg",
+      "PackagePath": "staticwebassets\\images\\tags\\08.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tags\\09.jpg",
+      "PackagePath": "staticwebassets\\images\\tags\\09.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tags\\10.jpg",
+      "PackagePath": "staticwebassets\\images\\tags\\10.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tags\\11.jpg",
+      "PackagePath": "staticwebassets\\images\\tags\\11.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tags\\12.jpg",
+      "PackagePath": "staticwebassets\\images\\tags\\12.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tags\\13.jpg",
+      "PackagePath": "staticwebassets\\images\\tags\\13.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tags\\14.jpg",
+      "PackagePath": "staticwebassets\\images\\tags\\14.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tags\\15.jpg",
+      "PackagePath": "staticwebassets\\images\\tags\\15.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tags\\16.jpg",
+      "PackagePath": "staticwebassets\\images\\tags\\16.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tags\\17.jpg",
+      "PackagePath": "staticwebassets\\images\\tags\\17.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\texure.jpg",
+      "PackagePath": "staticwebassets\\images\\texure.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\top-10\\01.jpg",
+      "PackagePath": "staticwebassets\\images\\top-10\\01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\top-10\\02.jpg",
+      "PackagePath": "staticwebassets\\images\\top-10\\02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\top-10\\03.jpg",
+      "PackagePath": "staticwebassets\\images\\top-10\\03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\top-10\\04.jpg",
+      "PackagePath": "staticwebassets\\images\\top-10\\04.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\top-10\\05.jpg",
+      "PackagePath": "staticwebassets\\images\\top-10\\05.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\top-10\\06.jpg",
+      "PackagePath": "staticwebassets\\images\\top-10\\06.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\trending\\01.jpg",
+      "PackagePath": "staticwebassets\\images\\trending\\01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\trending\\02.jpg",
+      "PackagePath": "staticwebassets\\images\\trending\\02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\trending\\03.jpg",
+      "PackagePath": "staticwebassets\\images\\trending\\03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\trending\\04.jpg",
+      "PackagePath": "staticwebassets\\images\\trending\\04.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\trending\\05.jpg",
+      "PackagePath": "staticwebassets\\images\\trending\\05.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\trending\\06.jpg",
+      "PackagePath": "staticwebassets\\images\\trending\\06.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\trending\\07.jpg",
+      "PackagePath": "staticwebassets\\images\\trending\\07.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\trending\\08.jpg",
+      "PackagePath": "staticwebassets\\images\\trending\\08.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\trending\\09.jpg",
+      "PackagePath": "staticwebassets\\images\\trending\\09.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\trending\\10.jpg",
+      "PackagePath": "staticwebassets\\images\\trending\\10.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\trending\\11.jpg",
+      "PackagePath": "staticwebassets\\images\\trending\\11.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\trending\\12.jpg",
+      "PackagePath": "staticwebassets\\images\\trending\\12.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\trending\\13.jpg",
+      "PackagePath": "staticwebassets\\images\\trending\\13.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\trending\\14.jpg",
+      "PackagePath": "staticwebassets\\images\\trending\\14.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\trending\\15.jpg",
+      "PackagePath": "staticwebassets\\images\\trending\\15.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\trending\\15.png",
+      "PackagePath": "staticwebassets\\images\\trending\\15.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\trending\\16.jpg",
+      "PackagePath": "staticwebassets\\images\\trending\\16.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\trending\\trending-label.png",
+      "PackagePath": "staticwebassets\\images\\trending\\trending-label.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tvthrillers\\01.jpg",
+      "PackagePath": "staticwebassets\\images\\tvthrillers\\01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tvthrillers\\02.jpg",
+      "PackagePath": "staticwebassets\\images\\tvthrillers\\02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tvthrillers\\03.jpg",
+      "PackagePath": "staticwebassets\\images\\tvthrillers\\03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tvthrillers\\04.jpg",
+      "PackagePath": "staticwebassets\\images\\tvthrillers\\04.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tvthrillers\\05.jpg",
+      "PackagePath": "staticwebassets\\images\\tvthrillers\\05.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tvthrillers\\06.jpg",
+      "PackagePath": "staticwebassets\\images\\tvthrillers\\06.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tvthrillers\\07.jpg",
+      "PackagePath": "staticwebassets\\images\\tvthrillers\\07.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tvthrillers\\08.jpg",
+      "PackagePath": "staticwebassets\\images\\tvthrillers\\08.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tvthrillers\\09.jpg",
+      "PackagePath": "staticwebassets\\images\\tvthrillers\\09.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tvthrillers\\10.jpg",
+      "PackagePath": "staticwebassets\\images\\tvthrillers\\10.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tvthrillers\\11.jpg",
+      "PackagePath": "staticwebassets\\images\\tvthrillers\\11.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tvthrillers\\12.jpg",
+      "PackagePath": "staticwebassets\\images\\tvthrillers\\12.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tvthrillers\\13.jpg",
+      "PackagePath": "staticwebassets\\images\\tvthrillers\\13.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tvthrillers\\14.jpg",
+      "PackagePath": "staticwebassets\\images\\tvthrillers\\14.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tvthrillers\\15.jpg",
+      "PackagePath": "staticwebassets\\images\\tvthrillers\\15.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tvthrillers\\16.jpg",
+      "PackagePath": "staticwebassets\\images\\tvthrillers\\16.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tvthrillers\\17.jpg",
+      "PackagePath": "staticwebassets\\images\\tvthrillers\\17.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tvthrillers\\18.jpg",
+      "PackagePath": "staticwebassets\\images\\tvthrillers\\18.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\tvthrillers\\19.jpg",
+      "PackagePath": "staticwebassets\\images\\tvthrillers\\19.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\upcoming\\01.jpg",
+      "PackagePath": "staticwebassets\\images\\upcoming\\01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\upcoming\\02.jpg",
+      "PackagePath": "staticwebassets\\images\\upcoming\\02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\upcoming\\03.jpg",
+      "PackagePath": "staticwebassets\\images\\upcoming\\03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\upcoming\\04.jpg",
+      "PackagePath": "staticwebassets\\images\\upcoming\\04.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\upcoming\\05.jpg",
+      "PackagePath": "staticwebassets\\images\\upcoming\\05.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\user\\user.jpg",
+      "PackagePath": "staticwebassets\\images\\user\\user.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\user\\user_.png",
+      "PackagePath": "staticwebassets\\images\\user\\user_.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\video\\01.jpg",
+      "PackagePath": "staticwebassets\\images\\video\\01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\video\\02.jpg",
+      "PackagePath": "staticwebassets\\images\\video\\02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\video\\03.jpg",
+      "PackagePath": "staticwebassets\\images\\video\\03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\video\\04.jpg",
+      "PackagePath": "staticwebassets\\images\\video\\04.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\video\\05.jpg",
+      "PackagePath": "staticwebassets\\images\\video\\05.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\video\\06.jpg",
+      "PackagePath": "staticwebassets\\images\\video\\06.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\video\\07.jpg",
+      "PackagePath": "staticwebassets\\images\\video\\07.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\video\\08.jpg",
+      "PackagePath": "staticwebassets\\images\\video\\08.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\video\\09.jpg",
+      "PackagePath": "staticwebassets\\images\\video\\09.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\video\\10.jpg",
+      "PackagePath": "staticwebassets\\images\\video\\10.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\video\\bg.jpg",
+      "PackagePath": "staticwebassets\\images\\video\\bg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\video\\video-banner\\01.jpg",
+      "PackagePath": "staticwebassets\\images\\video\\video-banner\\01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\video\\video-banner\\02.jpg",
+      "PackagePath": "staticwebassets\\images\\video\\video-banner\\02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\video\\video-banner\\03.jpg",
+      "PackagePath": "staticwebassets\\images\\video\\video-banner\\03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\js\\custom.js",
+      "PackagePath": "staticwebassets\\js\\custom.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\js\\flatpickr.min.js",
+      "PackagePath": "staticwebassets\\js\\flatpickr.min.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\js\\gsap-scripts.js",
+      "PackagePath": "staticwebassets\\js\\gsap-scripts.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\js\\jquery-3.5.1.min.js",
+      "PackagePath": "staticwebassets\\js\\jquery-3.5.1.min.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\js\\jquery.magnific-popup.min.js",
+      "PackagePath": "staticwebassets\\js\\jquery.magnific-popup.min.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\js\\owl.carousel.min.js",
+      "PackagePath": "staticwebassets\\js\\owl.carousel.min.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\js\\popper.min.js",
+      "PackagePath": "staticwebassets\\js\\popper.min.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\js\\rtl.js",
+      "PackagePath": "staticwebassets\\js\\rtl.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\js\\select2.min.js",
+      "PackagePath": "staticwebassets\\js\\select2.min.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\js\\swiper.js",
+      "PackagePath": "staticwebassets\\js\\swiper.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\js\\swiper.min.js",
+      "PackagePath": "staticwebassets\\js\\swiper.min.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\js\\video-player.js",
+      "PackagePath": "staticwebassets\\js\\video-player.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\js\\video.min.js",
+      "PackagePath": "staticwebassets\\js\\video.min.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\plugin\\gsap\\MotionPathPlugin.min.js",
+      "PackagePath": "staticwebassets\\plugin\\gsap\\MotionPathPlugin.min.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\plugin\\gsap\\MotionPathPlugin.min.js.map",
+      "PackagePath": "staticwebassets\\plugin\\gsap\\MotionPathPlugin.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\plugin\\gsap\\ScrollTrigger.min.js",
+      "PackagePath": "staticwebassets\\plugin\\gsap\\ScrollTrigger.min.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\plugin\\gsap\\ScrollTrigger.min.js.map",
+      "PackagePath": "staticwebassets\\plugin\\gsap\\ScrollTrigger.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\plugin\\gsap\\gsap.min.js",
+      "PackagePath": "staticwebassets\\plugin\\gsap\\gsap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\plugin\\gsap\\gsap.min.js.map",
+      "PackagePath": "staticwebassets\\plugin\\gsap\\gsap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\plugin\\videojs-youtube-master\\dist\\Youtube.js",
+      "PackagePath": "staticwebassets\\plugin\\videojs-youtube-master\\dist\\Youtube.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\plugin\\videojs-youtube-master\\dist\\Youtube.min.js",
+      "PackagePath": "staticwebassets\\plugin\\videojs-youtube-master\\dist\\Youtube.min.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\plugin\\videojs-youtube-master\\youtube.js",
+      "PackagePath": "staticwebassets\\plugin\\videojs-youtube-master\\youtube.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\tags.html",
+      "PackagePath": "staticwebassets\\tags.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\tags\\4k-ultra.html",
+      "PackagePath": "staticwebassets\\tags\\4k-ultra.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\tags\\Romance.html",
+      "PackagePath": "staticwebassets\\tags\\Romance.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\tags\\action.html",
+      "PackagePath": "staticwebassets\\tags\\action.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\tags\\adventure.html",
+      "PackagePath": "staticwebassets\\tags\\adventure.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\tags\\animation.html",
+      "PackagePath": "staticwebassets\\tags\\animation.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\tags\\brother-relationship.html",
+      "PackagePath": "staticwebassets\\tags\\brother-relationship.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\tags\\brother.html",
+      "PackagePath": "staticwebassets\\tags\\brother.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\tags\\comedy.html",
+      "PackagePath": "staticwebassets\\tags\\comedy.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\tags\\crime.html",
+      "PackagePath": "staticwebassets\\tags\\crime.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\tags\\drama.html",
+      "PackagePath": "staticwebassets\\tags\\drama.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\tags\\family.html",
+      "PackagePath": "staticwebassets\\tags\\family.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\tags\\fantacy.html",
+      "PackagePath": "staticwebassets\\tags\\fantacy.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\tags\\fantasy.html",
+      "PackagePath": "staticwebassets\\tags\\fantasy.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\tags\\history.html",
+      "PackagePath": "staticwebassets\\tags\\history.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\tags\\horror.html",
+      "PackagePath": "staticwebassets\\tags\\horror.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\tags\\king.html",
+      "PackagePath": "staticwebassets\\tags\\king.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\tags\\kings.html",
+      "PackagePath": "staticwebassets\\tags\\kings.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\tags\\music.html",
+      "PackagePath": "staticwebassets\\tags\\music.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\tags\\mystery.html",
+      "PackagePath": "staticwebassets\\tags\\mystery.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\tags\\mythology.html",
+      "PackagePath": "staticwebassets\\tags\\mythology.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\tags\\premieres.html",
+      "PackagePath": "staticwebassets\\tags\\premieres.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\tags\\recommended.html",
+      "PackagePath": "staticwebassets\\tags\\recommended.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\tags\\thriller.html",
+      "PackagePath": "staticwebassets\\tags\\thriller.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\tags\\vikings.html",
+      "PackagePath": "staticwebassets\\tags\\vikings.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\video.html",
+      "PackagePath": "staticwebassets\\video.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\video\\sample-video.mp4",
+      "PackagePath": "staticwebassets\\video\\sample-video.mp4"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\video\\trailer.mp4",
+      "PackagePath": "staticwebassets\\video\\trailer.mp4"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.FinalProject.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.FinalProject.props",
+      "PackagePath": "build\\FinalProject.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.FinalProject.props",
+      "PackagePath": "buildMultiTargeting\\FinalProject.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.FinalProject.props",
+      "PackagePath": "buildTransitive\\FinalProject.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
