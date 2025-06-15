@@ -1,5 +1,6 @@
 using FinalProject.DataAccesLayer;
 using FluentValidation;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 
 namespace FinalProject
@@ -15,14 +16,34 @@ namespace FinalProject
 			{
 				opt.UseSqlServer(builder.Configuration.GetConnectionString("MSSQL"));
 			});
-			builder.Services.AddValidatorsFromAssemblyContaining(typeof(Program));
+
+            builder.Services.AddIdentity<AppUser, IdentityRole>(x =>
+            {
+                x.User.AllowedUserNameCharacters = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_";
+                x.Password.RequireUppercase = false;
+                x.Password.RequireNonAlphanumeric = false;
+                x.Password.RequiredLength = 8;
+                x.Lockout.DefaultLockoutTimeSpan = TimeSpan.FromMinutes(10);
+            }).AddEntityFrameworkStores<AppDbContext>().AddDefaultTokenProviders();
+
+            builder.Services.AddValidatorsFromAssemblyContaining(typeof(Program));
+
 			// Add services to the container.
 			builder.Services.AddControllersWithViews();
-
+    
             var app = builder.Build();
 
-			// Configure the HTTP request pipeline.
-			if (!app.Environment.IsDevelopment())
+            using (var scope = app.Services.CreateScope())
+            {
+                var userManager = scope.ServiceProvider.GetRequiredService<UserManager<AppUser>>();
+                var roleManager = scope.ServiceProvider.GetRequiredService<RoleManager<IdentityRole>>();
+
+                FinalProject.Services.SeedService
+                    .SeedAsync(userManager, roleManager)
+                    .GetAwaiter().GetResult();
+            }
+            // Configure the HTTP request pipeline.
+            if (!app.Environment.IsDevelopment())
 			{
 				app.UseExceptionHandler("/Home/Error");
 				// The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
@@ -33,6 +54,8 @@ namespace FinalProject
 			app.UseStaticFiles();
 
 			app.UseRouting();
+
+			app.UseAuthentication();
 
 			app.UseAuthorization();
 			app.MapControllerRoute(

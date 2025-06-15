@@ -5,6 +5,1722 @@
       "PackagePath": "staticwebassets\\.vscode\\settings.json"
     },
     {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\.vscode\\settings.json",
+      "PackagePath": "staticwebassets\\assets\\.vscode\\settings.json"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\css\\custom.css",
+      "PackagePath": "staticwebassets\\assets\\css\\custom.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\css\\font.css",
+      "PackagePath": "staticwebassets\\assets\\css\\font.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\css\\style.blue.css",
+      "PackagePath": "staticwebassets\\assets\\css\\style.blue.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\css\\style.default.css",
+      "PackagePath": "staticwebassets\\assets\\css\\style.default.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\css\\style.green.css",
+      "PackagePath": "staticwebassets\\assets\\css\\style.green.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\css\\style.pink.css",
+      "PackagePath": "staticwebassets\\assets\\css\\style.pink.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\css\\style.red.css",
+      "PackagePath": "staticwebassets\\assets\\css\\style.red.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\css\\style.sea.css",
+      "PackagePath": "staticwebassets\\assets\\css\\style.sea.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\css\\style.violet.css",
+      "PackagePath": "staticwebassets\\assets\\css\\style.violet.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\data\\addresses.json",
+      "PackagePath": "staticwebassets\\assets\\data\\addresses.json"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\data\\countries.json",
+      "PackagePath": "staticwebassets\\assets\\data\\countries.json"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\fonts\\dark-dashboard.eot",
+      "PackagePath": "staticwebassets\\assets\\fonts\\dark-dashboard.eot"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\fonts\\dark-dashboard.svg",
+      "PackagePath": "staticwebassets\\assets\\fonts\\dark-dashboard.svg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\fonts\\dark-dashboard.ttf",
+      "PackagePath": "staticwebassets\\assets\\fonts\\dark-dashboard.ttf"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\fonts\\dark-dashboard.woff",
+      "PackagePath": "staticwebassets\\assets\\fonts\\dark-dashboard.woff"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\icons-reference\\fonts\\dark-dashboard.eot",
+      "PackagePath": "staticwebassets\\assets\\icons-reference\\fonts\\dark-dashboard.eot"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\icons-reference\\fonts\\dark-dashboard.svg",
+      "PackagePath": "staticwebassets\\assets\\icons-reference\\fonts\\dark-dashboard.svg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\icons-reference\\fonts\\dark-dashboard.ttf",
+      "PackagePath": "staticwebassets\\assets\\icons-reference\\fonts\\dark-dashboard.ttf"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\icons-reference\\fonts\\dark-dashboard.woff",
+      "PackagePath": "staticwebassets\\assets\\icons-reference\\fonts\\dark-dashboard.woff"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\icons-reference\\icons-reference.html",
+      "PackagePath": "staticwebassets\\assets\\icons-reference\\icons-reference.html"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\icons-reference\\styles.css",
+      "PackagePath": "staticwebassets\\assets\\icons-reference\\styles.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\avatar-0.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\avatar-0.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\avatar-1.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\avatar-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\avatar-10.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\avatar-10.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\avatar-11.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\avatar-11.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\avatar-2.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\avatar-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\avatar-3.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\avatar-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\avatar-4.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\avatar-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\avatar-5.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\avatar-5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\avatar-6.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\avatar-6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\avatar-7.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\avatar-7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\avatar-8.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\avatar-8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\avatar-9.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\avatar-9.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\bg.jpeg",
+      "PackagePath": "staticwebassets\\assets\\img\\bg.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\favicon.ico",
+      "PackagePath": "staticwebassets\\assets\\img\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\AD.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\AD.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\AE.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\AE.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\AF.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\AF.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\AG.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\AG.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\AI.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\AI.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\AL.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\AL.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\AM.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\AM.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\AN.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\AN.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\AO.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\AO.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\AQ.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\AQ.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\AR.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\AR.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\AS.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\AS.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\AT.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\AT.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\AU.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\AU.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\AW.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\AW.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\AX.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\AX.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\AZ.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\AZ.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\BA.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\BA.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\BB.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\BB.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\BD.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\BD.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\BE.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\BE.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\BF.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\BF.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\BG.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\BG.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\BH.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\BH.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\BI.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\BI.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\BJ.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\BJ.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\BL.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\BL.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\BM.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\BM.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\BN.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\BN.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\BO.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\BO.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\BR.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\BR.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\BS.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\BS.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\BT.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\BT.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\BW.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\BW.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\BY.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\BY.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\BZ.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\BZ.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\CA.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\CA.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\CC.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\CC.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\CD.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\CD.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\CF.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\CF.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\CG.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\CG.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\CH.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\CH.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\CI.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\CI.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\CK.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\CK.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\CL.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\CL.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\CM.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\CM.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\CN.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\CN.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\CO.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\CO.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\CR.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\CR.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\CT.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\CT.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\CU.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\CU.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\CV.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\CV.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\CW.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\CW.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\CX.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\CX.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\CY.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\CY.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\CZ.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\CZ.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\DE.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\DE.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\DJ.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\DJ.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\DK.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\DK.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\DM.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\DM.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\DO.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\DO.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\DZ.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\DZ.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\EC.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\EC.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\EE.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\EE.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\EG.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\EG.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\EH.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\EH.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\ER.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\ER.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\ES.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\ES.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\ET.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\ET.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\EU.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\EU.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\FI.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\FI.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\FJ.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\FJ.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\FK.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\FK.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\FM.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\FM.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\FO.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\FO.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\FR.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\FR.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\GA.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\GA.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\GB.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\GB.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\GD.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\GD.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\GE.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\GE.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\GG.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\GG.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\GH.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\GH.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\GI.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\GI.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\GL.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\GL.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\GM.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\GM.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\GN.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\GN.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\GQ.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\GQ.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\GR.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\GR.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\GS.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\GS.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\GT.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\GT.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\GU.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\GU.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\GW.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\GW.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\GY.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\GY.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\HK.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\HK.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\HN.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\HN.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\HR.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\HR.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\HT.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\HT.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\HU.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\HU.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\IC.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\IC.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\ID.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\ID.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\IE.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\IE.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\IL.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\IL.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\IM.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\IM.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\IN.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\IN.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\IQ.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\IQ.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\IR.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\IR.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\IS.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\IS.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\IT.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\IT.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\JE.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\JE.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\JM.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\JM.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\JO.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\JO.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\JP.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\JP.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\KE.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\KE.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\KG.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\KG.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\KH.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\KH.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\KI.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\KI.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\KM.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\KM.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\KN.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\KN.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\KP.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\KP.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\KR.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\KR.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\KW.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\KW.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\KY.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\KY.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\KZ.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\KZ.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\LA.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\LA.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\LB.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\LB.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\LC.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\LC.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\LI.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\LI.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\LK.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\LK.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\LR.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\LR.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\LS.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\LS.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\LT.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\LT.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\LU.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\LU.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\LV.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\LV.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\LY.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\LY.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\MA.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\MA.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\MC.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\MC.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\MD.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\MD.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\ME.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\ME.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\MF.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\MF.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\MG.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\MG.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\MH.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\MH.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\MK.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\MK.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\ML.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\ML.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\MM.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\MM.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\MN.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\MN.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\MO.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\MO.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\MP.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\MP.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\MQ.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\MQ.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\MR.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\MR.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\MS.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\MS.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\MT.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\MT.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\MU.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\MU.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\MV.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\MV.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\MW.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\MW.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\MX.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\MX.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\MY.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\MY.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\MZ.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\MZ.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\NA.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\NA.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\NC.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\NC.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\NE.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\NE.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\NF.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\NF.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\NG.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\NG.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\NI.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\NI.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\NL.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\NL.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\NO.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\NO.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\NP.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\NP.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\NR.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\NR.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\NU.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\NU.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\NZ.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\NZ.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\OM.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\OM.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\PA.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\PA.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\PE.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\PE.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\PF.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\PF.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\PG.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\PG.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\PH.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\PH.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\PK.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\PK.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\PL.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\PL.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\PN.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\PN.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\PR.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\PR.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\PS.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\PS.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\PT.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\PT.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\PW.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\PW.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\PY.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\PY.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\QA.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\QA.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\RE.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\RE.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\RO.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\RO.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\RS.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\RS.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\RU.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\RU.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\RW.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\RW.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\SA.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\SA.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\SB.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\SB.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\SC.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\SC.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\SD.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\SD.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\SE.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\SE.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\SG.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\SG.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\SH.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\SH.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\SI.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\SI.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\SK.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\SK.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\SL.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\SL.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\SM.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\SM.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\SN.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\SN.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\SO.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\SO.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\SR.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\SR.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\SS.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\SS.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\ST.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\ST.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\SV.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\SV.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\SX.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\SX.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\SY.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\SY.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\SZ.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\SZ.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\TC.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\TC.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\TD.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\TD.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\TF.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\TF.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\TG.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\TG.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\TH.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\TH.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\TJ.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\TJ.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\TK.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\TK.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\TL.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\TL.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\TM.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\TM.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\TN.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\TN.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\TO.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\TO.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\TR.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\TR.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\TT.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\TT.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\TV.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\TV.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\TW.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\TW.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\TZ.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\TZ.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\UA.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\UA.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\UG.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\UG.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\US.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\US.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\UY.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\UY.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\UZ.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\UZ.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\VA.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\VA.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\VC.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\VC.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\VE.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\VE.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\VG.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\VG.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\VI.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\VI.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\VN.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\VN.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\VU.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\VU.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\WF.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\WF.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\WS.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\WS.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\YE.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\YE.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\YT.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\YT.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\ZA.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\ZA.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\ZM.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\ZM.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\ZW.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\ZW.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\_abkhazia.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\_abkhazia.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\_basque-country.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\_basque-country.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\_british-antarctic-territory.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\_british-antarctic-territory.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\_commonwealth.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\_commonwealth.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\_england.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\_england.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\_gosquared.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\_gosquared.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\_kosovo.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\_kosovo.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\_mars.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\_mars.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\_nagorno-karabakh.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\_nagorno-karabakh.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\_nato.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\_nato.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\_northern-cyprus.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\_northern-cyprus.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\_olympics.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\_olympics.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\_red-cross.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\_red-cross.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\_scotland.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\_scotland.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\_somaliland.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\_somaliland.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\_south-ossetia.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\_south-ossetia.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\_united-nations.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\_united-nations.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\_unknown.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\_unknown.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\flags\\16\\_wales.png",
+      "PackagePath": "staticwebassets\\assets\\img\\flags\\16\\_wales.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\map-close.png",
+      "PackagePath": "staticwebassets\\assets\\img\\map-close.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\map-marker-blue.png",
+      "PackagePath": "staticwebassets\\assets\\img\\map-marker-blue.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\map-marker-default.png",
+      "PackagePath": "staticwebassets\\assets\\img\\map-marker-default.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\map-marker-green.png",
+      "PackagePath": "staticwebassets\\assets\\img\\map-marker-green.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\map-marker-pink.png",
+      "PackagePath": "staticwebassets\\assets\\img\\map-marker-pink.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\map-marker-red.png",
+      "PackagePath": "staticwebassets\\assets\\img\\map-marker-red.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\map-marker-sea.png",
+      "PackagePath": "staticwebassets\\assets\\img\\map-marker-sea.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\map-marker-violet.png",
+      "PackagePath": "staticwebassets\\assets\\img\\map-marker-violet.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\map-marker.png",
+      "PackagePath": "staticwebassets\\assets\\img\\map-marker.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\mockup1.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\mockup1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\mockup2.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\mockup2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\mockup3.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\mockup3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\mockup4.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\mockup4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\mockup5.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\mockup5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\mockup6.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\mockup6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\mockup7.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\mockup7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\multiselect-switch.png",
+      "PackagePath": "staticwebassets\\assets\\img\\multiselect-switch.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\photos\\paul-morris-116514-unsplash.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\photos\\paul-morris-116514-unsplash.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\img\\template-mac.png",
+      "PackagePath": "staticwebassets\\assets\\img\\template-mac.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\js\\charts-custom.js",
+      "PackagePath": "staticwebassets\\assets\\js\\charts-custom.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\js\\charts-home.js",
+      "PackagePath": "staticwebassets\\assets\\js\\charts-home.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\js\\front.js",
+      "PackagePath": "staticwebassets\\assets\\js\\front.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\bootstrap\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\bootstrap\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\chart.js\\Chart.bundle.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\chart.js\\Chart.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\chart.js\\Chart.bundle.min.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\chart.js\\Chart.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\chart.js\\Chart.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\chart.js\\Chart.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\chart.js\\Chart.min.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\chart.js\\Chart.min.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\font-awesome\\HELP-US-OUT.txt",
+      "PackagePath": "staticwebassets\\assets\\vendor\\font-awesome\\HELP-US-OUT.txt"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\font-awesome\\css\\font-awesome.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\font-awesome\\css\\font-awesome.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\font-awesome\\css\\font-awesome.min.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\font-awesome\\css\\font-awesome.min.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\font-awesome\\fonts\\FontAwesome.otf",
+      "PackagePath": "staticwebassets\\assets\\vendor\\font-awesome\\fonts\\FontAwesome.otf"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\font-awesome\\fonts\\fontawesome-webfont.eot",
+      "PackagePath": "staticwebassets\\assets\\vendor\\font-awesome\\fonts\\fontawesome-webfont.eot"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\font-awesome\\fonts\\fontawesome-webfont.svg",
+      "PackagePath": "staticwebassets\\assets\\vendor\\font-awesome\\fonts\\fontawesome-webfont.svg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\font-awesome\\fonts\\fontawesome-webfont.ttf",
+      "PackagePath": "staticwebassets\\assets\\vendor\\font-awesome\\fonts\\fontawesome-webfont.ttf"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\font-awesome\\fonts\\fontawesome-webfont.woff",
+      "PackagePath": "staticwebassets\\assets\\vendor\\font-awesome\\fonts\\fontawesome-webfont.woff"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\font-awesome\\fonts\\fontawesome-webfont.woff2",
+      "PackagePath": "staticwebassets\\assets\\vendor\\font-awesome\\fonts\\fontawesome-webfont.woff2"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\additional-methods.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_ar.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_ar.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_az.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_az.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_bg.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_bg.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_bn_BD.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_bn_BD.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_ca.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_ca.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_cs.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_cs.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_da.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_da.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_de.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_de.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_el.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_el.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_es.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_es.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_es_AR.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_es_AR.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_es_PE.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_es_PE.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_et.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_et.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_eu.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_eu.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_fa.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_fa.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_fi.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_fi.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_fr.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_fr.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_ge.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_ge.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_gl.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_gl.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_he.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_he.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_hr.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_hr.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_hu.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_hu.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_hy_AM.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_hy_AM.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_id.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_id.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_is.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_is.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_it.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_it.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_ja.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_ja.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_ka.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_ka.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_kk.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_kk.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_ko.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_ko.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_lt.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_lt.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_lv.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_lv.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_mk.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_mk.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_my.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_my.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_nl.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_nl.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_no.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_no.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_pl.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_pl.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_pt_BR.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_pt_BR.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_pt_PT.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_pt_PT.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_ro.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_ro.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_ru.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_ru.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_sd.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_sd.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_si.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_si.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_sk.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_sk.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_sl.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_sl.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_sr.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_sr.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_sr_lat.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_sr_lat.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_sv.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_sv.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_th.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_th.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_tj.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_tj.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_tr.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_tr.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_uk.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_uk.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_ur.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_ur.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_vi.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_vi.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_zh.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_zh.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\messages_zh_TW.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\messages_zh_TW.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\methods_de.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\methods_de.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\methods_es_CL.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\methods_es_CL.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\methods_fi.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\methods_fi.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\methods_nl.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\methods_nl.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery-validation\\localization\\methods_pt.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery-validation\\localization\\methods_pt.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery.cookie\\MIT-LICENSE.txt",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery.cookie\\MIT-LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery.cookie\\component.json",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery.cookie\\component.json"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery.cookie\\cookie.jquery.json",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery.cookie\\cookie.jquery.json"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery.cookie\\jquery.cookie.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery.cookie\\jquery.cookie.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery\\core.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery\\core.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery\\jquery.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery\\jquery.min.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery\\jquery.slim.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery\\jquery.slim.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\jquery\\jquery.slim.min.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\jquery\\jquery.slim.min.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\popper.js\\esm\\popper-utils.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\popper.js\\esm\\popper-utils.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\popper.js\\esm\\popper-utils.min.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\popper.js\\esm\\popper-utils.min.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\popper.js\\esm\\popper.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\popper.js\\esm\\popper.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\popper.js\\esm\\popper.min.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\popper.js\\esm\\popper.min.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\popper.js\\popper-utils.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\popper.js\\popper-utils.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\popper.js\\popper-utils.min.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\popper.js\\popper-utils.min.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\popper.js\\popper.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\popper.js\\popper.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\popper.js\\popper.min.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\popper.js\\popper.min.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\popper.js\\umd\\popper-utils.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\popper.js\\umd\\popper-utils.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\popper.js\\umd\\popper-utils.min.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\popper.js\\umd\\popper-utils.min.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\popper.js\\umd\\popper.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\popper.js\\umd\\popper.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\popper.js\\umd\\popper.min.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\popper.js\\umd\\popper.min.js"
+    },
+    {
       "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\css\\all.min.css",
       "PackagePath": "staticwebassets\\css\\all.min.css"
     },

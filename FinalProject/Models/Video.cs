@@ -15,6 +15,7 @@ public class Video : BaseEntity
     public bool IsSlider { get; set; }
     public string ThumbnailImage { get; set; } = null!;
     public double Rating { get; set; }
+    public int ViewCount { get; set; } = 0;
     public string Language { get; set; } = null!;
     public byte? AgeRestriction { get; set; }
     public ICollection<WatchList> WatchLists { get; set; } = new List<WatchList>();

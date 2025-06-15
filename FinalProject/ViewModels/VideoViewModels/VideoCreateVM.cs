@@ -6,10 +6,9 @@
         public string Description { get; set; } = null!;
         public IFormFile VideoFile { get; set; } = null!;
         public IFormFile TrailerFile { get; set; } = null!;
-        public TimeSpan Duraion { get; set; }
-        public DateTime ReleaseDate { get; set; }
+        public TimeSpan Duration { get; set; }
+        public DateTime ReleaseDate { get; set; } 
         public IFormFile ThumbnailImage { get; set; } = null!;
-        public double Rating { get; set; }
         public string Language { get; set; } = null!;
         public byte? AgeRestriction { get; set; }
         public bool IsSlider { get; set; }

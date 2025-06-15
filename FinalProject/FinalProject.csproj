@@ -8,6 +8,7 @@
 
   <ItemGroup>
     <Content Include="wwwroot\.vscode\settings.json" />
+    <Content Include="wwwroot\assets\.vscode\settings.json" />
   </ItemGroup>
 
   <ItemGroup>
@@ -21,6 +22,13 @@
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
     <PackageReference Include="Microsoft.VisualStudio.Web.CodeGeneration.Design" Version="8.0.7" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Helpers\" />
+    <Folder Include="Validators\CommentValidators\" />
+    <Folder Include="wwwroot\assets\vendor\font-awesome\less\" />
+    <Folder Include="wwwroot\assets\vendor\font-awesome\scss\" />
   </ItemGroup>
 
 </Project>
