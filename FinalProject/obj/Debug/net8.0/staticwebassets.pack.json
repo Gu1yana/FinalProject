@@ -5,6 +5,10 @@
       "PackagePath": "staticwebassets\\.vscode\\settings.json"
     },
     {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\accountImg\\background.jpg",
+      "PackagePath": "staticwebassets\\accountImg\\background.jpg"
+    },
+    {
       "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\.vscode\\settings.json",
       "PackagePath": "staticwebassets\\assets\\.vscode\\settings.json"
     },
@@ -1719,6 +1723,10 @@
     {
       "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\vendor\\popper.js\\umd\\popper.min.js",
       "PackagePath": "staticwebassets\\assets\\vendor\\popper.js\\umd\\popper.min.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\css\\account.css",
+      "PackagePath": "staticwebassets\\css\\account.css"
     },
     {
       "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\css\\all.min.css",

@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "6qWVad3FY0Tu+36+t0Rqxw9HvsG1s+epxJ1TgiK8fKo=",
+  "Hash": "PBBn23nFHplA+29FNZzQo9rCRtZ2xGLQoprsU0wa0cc=",
   "Source": "FinalProject",
   "BasePath": "_content/FinalProject",
   "Mode": "Default",
@@ -34,6 +34,25 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\.vscode\\settings.json"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\accountImg\\background.jpg",
+      "SourceId": "FinalProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\",
+      "BasePath": "_content/FinalProject",
+      "RelativePath": "accountImg/background.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\accountImg\\background.jpg"
     },
     {
       "Identity": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\assets\\.vscode\\settings.json",
@@ -8185,6 +8204,25 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\assets\\vendor\\popper.js\\umd\\popper-utils.min.js"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\css\\account.css",
+      "SourceId": "FinalProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\",
+      "BasePath": "_content/FinalProject",
+      "RelativePath": "css/account.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\account.css"
     },
     {
       "Identity": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\css\\all.min.css",

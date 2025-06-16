@@ -31,7 +31,7 @@
                     <div class="sign-user_card ">
                         <div class="sign-in-page-data">
                             <div class="sign-in-from w-100 m-auto">
-                                <form class="" method="post">
+                                <form class="" method="post" asp-action="Register">
                                     <div asp-validation-summary="ModelOnly" class="text-danger"></div>
                                     <div class="row">
                                         
@@ -43,12 +43,18 @@
 
                                             </div>
                                         </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label>User Name</label>
+                                            <input class="form-control mb-0" asp-for="Username" placeholder="User Name">
+                                            <span class="text-danger" asp-validation-for="Username"></span>
+                                        </div>
+                                    </div>
                                         <div class="col-md-6">
                                             <div class="form-group">
                                                 <label>First Name</label>
                                                 <input class="form-control mb-0" asp-for=FirstName placeholder="First Name" >
                                             <span class="text-danger" asp-validation-for="FirstName"></span>
-
                                             </div>
                                         </div>
                                         <div class="col-md-6">
@@ -80,7 +86,7 @@
                                         </div>
 
                                     </div>
-                                    <div class="custom-control custom-radio mt-2">
+                                   @*  <div class="custom-control custom-radio mt-2">
                                         <input type="radio" id="customRadio1" name="customRadio" class="custom-control-input">
                                         <label class="custom-control-label" for="customRadio1">
                                             Premium-$39 / 3 Months
@@ -95,7 +101,7 @@
                                         <input type="radio" id="customRadio3" name="customRadio" class="custom-control-input">
                                         <label class="custom-control-label" for="customRadio3">Free-Free</label>
                                     </div>
-
+ *@
                                     <button type="submit" class="btn btn-hover my-2">Sign Up</button>
 
                                 </form>

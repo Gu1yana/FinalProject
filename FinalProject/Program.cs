@@ -1,5 +1,7 @@
 using FinalProject.DataAccesLayer;
+using FinalProject.Validators;
 using FluentValidation;
+using FluentValidation.AspNetCore;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 
@@ -22,6 +24,7 @@ namespace FinalProject
                 x.User.AllowedUserNameCharacters = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_";
                 x.Password.RequireUppercase = false;
                 x.Password.RequireNonAlphanumeric = false;
+				x.User.RequireUniqueEmail = true;
                 x.Password.RequiredLength = 8;
                 x.Lockout.DefaultLockoutTimeSpan = TimeSpan.FromMinutes(10);
             }).AddEntityFrameworkStores<AppDbContext>().AddDefaultTokenProviders();
@@ -29,7 +32,7 @@ namespace FinalProject
             builder.Services.AddValidatorsFromAssemblyContaining(typeof(Program));
 
 			// Add services to the container.
-			builder.Services.AddControllersWithViews();
+			builder.Services.AddControllersWithViews().AddFluentValidation(config =>{ config.RegisterValidatorsFromAssemblyContaining<RegisterValidator>(); });
     
             var app = builder.Build();
 

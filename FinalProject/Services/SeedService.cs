@@ -14,12 +14,13 @@ namespace FinalProject.Services
                 await roleManager.CreateAsync(new IdentityRole("User"));
 
             var adminEmail = "gulyanachalilova@gmail.com";
+            var adminUserName = "Gu1yana";
             var adminUser = await userManager.FindByEmailAsync(adminEmail);
             if (adminUser is null)
             {
                 AppUser user = new()
                 {
-                    UserName = "Gu1yanaKhalil",
+                    UserName = adminUserName,
                     Email = adminEmail,
                     EmailConfirmed = true,
                 };
