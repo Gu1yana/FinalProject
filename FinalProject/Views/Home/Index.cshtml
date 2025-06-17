@@ -1,6 +1,10 @@
-﻿  <section id="home-banner-slider" class="iq-main-slider p-0 iq-rtl-direction swiper banner-home-swiper overflow-hidden" data-swiper="home-banner-slider">
+﻿@using FinalProject.Localizers
+@inject HomeLocalizer _localizer
+
+  <section id="home-banner-slider" class="iq-main-slider p-0 iq-rtl-direction swiper banner-home-swiper overflow-hidden" data-swiper="home-banner-slider">
          <div  class="slider m-0 p-0 swiper-wrapper home-slider">
-            <div class="swiper-slide  slide swiper-bg s-bg-1">
+
+        <div class="swiper-slide  slide swiper-bg s-bg-1" style="background-image: url(../images/movies/banner1.webp)">
                <div class="container-fluid position-relative h-100">
                   <div class="slider-inner h-100">
                      <div class="row align-items-center  iq-ltr-direction h-100 ">
@@ -79,170 +83,7 @@
                   </div>
                </div>
             </div>
-            <div class="swiper-slide slide swiper-bg s-bg-2">
-               <div class="container-fluid position-relative h-100">
-                  <div class="slider-inner h-100">
-                     <div class="row align-items-center  h-100 iq-ltr-direction">
-                        <div class="col-lg-7  col-md-12">
-                           <a href="javascript:void(0);">
-                              <div class="channel-logo" data-iq-gsap="onStart" data-iq-position-x="-150" data-iq-position-y="0" data-iq-duration="1" data-iq-delay=".4">
-                                 <img src="~/images/logo.png" class="c-logo" alt="streamit" loading="lazy"/>
-                              </div>
-                           </a>
-                           <h1 class="slider-text big-title title text-uppercase" data-iq-gsap="onStart" data-iq-position-x="-150" data-iq-position-y="0" data-iq-duration="1" data-iq-delay=".4">Sand Dust
-                           </h1>
-                           <div class="d-flex flex-wrap align-items-center r-mb-23"
-                              data-iq-gsap="onStart" data-iq-position-x="-150" data-iq-position-y="0" data-iq-duration="1" data-iq-delay=".4" style="opacity: 1;">
-                              <div class="slider-ratting d-flex align-items-center mr-4 mt-2 mt-md-3">
-                                 <ul
-                                    class="ratting-start p-0 m-0 list-inline text-primary d-flex align-items-center justify-content-left">
-                                    <li>
-                                       <i class="fa fa-star" aria-hidden="true"></i>
-                                    </li>
-                                    <li>
-                                       <i class="fa fa-star" aria-hidden="true"></i>
-                                    </li>
-                                    <li>
-                                       <i class="fa fa-star" aria-hidden="true"></i>
-                                    </li>
-                                    <li>
-                                       <i class="fa fa-star" aria-hidden="true"></i>
-                                    </li>
-                                    <li>
-                                       <i class="fa fa-star-half" aria-hidden="true"></i>
-                                    </li>
-                                 </ul>
-                                 <span class="text-white ml-2">4.7(lmdb)</span>
-                              </div>
-                              <div class="d-flex align-items-center mt-2 mt-md-3">
-                                 <span class="badge badge-secondary p-2">16+</span>
-                                 <span class="ml-3">2hrs : 40mins</span>
-                              </div>
-                           </div>
-                           <p data-iq-gsap="onStart" data-iq-position-x="0" data-iq-position-y="150" data-iq-duration="1" data-iq-delay=".5">
-                              Sand and dust storms (SDS), also known as sirocco, haboob, yellow dust, white storms, and the harmattan, are a natural phenomenon linked with land and water management and climate change.										
-                           </p>
-                           <div class="trending-list" data-wp_object-in="fadeInUp" data-delay-in="1.2">
-                              <div class="text-primary title starring">
-                                 Starring: <span class="text-body"><a href="cast-karen-gilchrist.html">Karen Gilchrist,</a>
-                                 <a href="#"> James Earl Jones</a>
-                                 </span>
-                              </div>
-                              <div class="text-primary title genres">
-                                 Genres: <span class="text-body"><a href="category-action.html">Action</a></span>
-                              </div>
-                              <div class="text-primary title tag">
-                                 Tag: <span class="text-body"><a href="~/tags/action.html">Action</a><a
-                                    href="~/tags/adventure.html">Adventure,</a> <a href="~/tags/horror.html">
-                                 Horror
-                                 </a> </span>
-                              </div>
-                           </div>
-                           <div class="d-flex align-items-center r-mb-23" data-iq-gsap="onStart" data-iq-position-x="0" data-iq-position-y="150" data-iq-duration="1" data-iq-delay=".6">
-                              <a href="movie-details.html" class="btn btn-hover iq-button"><i class="fa fa-play mr-2"
-                                 aria-hidden="true"></i>Play Now</a>
-                           </div>
-                        </div>
-                        <div class=" col-lg-5 col-md-12 trailor-video iq-slider d-none d-lg-block">
-                           <a href="~/video/trailer.mp4" class="video-open playbtn" tabindex="0">
-                              <svg version="1.1" xmlns="http://www.w3.org/2000/svg"
-                                 xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="80px" height="80px"
-                                 viewBox="0 0 213.7 213.7" enable-background="new 0 0 213.7 213.7" xml:space="preserve">
-                                 <polygon class="triangle" fill="none" stroke-width="7" stroke-linecap="round"
-                                    stroke-linejoin="round" stroke-miterlimit="10"
-                                    points="73.5,62.5 148.5,105.8 73.5,149.1 "></polygon>
-                                 <circle class="circle" fill="none" stroke-width="7" stroke-linecap="round"
-                                    stroke-linejoin="round" stroke-miterlimit="10" cx="106.8" cy="106.8" r="103.3">
-                                 </circle>
-                              </svg>
-                              <span class="w-trailor">Watch Trailer</span>
-                           </a>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-            </div>
-            <div class="swiper-slide slide swiper-bg s-bg-3">
-               <div class="container-fluid position-relative h-100">
-                  <div class="slider-inner h-100">
-                     <div class="row align-items-center  h-100 iq-ltr-direction">
-                        <div class="col-lg-7  col-md-12">
-                           <a href="javascript:void(0);">
-                              <div class="channel-logo" data-iq-gsap="onStart" data-iq-position-x="-150" data-iq-position-y="0" data-iq-duration="1" data-iq-delay=".4">
-                                 <img src="~/images/logo.png" class="c-logo" alt="streamit" loading="lazy">
-                              </div>
-                           </a>
-                           <h1 class="slider-text big-title title text-uppercase" data-iq-gsap="onStart" data-iq-position-x="-150" data-iq-position-y="0" data-iq-duration="1" data-iq-delay=".4">Shadow
-                           </h1>
-                           <div class="d-flex flex-wrap align-items-center r-mb-23"
-                              data-iq-gsap="onStart" data-iq-position-x="-150" data-iq-position-y="0" data-iq-duration="1" data-iq-delay=".4" style="opacity: 1;">
-                              <div class="slider-ratting d-flex align-items-center mr-4 mt-2 mt-md-3">
-                                 <ul
-                                    class="ratting-start p-0 m-0 list-inline text-primary d-flex align-items-center justify-content-left">
-                                    <li>
-                                       <i class="fa fa-star" aria-hidden="true"></i>
-                                    </li>
-                                    <li>
-                                       <i class="fa fa-star" aria-hidden="true"></i>
-                                    </li>
-                                    <li>
-                                       <i class="fa fa-star" aria-hidden="true"></i>
-                                    </li>
-                                    <li>
-                                       <i class="fa fa-star" aria-hidden="true"></i>
-                                    </li>
-                                    <li>
-                                       <i class="fa fa-star-half" aria-hidden="true"></i>
-                                    </li>
-                                 </ul>
-                                 <span class="text-white ml-2">4.9(lmdb)</span>
-                              </div>
-                              <div class="d-flex align-items-center mt-2 mt-md-3">
-                                 <span class="badge badge-secondary p-2">NC-17</span>
-                                 <span class="ml-3">1hrs : 58mins</span>
-                              </div>
-                           </div>
-                           <p data-iq-gsap="onStart" data-iq-position-x="0" data-iq-position-y="150" data-iq-duration="1" data-iq-delay=".5">
-                              A shadow is a dark (real image) area where light from a light source is blocked by an opaque object. It occupies all of the three-dimensional volume behind an object with light in front of it. A shadow is a dark (real image) area where light from a light source is blocked by an opaque object.										
-                           </p>
-                           <div class="trending-list" data-wp_object-in="fadeInUp" data-delay-in="1.2">
-                              <div class="text-primary title starring">
-                                 Starring: <span class="text-body"><a href="cast-karen-gilchrist.html">Karen Gilchrist, </a>
-                                 James Earl Jones</span>
-                              </div>
-                              <div class="text-primary title genres">
-                                 Genres: <span class="text-body"><a href="category-action.html">Action</a></span>
-                              </div>
-                              <div class="text-primary title tag">
-                                 Tag: <span class="text-body"><a href="~/tags/action.html">Action,</a>
-                                 <a href="~/tags/adventure.html">Adventure, </a>
-                                 <a href="~/tags/horror.html">Horror </a></span>
-                              </div>
-                           </div>
-                           <div class="d-flex align-items-center r-mb-23" data-iq-gsap="onStart" data-iq-position-x="0" data-iq-position-y="150" data-iq-duration="1" data-iq-delay=".5">
-                              <a href="movie-details.html" class="btn btn-hover iq-button"><i class="fa fa-play mr-2"
-                                 aria-hidden="true"></i>Play Now</a>
-                           </div>
-                        </div>
-                        <div class=" col-lg-5 col-md-12 trailor-video iq-slider d-none d-lg-block">
-                           <a href="~/video/trailer.mp4" class="video-open playbtn" tabindex="0">
-                              <svg version="1.1" xmlns="http://www.w3.org/2000/svg"
-                                 xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="80px" height="80px"
-                                 viewBox="0 0 213.7 213.7" enable-background="new 0 0 213.7 213.7" xml:space="preserve">
-                                 <polygon class="triangle" fill="none" stroke-width="7" stroke-linecap="round"
-                                    stroke-linejoin="round" stroke-miterlimit="10"
-                                    points="73.5,62.5 148.5,105.8 73.5,149.1 "></polygon>
-                                 <circle class="circle" fill="none" stroke-width="7" stroke-linecap="round"
-                                    stroke-linejoin="round" stroke-miterlimit="10" cx="106.8" cy="106.8" r="103.3">
-                                 </circle>
-                              </svg>
-                              <span class="w-trailor">Watch Trailer</span>
-                           </a>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-            </div>
+
          </div>
          <div class="swiper-banner-button-prev swiper-nav" id="home-banner-slider-prev">
             <i class="ri-arrow-left-s-line arrow-icon"></i>
@@ -266,7 +107,7 @@
                <div class="row">
                   <div class="col-sm-12 overflow-hidden">
                      <div class="d-flex align-items-center justify-content-between">
-                        <h4 class="main-title">Latest Movies</h4>
+                        <h4 class="main-title">@_localizer.GetValue("Home")</h4>
                         <a href="view-all.html" class="text-primary iq-view-all">View All</a>
                      </div>
                   </div>

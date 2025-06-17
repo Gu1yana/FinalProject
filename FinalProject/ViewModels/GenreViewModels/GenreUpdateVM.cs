@@ -2,7 +2,6 @@
 {
     public class GenreUpdateVM:BaseVM
     {
-
-
+        public string? Name { get; set; }
     }
 }

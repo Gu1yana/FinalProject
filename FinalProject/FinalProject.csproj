@@ -8,7 +8,6 @@
 
   <ItemGroup>
     <Content Include="wwwroot\.vscode\settings.json" />
-    <Content Include="wwwroot\assets\.vscode\settings.json" />
   </ItemGroup>
 
   <ItemGroup>
@@ -27,8 +26,6 @@
   <ItemGroup>
     <Folder Include="Helpers\" />
     <Folder Include="Validators\CommentValidators\" />
-    <Folder Include="wwwroot\assets\vendor\font-awesome\less\" />
-    <Folder Include="wwwroot\assets\vendor\font-awesome\scss\" />
   </ItemGroup>
 
 </Project>

@@ -8,7 +8,7 @@
         public IFormFile TrailerFile { get; set; } = null!;
         public TimeSpan Duration { get; set; }
         public DateTime ReleaseDate { get; set; } 
-        public IFormFile ThumbnailImage { get; set; } = null!;
+        public IFormFile ThumbnailImageFile { get; set; } = null!;
         public string Language { get; set; } = null!;
         public byte? AgeRestriction { get; set; }
         public bool IsSlider { get; set; }

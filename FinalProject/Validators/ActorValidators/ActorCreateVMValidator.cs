@@ -14,6 +14,5 @@ namespace FinalProject.Validators
                 .Must(file => file.Length <= 2 * 1024 * 1024)
                 .WithMessage("Image size must not exceed 2MB.");
         }
-
     }
 }

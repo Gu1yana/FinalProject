@@ -267,3 +267,14 @@ C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\FluentValidation.Asp
 C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\FluentValidation.DependencyInjectionExtensions.dll
 C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\FinalProject.MvcApplicationPartsAssemblyInfo.cs
 C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\FinalProject.sourcelink.json
+C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\az\FinalProject.resources.dll
+C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\en\FinalProject.resources.dll
+C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\ru\FinalProject.resources.dll
+C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\FinalProject.Resources.Home.az.resources
+C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\FinalProject.Resources.Home.en.resources
+C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\FinalProject.Resources.Home.ru.resources
+C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\FinalProject.csproj.GenerateResource.cache
+C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\az\FinalProject.resources.dll
+C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\en\FinalProject.resources.dll
+C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\ru\FinalProject.resources.dll
+C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\FinalProject.Resources.Home.resources

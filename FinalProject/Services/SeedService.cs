@@ -4,8 +4,17 @@ namespace FinalProject.Services
 {
     public class SeedService
     {
-        public static async Task SeedAsync(UserManager<AppUser> userManager,
-            RoleManager<IdentityRole> roleManager)
+
+        private readonly UserManager<AppUser> userManager;
+        private readonly RoleManager<IdentityRole> roleManager;
+
+        public SeedService(UserManager<AppUser> userManager, RoleManager<IdentityRole> roleManager)
+        {
+            this.userManager = userManager;
+            this.roleManager = roleManager;
+        }
+
+        public async Task SeedAsync()
         {
             if (!await roleManager.RoleExistsAsync("Admin"))
                 await roleManager.CreateAsync(new IdentityRole("Admin"));

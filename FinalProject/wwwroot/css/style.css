@@ -437,15 +437,6 @@ header .navbar ul li:last-child {
 	position: relative;
 	z-index: 1;
 }
-.home-slider .swiper-bg.s-bg-1 {
-	background-image: url(../images/slider/slider1.jpg);
-}
-.home-slider .swiper-bg.s-bg-2 {
-	background-image: url(../images/slider/slider2.jpg);
-}
-.home-slider .swiper-bg.s-bg-3 {
-	background-image: url(../images/slider/slider3.jpg);
-}
 .iq-view-all {
 	font-weight: 700;
 }

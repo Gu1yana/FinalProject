@@ -18,6 +18,17 @@
         },
         "runtime": {
           "FinalProject.dll": {}
+        },
+        "resources": {
+          "az/FinalProject.resources.dll": {
+            "locale": "az"
+          },
+          "en/FinalProject.resources.dll": {
+            "locale": "en"
+          },
+          "ru/FinalProject.resources.dll": {
+            "locale": "ru"
+          }
         }
       },
       "AutoMapper/14.0.0": {

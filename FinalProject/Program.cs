@@ -1,75 +1,118 @@
 using FinalProject.DataAccesLayer;
+using FinalProject.Localizers;
+using FinalProject.Services;
 using FinalProject.Validators;
 using FluentValidation;
 using FluentValidation.AspNetCore;
 using Microsoft.AspNetCore.Identity;
+using Microsoft.AspNetCore.Localization;
+using Microsoft.AspNetCore.Mvc.Razor;
 using Microsoft.EntityFrameworkCore;
 
 namespace FinalProject
 {
-	public class Program
-	{
-		public static void Main(string[] args)
-		{
-			var builder = WebApplication.CreateBuilder(args);
+    public class Program
+    {
+        public static async Task Main(string[] args)
+        {
+            var builder = WebApplication.CreateBuilder(args);
 
 
-			builder.Services.AddDbContext<AppDbContext>(opt =>
-			{
-				opt.UseSqlServer(builder.Configuration.GetConnectionString("MSSQL"));
-			});
+            builder.Services.AddScoped<HomeLocalizer>(); 
+            builder.Services.AddScoped<SeedService>();
+
+            builder.Services.AddLocalization(options => options.ResourcesPath = "Resources");
+            builder.Services.AddControllersWithViews().AddViewLocalization(LanguageViewLocationExpanderFormat.Suffix).AddDataAnnotationsLocalization();
+
+
+
+            builder.Services.AddControllersWithViews();
+
+            builder.Services.AddDbContext<AppDbContext>(opt =>
+            {
+                opt.UseSqlServer(builder.Configuration.GetConnectionString("MSSQL"));
+            });
 
             builder.Services.AddIdentity<AppUser, IdentityRole>(x =>
             {
                 x.User.AllowedUserNameCharacters = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_";
                 x.Password.RequireUppercase = false;
                 x.Password.RequireNonAlphanumeric = false;
-				x.User.RequireUniqueEmail = true;
+                x.User.RequireUniqueEmail = true;
                 x.Password.RequiredLength = 8;
                 x.Lockout.DefaultLockoutTimeSpan = TimeSpan.FromMinutes(10);
             }).AddEntityFrameworkStores<AppDbContext>().AddDefaultTokenProviders();
 
-            builder.Services.AddValidatorsFromAssemblyContaining(typeof(Program));
+            builder.Services.AddAutoMapper(typeof(Program));
+            builder.Services.AddAuthorization();
 
-			// Add services to the container.
-			builder.Services.AddControllersWithViews().AddFluentValidation(config =>{ config.RegisterValidatorsFromAssemblyContaining<RegisterValidator>(); });
-    
+
+            builder.Services.AddValidatorsFromAssemblyContaining<RegisterValidator>();
+            builder.Services.AddFluentValidationAutoValidation();
+            builder.Services.AddFluentValidationClientsideAdapters();
+
+            // Add services to the container.
+
+
             var app = builder.Build();
+
+
+
+            var supportedCultures = new[] { "az", "en", "ru" };
+
+            var localizationOptions = new RequestLocalizationOptions()
+                                                            .SetDefaultCulture(supportedCultures[0])
+                                                            .AddSupportedCultures(supportedCultures)
+                                                            .AddSupportedUICultures(supportedCultures);
+
+
+            localizationOptions.RequestCultureProviders.Insert(0, new CustomRequestCultureProvider(async context =>
+            {
+                var cultureCookie = context.Request.Cookies[".AspNetCore.Culture"];
+
+                if (!string.IsNullOrEmpty(cultureCookie))
+                {
+                    return new ProviderCultureResult(cultureCookie);
+                }
+
+                return new ProviderCultureResult("az", "az");
+            }));
+
 
             using (var scope = app.Services.CreateScope())
             {
-                var userManager = scope.ServiceProvider.GetRequiredService<UserManager<AppUser>>();
-                var roleManager = scope.ServiceProvider.GetRequiredService<RoleManager<IdentityRole>>();
+                var seedService = scope.ServiceProvider.GetRequiredService<SeedService>();
 
-                FinalProject.Services.SeedService
-                    .SeedAsync(userManager, roleManager)
-                    .GetAwaiter().GetResult();
+                await seedService.SeedAsync();
             }
             // Configure the HTTP request pipeline.
             if (!app.Environment.IsDevelopment())
-			{
-				app.UseExceptionHandler("/Home/Error");
-				// The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
-				app.UseHsts();
-			}
+            {
+                app.UseExceptionHandler("/Home/Error");
+                // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
+                app.UseHsts();
+            }
 
-			app.UseHttpsRedirection();
-			app.UseStaticFiles();
+            app.UseRequestLocalization(localizationOptions);
 
-			app.UseRouting();
 
-			app.UseAuthentication();
+            app.UseHttpsRedirection();
+            app.UseStaticFiles();
 
-			app.UseAuthorization();
-			app.MapControllerRoute(
-			name: "areas",
-			pattern: "{area:exists}/{controller=Dashboard}/{action=Index}/{id?}"
-		  );
-			app.MapControllerRoute(
-				name: "default",
-				pattern: "{controller=Home}/{action=Index}/{id?}");
+            app.UseRouting();
 
-			app.Run();
-		}
-	}
+            app.UseAuthentication();
+            app.UseAuthorization();
+
+            app.MapControllerRoute(
+            name: "areas",
+            pattern: "{area:exists}/{controller=Dashboard}/{action=Index}/{id?}"
+          );
+            app.MapControllerRoute(
+                name: "default",
+                pattern: "{controller=Home}/{action=Index}/{id?}");
+
+            await app.RunAsync();
+        }
+    }
 }
