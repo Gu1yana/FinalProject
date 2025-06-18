@@ -19,23 +19,23 @@ namespace FinalProject.Validators
 
             RuleFor(x => x.VideoFile)
                 .NotNull().WithMessage("Please upload the video file")
-                .Must(v => v.ContentType == "video/mp4")
+                .Must(v => v!=null && v.ContentType == "video/mp4")
                 .WithMessage("Only MP4 format allowed.")
-                .Must(v => v.Length <= 500 * 1024 * 1024)
+                .Must(v => v!=null && v.Length <= 500 * 1024 * 1024)
                 .WithMessage("Video max size 500MB.");
 
             RuleFor(x => x.TrailerFile)
                 .NotNull().WithMessage("Please upload the trailer file")
-                .Must(t => t.ContentType == "video/mp4")
+                .Must(t =>t!=null &&  t.ContentType == "video/mp4")
                 .WithMessage("Only MP4 format allowed.")
-                .Must(t=>t.Length<=200*1024*1024)
+                .Must(t=>t!=null && t.Length<=200*1024*1024)
                 .WithMessage("Trailer max size 200MB.");
 
             RuleFor(x => x.ThumbnailImageFile)
                 .NotNull().WithMessage("Please upload a thumnail image")
-                .Must(img => img.ContentType.StartsWith("image/"))
+                .Must(img =>img!=null &&  img.ContentType.StartsWith("image/"))
                 .WithMessage("Only image format allowed.")
-                .Must(img=>img.Length<=2*1024*1024)
+                .Must(img=> img != null && img.Length<=2*1024*1024)
                 .WithMessage("Max size 2MB. ");
 
             RuleFor(x => x.ReleaseDate)
@@ -51,7 +51,7 @@ namespace FinalProject.Validators
 
             RuleFor(x => x.AgeRestriction)
                 .InclusiveBetween((byte)0, (byte)18)
-                .WithMessage("");
+                .WithMessage("Age restriction must be between 0 and 18.");
 
             RuleFor(x => x.TagIds)
                 .NotEmpty().WithMessage("Select at least one tag");

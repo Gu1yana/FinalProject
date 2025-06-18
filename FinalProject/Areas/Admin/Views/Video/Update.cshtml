@@ -1,0 +1,75 @@
+﻿@model VideoUpdateVM
+
+
+<h1>Update</h1>
+
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Update" method="post" enctype="multipart/form-data">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="Title" class="control-label"></label>
+                <input asp-for="Title" class="form-control" />
+                <span asp-validation-for="Title" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Description" class="control-label"></label>
+                <input asp-for="Description" class="form-control" />
+                <span asp-validation-for="Description" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="CurrentVideoUrl" class="control-label"></label>
+                <input asp-for="CurrentVideoUrl" class="form-control" />
+                <span asp-validation-for="CurrentVideoUrl" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="CurrentTrailerUrl" class="control-label"></label>
+                <input asp-for="CurrentTrailerUrl" class="form-control" />
+                <span asp-validation-for="CurrentTrailerUrl" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="CurrentThumbnailImage" class="control-label"></label>
+                <input asp-for="CurrentThumbnailImage" class="form-control" />
+                <span asp-validation-for="CurrentThumbnailImage" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Duration" class="control-label"></label>
+                <input asp-for="Duration" class="form-control" />
+                <span asp-validation-for="Duration" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="ReleaseDate" class="control-label"></label>
+                <input asp-for="ReleaseDate" class="form-control" />
+                <span asp-validation-for="ReleaseDate" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Language" class="control-label"></label>
+                <input asp-for="Language" class="form-control" />
+                <span asp-validation-for="Language" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="AgeRestriction" class="control-label"></label>
+                <input asp-for="AgeRestriction" class="form-control" />
+                <span asp-validation-for="AgeRestriction" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="IsSlider" class="control-label"></label>
+                <input asp-for="IsSlider" class="form-control" />
+                <span asp-validation-for="IsSlider" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Id" class="control-label"></label>
+                <input asp-for="Id" class="form-control" />
+                <span asp-validation-for="Id" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>

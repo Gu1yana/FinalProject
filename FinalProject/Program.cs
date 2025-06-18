@@ -18,6 +18,8 @@ namespace FinalProject
             var builder = WebApplication.CreateBuilder(args);
 
 
+
+            builder.Services.AddScoped<CloudinaryService>();
             builder.Services.AddScoped<HomeLocalizer>(); 
             builder.Services.AddScoped<SeedService>();
 

@@ -12,8 +12,8 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 namespace FinalProject.Migrations
 {
     [DbContext(typeof(AppDbContext))]
-    [Migration("20250614184320_AddedEntityTables")]
-    partial class AddedEntityTables
+    [Migration("20250618150633_Init")]
+    partial class Init
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -225,6 +225,9 @@ namespace FinalProject.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<int>("ViewCount")
+                        .HasColumnType("int");
+
                     b.HasKey("Id");
 
                     b.ToTable("Videos");
@@ -301,6 +304,29 @@ namespace FinalProject.Migrations
                     b.HasIndex("VideoId");
 
                     b.ToTable("VideoTags");
+                });
+
+            modelBuilder.Entity("FinalProject.Models.VideoWatchList", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<int>("VideoId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("WatchListId")
+                        .HasColumnType("int");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("VideoId");
+
+                    b.HasIndex("WatchListId");
+
+                    b.ToTable("VideoWatchLists");
                 });
 
             modelBuilder.Entity("FinalProject.Models.WatchList", b =>
@@ -529,21 +555,6 @@ namespace FinalProject.Migrations
                     b.ToTable("AspNetUserTokens", (string)null);
                 });
 
-            modelBuilder.Entity("VideoWatchList", b =>
-                {
-                    b.Property<int>("VideosId")
-                        .HasColumnType("int");
-
-                    b.Property<int>("WatchListsId")
-                        .HasColumnType("int");
-
-                    b.HasKey("VideosId", "WatchListsId");
-
-                    b.HasIndex("WatchListsId");
-
-                    b.ToTable("VideoWatchList");
-                });
-
             modelBuilder.Entity("FinalProject.Models.AppUser", b =>
                 {
                     b.HasBaseType("Microsoft.AspNetCore.Identity.IdentityUser");
@@ -646,6 +657,25 @@ namespace FinalProject.Migrations
                     b.Navigation("Video");
                 });
 
+            modelBuilder.Entity("FinalProject.Models.VideoWatchList", b =>
+                {
+                    b.HasOne("FinalProject.Models.Video", "Video")
+                        .WithMany("VideoWatchLists")
+                        .HasForeignKey("VideoId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("FinalProject.Models.WatchList", "WatchList")
+                        .WithMany("VideoWatchLists")
+                        .HasForeignKey("WatchListId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Video");
+
+                    b.Navigation("WatchList");
+                });
+
             modelBuilder.Entity("FinalProject.Models.WatchList", b =>
                 {
                     b.HasOne("FinalProject.Models.AppUser", "AppUser")
@@ -708,21 +738,6 @@ namespace FinalProject.Migrations
                         .IsRequired();
                 });
 
-            modelBuilder.Entity("VideoWatchList", b =>
-                {
-                    b.HasOne("FinalProject.Models.Video", null)
-                        .WithMany()
-                        .HasForeignKey("VideosId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
-
-                    b.HasOne("FinalProject.Models.WatchList", null)
-                        .WithMany()
-                        .HasForeignKey("WatchListsId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
-                });
-
             modelBuilder.Entity("FinalProject.Models.Actor", b =>
                 {
                     b.Navigation("VideoActor");
@@ -752,6 +767,13 @@ namespace FinalProject.Migrations
                     b.Navigation("VideoGenres");
 
                     b.Navigation("VideoTags");
+
+                    b.Navigation("VideoWatchLists");
+                });
+
+            modelBuilder.Entity("FinalProject.Models.WatchList", b =>
+                {
+                    b.Navigation("VideoWatchLists");
                 });
 #pragma warning restore 612, 618
         }

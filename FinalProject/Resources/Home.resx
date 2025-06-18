@@ -117,7 +117,17 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="Home" xml:space="preserve">
+  <data name="Latest Movies" xml:space="preserve">
     <value>salam</value>
+  </data>
+  <data name="Upcoming Movies" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Suggested For You" xml:space="preserve">
+    <value />
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="HOME" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
   </data>
 </root>

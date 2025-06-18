@@ -278,3 +278,12 @@ C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\az\FinalProject.reso
 C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\en\FinalProject.resources.dll
 C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\ru\FinalProject.resources.dll
 C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\FinalProject.Resources.Home.resources
+C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\FinalProject.Resources.Contact.resources
+C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\FinalProject.Resources.Genres.resources
+C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\FinalProject.Resources.Contact.az.resources
+C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\FinalProject.Resources.Contact.en.resources
+C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\FinalProject.Resources.Contact.ru.resources
+C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\FinalProject.Resources.Genres.az.resources
+C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\FinalProject.Resources.Genres.en.resources
+C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\FinalProject.Resources.Genres.ru.resources
+C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\CloudinaryDotNet.dll

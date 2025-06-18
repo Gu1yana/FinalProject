@@ -18,7 +18,7 @@ public class Video : BaseEntity
     public int ViewCount { get; set; } = 0;
     public string Language { get; set; } = null!;
     public byte? AgeRestriction { get; set; }
-    public ICollection<WatchList> WatchLists { get; set; } = new List<WatchList>();
+    public ICollection<VideoWatchList> VideoWatchLists { get; set; } = new List<VideoWatchList>();
     public ICollection<Comment> Comments { get; set; } = new List<Comment>();
     public ICollection<VideoActor> VideoActors { get; set; } = new List<VideoActor>();
     public ICollection<VideoTag> VideoTags { get; set; } = new List<VideoTag>();

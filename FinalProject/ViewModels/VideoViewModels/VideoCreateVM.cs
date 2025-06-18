@@ -7,7 +7,8 @@
         public IFormFile VideoFile { get; set; } = null!;
         public IFormFile TrailerFile { get; set; } = null!;
         public TimeSpan Duration { get; set; }
-        public DateTime ReleaseDate { get; set; } 
+        public DateTime ReleaseDate { get; set; }
+        public DateTime CreatedAt { get; set; } = DateTime.Now;
         public IFormFile ThumbnailImageFile { get; set; } = null!;
         public string Language { get; set; } = null!;
         public byte? AgeRestriction { get; set; }

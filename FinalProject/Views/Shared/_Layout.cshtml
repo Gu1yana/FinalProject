@@ -1,4 +1,6 @@
-﻿<!doctype html>
+﻿@using FinalProject.Localizers
+@inject HomeLocalizer _localizer
+<!doctype html>
 <html lang="en-US">
    <head>
       <!-- Required meta tags -->
@@ -174,7 +176,7 @@
                            <div class="menu-main-menu-container">
                               <ul id="top-menu" class="navbar-nav ml-auto">
                                  <li class="menu-item active">
-                                    <a href="index.html">Home</a>
+                                    <a href="index.html">@_localizer.GetValue("HOME")</a>
                                  </li>
                                  <li class="menu-item">
                                     <a href="movie-category.html">Movies</a>

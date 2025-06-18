@@ -25,6 +25,7 @@ namespace FinalProject.DataAccesLayer
         public required DbSet<VideoActor> VideoActors { get; set; }
         public required DbSet<VideoTag> VideoTags { get; set; }
         public required DbSet<VideoGenre> VideoGenres { get; set; }
+        public required DbSet<VideoWatchList> VideoWatchLists { get; set; }
         public required DbSet<WatchList> WatchLists { get; set; }
     }
 }

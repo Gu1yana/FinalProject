@@ -6,7 +6,7 @@ using Microsoft.EntityFrameworkCore.Migrations;
 namespace FinalProject.Migrations
 {
     /// <inheritdoc />
-    public partial class AddedEntityTables : Migration
+    public partial class Init : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
@@ -124,6 +124,7 @@ namespace FinalProject.Migrations
                     IsSlider = table.Column<bool>(type: "bit", nullable: false),
                     ThumbnailImage = table.Column<string>(type: "nvarchar(max)", nullable: false),
                     Rating = table.Column<double>(type: "float", nullable: false),
+                    ViewCount = table.Column<int>(type: "int", nullable: false),
                     Language = table.Column<string>(type: "nvarchar(max)", nullable: false),
                     AgeRestriction = table.Column<byte>(type: "tinyint", nullable: true)
                 },
@@ -394,24 +395,26 @@ namespace FinalProject.Migrations
                 });
 
             migrationBuilder.CreateTable(
-                name: "VideoWatchList",
+                name: "VideoWatchLists",
                 columns: table => new
                 {
-                    VideosId = table.Column<int>(type: "int", nullable: false),
-                    WatchListsId = table.Column<int>(type: "int", nullable: false)
+                    Id = table.Column<int>(type: "int", nullable: false)
+                        .Annotation("SqlServer:Identity", "1, 1"),
+                    WatchListId = table.Column<int>(type: "int", nullable: false),
+                    VideoId = table.Column<int>(type: "int", nullable: false)
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_VideoWatchList", x => new { x.VideosId, x.WatchListsId });
+                    table.PrimaryKey("PK_VideoWatchLists", x => x.Id);
                     table.ForeignKey(
-                        name: "FK_VideoWatchList_Videos_VideosId",
-                        column: x => x.VideosId,
+                        name: "FK_VideoWatchLists_Videos_VideoId",
+                        column: x => x.VideoId,
                         principalTable: "Videos",
                         principalColumn: "Id",
                         onDelete: ReferentialAction.Cascade);
                     table.ForeignKey(
-                        name: "FK_VideoWatchList_WatchLists_WatchListsId",
-                        column: x => x.WatchListsId,
+                        name: "FK_VideoWatchLists_WatchLists_WatchListId",
+                        column: x => x.WatchListId,
                         principalTable: "WatchLists",
                         principalColumn: "Id",
                         onDelete: ReferentialAction.Cascade);
@@ -507,9 +510,14 @@ namespace FinalProject.Migrations
                 column: "VideoId");
 
             migrationBuilder.CreateIndex(
-                name: "IX_VideoWatchList_WatchListsId",
-                table: "VideoWatchList",
-                column: "WatchListsId");
+                name: "IX_VideoWatchLists_VideoId",
+                table: "VideoWatchLists",
+                column: "VideoId");
+
+            migrationBuilder.CreateIndex(
+                name: "IX_VideoWatchLists_WatchListId",
+                table: "VideoWatchLists",
+                column: "WatchListId");
 
             migrationBuilder.CreateIndex(
                 name: "IX_WatchLists_AppUserId",
@@ -551,7 +559,7 @@ namespace FinalProject.Migrations
                 name: "VideoTags");
 
             migrationBuilder.DropTable(
-                name: "VideoWatchList");
+                name: "VideoWatchLists");
 
             migrationBuilder.DropTable(
                 name: "AspNetRoles");
