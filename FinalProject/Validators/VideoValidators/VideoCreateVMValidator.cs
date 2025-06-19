@@ -40,10 +40,12 @@ namespace FinalProject.Validators
 
             RuleFor(x => x.ReleaseDate)
                 .NotEmpty().WithMessage("Release date is required")
-                .LessThanOrEqualTo(DateTime.Now).WithMessage("Release date cannot be in the future.");
+                .GreaterThanOrEqualTo(DateTime.Today).WithMessage("Release date cannot be in the past.");
 
-            RuleFor(x => x.Duration)
-                .GreaterThan(TimeSpan.Zero).WithMessage("Duration must be greater than zero");
+            RuleFor(x => x.DurationString)
+                .NotEmpty().WithMessage("Duration is required.")
+                .Must(s=> TimeSpan.TryParse(s, out var result) && result > TimeSpan.Zero)
+                .WithMessage("Duration must be a valid time greater than zero.");
 
             RuleFor(x => x.Language)
                 .NotEmpty().WithMessage("Language is required")

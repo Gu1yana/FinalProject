@@ -3,12 +3,156 @@
   "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\areas\\admin\\views\\video\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:areas\\admin\\views\\video\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\areas\\admin\\views\\video\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:areas\\admin\\views\\video\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\profiles\\videoprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:profiles\\videoprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\profiles\\actorprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:profiles\\actorprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\viewmodels\\actorviewmodels\\actordetailvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:viewmodels\\actorviewmodels\\actordetailvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\viewmodels\\actorviewmodels\\actorcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:viewmodels\\actorviewmodels\\actorcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\viewmodels\\actorviewmodels\\actorupdatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:viewmodels\\actorviewmodels\\actorupdatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\viewmodels\\actorviewmodels\\actorgetvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:viewmodels\\actorviewmodels\\actorgetvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\models\\videoactor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:models\\videoactor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\models\\actor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:models\\actor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\areas\\admin\\views\\video\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:areas\\admin\\views\\video\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\areas\\admin\\controllers\\videocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:areas\\admin\\controllers\\videocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\viewmodels\\videoviewmodels\\videocreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:viewmodels\\videoviewmodels\\videocreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\validators\\videovalidators\\videocreatevmvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:validators\\videovalidators\\videocreatevmvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\services\\cloudinaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:services\\cloudinaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\viewmodels\\cloudinaryviewmodels\\cloudinaryoptionsvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:viewmodels\\cloudinaryviewmodels\\cloudinaryoptionsvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\globalusing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:globalusing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\areas\\admin\\controllers\\genrecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:areas\\admin\\controllers\\genrecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\viewmodels\\videoviewmodels\\videogetvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:viewmodels\\videoviewmodels\\videogetvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\viewmodels\\videoviewmodels\\videodetailvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:viewmodels\\videoviewmodels\\videodetailvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\viewmodels\\tagviewmodels\\tagupdatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:viewmodels\\tagviewmodels\\tagupdatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\viewmodels\\tagviewmodels\\taggetvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:viewmodels\\tagviewmodels\\taggetvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\viewmodels\\tagviewmodels\\tagcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:viewmodels\\tagviewmodels\\tagcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\profiles\\tagprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:profiles\\tagprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\profiles\\genreprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:profiles\\genreprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\viewmodels\\genreviewmodels\\genrecreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:viewmodels\\genreviewmodels\\genrecreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\viewmodels\\genreviewmodels\\genreupdatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:viewmodels\\genreviewmodels\\genreupdatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\viewmodels\\genreviewmodels\\genregetvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:viewmodels\\genreviewmodels\\genregetvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\models\\tag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:models\\tag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\models\\usersubscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:models\\usersubscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\helpers\\filevalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:helpers\\filevalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\services\\seedservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:services\\seedservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\localizers\\homelocalizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:localizers\\homelocalizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\validators\\videovalidators\\videoupdatevmvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -21,22 +165,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\models\\video.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:models\\video.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\profiles\\videoprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:profiles\\videoprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\viewmodels\\videoviewmodels\\videodetailvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:viewmodels\\videoviewmodels\\videodetailvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\viewmodels\\videoviewmodels\\videocreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:viewmodels\\videoviewmodels\\videocreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\models\\usersubscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:models\\usersubscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\viewmodels\\usersubscriptionviewmodels\\usersubscriptionupdatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -55,20 +183,8 @@
       "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:viewmodels\\commentviewmodels\\commentdetailvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\viewmodels\\genreviewmodels\\genrecreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:viewmodels\\genreviewmodels\\genrecreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\dataacceslayer\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:dataacceslayer\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\areas\\admin\\views\\video\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:areas\\admin\\views\\video\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\validators\\videovalidators\\videocreatevmvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:validators\\videovalidators\\videocreatevmvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -87,40 +203,12 @@
       "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\areas\\admin\\views\\video\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:areas\\admin\\views\\video\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\viewmodels\\cloudinaryviewmodels\\cloudinaryoptionsvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:viewmodels\\cloudinaryviewmodels\\cloudinaryoptionsvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\areas\\admin\\views\\genre\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:areas\\admin\\views\\genre\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\areas\\admin\\views\\genre\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:areas\\admin\\views\\genre\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\areas\\admin\\controllers\\genrecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:areas\\admin\\controllers\\genrecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\migrations\\20250618150633_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -135,10 +223,6 @@
       "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:models\\watchlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\models\\tag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:models\\tag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\models\\videowatchlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:models\\videowatchlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -147,36 +231,8 @@
       "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:models\\videotag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\globalusing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:globalusing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\models\\videoactor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:models\\videoactor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\models\\videogenre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:models\\videogenre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\helpers\\filevalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:helpers\\filevalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\viewmodels\\videoviewmodels\\videogetvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:viewmodels\\videoviewmodels\\videogetvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\services\\cloudinaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:services\\cloudinaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\services\\seedservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:services\\seedservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\localizers\\homelocalizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:localizers\\homelocalizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -205,10 +261,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\validators\\accountvalidators\\loginvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:validators\\accountvalidators\\loginvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\profiles\\genreprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:profiles\\genreprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\validators\\actorvalidators\\actorcreatevmvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -249,14 +301,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\viewmodels\\genreviewmodels\\genreupdatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:viewmodels\\genreviewmodels\\genreupdatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\viewmodels\\genreviewmodels\\genregetvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:viewmodels\\genreviewmodels\\genregetvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\models\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -303,20 +347,8 @@
       "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:viewmodels\\subscriptionplanviewmodels\\subscriptionplancreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\viewmodels\\actorviewmodels\\actordetailvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:viewmodels\\actorviewmodels\\actordetailvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\models\\actor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:models\\actor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\viewmodels\\commentviewmodels\\commentgetvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -333,30 +365,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\viewmodels\\actorviewmodels\\actorcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:viewmodels\\actorviewmodels\\actorcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\viewmodels\\actorviewmodels\\actorupdatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:viewmodels\\actorviewmodels\\actorupdatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\viewmodels\\actorviewmodels\\actorgetvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:viewmodels\\actorviewmodels\\actorgetvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\viewmodels\\tagviewmodels\\tagcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:viewmodels\\tagviewmodels\\tagcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\viewmodels\\tagviewmodels\\tagupdatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:viewmodels\\tagviewmodels\\tagupdatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|c:\\users\\user\\desktop\\project\\finalproject\\viewmodels\\tagviewmodels\\taggetvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{972A8A37-095F-4B89-85BF-F3E5E12B5B84}|FinalProject.csproj|solutionrelative:viewmodels\\tagviewmodels\\taggetvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Desktop\\Project\\FinalProject\\Migrations\\20250614183446_AddedEntityTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -382,301 +390,245 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ActorCreateVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\ActorViewModels\\ActorCreateVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ActorViewModels\\ActorCreateVM.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\ActorViewModels\\ActorCreateVM.cs",
+              "RelativeToolTip": "ViewModels\\ActorViewModels\\ActorCreateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T19:17:33.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ActorDetailVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\ActorViewModels\\ActorDetailVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ActorViewModels\\ActorDetailVM.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\ActorViewModels\\ActorDetailVM.cs",
+              "RelativeToolTip": "ViewModels\\ActorViewModels\\ActorDetailVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T16:56:48.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ActorUpdateVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\ActorViewModels\\ActorUpdateVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ActorViewModels\\ActorUpdateVM.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\ActorViewModels\\ActorUpdateVM.cs",
+              "RelativeToolTip": "ViewModels\\ActorViewModels\\ActorUpdateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T19:17:44.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ActorProfile.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Profiles\\ActorProfile.cs",
+              "RelativeDocumentMoniker": "Profiles\\ActorProfile.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Profiles\\ActorProfile.cs",
+              "RelativeToolTip": "Profiles\\ActorProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T13:11:49.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Views\\Video\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Video\\Index.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Views\\Video\\Index.cshtml*",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Video\\Index.cshtml*",
+              "ViewState": "AgIAACYAAAAAAAAAAAAYwDgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-14T21:56:27.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-15T13:31:49.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VideoProfile.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Profiles\\VideoProfile.cs",
+              "RelativeDocumentMoniker": "Profiles\\VideoProfile.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Profiles\\VideoProfile.cs",
+              "RelativeToolTip": "Profiles\\VideoProfile.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAQwBAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T20:55:05.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Views\\Video\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Video\\Create.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Views\\Video\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Video\\Create.cshtml",
+              "ViewState": "AgIAADQAAAAAAAAAAAAwwFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-18T15:13:58.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ActorGetVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\ActorViewModels\\ActorGetVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ActorViewModels\\ActorGetVM.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\ActorViewModels\\ActorGetVM.cs",
+              "RelativeToolTip": "ViewModels\\ActorViewModels\\ActorGetVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T19:16:53.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "VideoActor.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\VideoActor.cs",
+              "RelativeDocumentMoniker": "Models\\VideoActor.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\VideoActor.cs",
+              "RelativeToolTip": "Models\\VideoActor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T16:31:12.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Actor.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\Actor.cs",
+              "RelativeDocumentMoniker": "Models\\Actor.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\Actor.cs",
+              "RelativeToolTip": "Models\\Actor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T16:27:56.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
               "Title": "Update.cshtml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Views\\Video\\Update.cshtml",
               "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Video\\Update.cshtml",
               "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Views\\Video\\Update.cshtml",
               "RelativeToolTip": "Areas\\Admin\\Views\\Video\\Update.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAkAAABOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-06-18T22:09:00.711Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "VideoCreateVM.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\VideoViewModels\\VideoCreateVM.cs",
-              "RelativeDocumentMoniker": "ViewModels\\VideoViewModels\\VideoCreateVM.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\VideoViewModels\\VideoCreateVM.cs",
-              "RelativeToolTip": "ViewModels\\VideoViewModels\\VideoCreateVM.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-14T19:07:24.718Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "VideoUpdateVM.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\VideoViewModels\\VideoUpdateVM.cs",
-              "RelativeDocumentMoniker": "ViewModels\\VideoViewModels\\VideoUpdateVM.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\VideoViewModels\\VideoUpdateVM.cs",
-              "RelativeToolTip": "ViewModels\\VideoViewModels\\VideoUpdateVM.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAAwA0AAAAyAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-14T19:07:16.187Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "VideoDetailVM.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\VideoViewModels\\VideoDetailVM.cs",
-              "RelativeDocumentMoniker": "ViewModels\\VideoViewModels\\VideoDetailVM.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\VideoViewModels\\VideoDetailVM.cs",
-              "RelativeToolTip": "ViewModels\\VideoViewModels\\VideoDetailVM.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAA7wBUAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-15T14:13:41.779Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 12,
               "Title": "VideoController.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Controllers\\VideoController.cs",
               "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\VideoController.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Controllers\\VideoController.cs",
               "RelativeToolTip": "Areas\\Admin\\Controllers\\VideoController.cs",
-              "ViewState": "AgIAAHUAAAAAAAAAAAAUwIMAAAApAAAAAAAAAA==",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAgwHsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-06-14T19:02:05.673Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "VideoUpdateVMValidator.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Validators\\VideoValidators\\VideoUpdateVMValidator.cs",
-              "RelativeDocumentMoniker": "Validators\\VideoValidators\\VideoUpdateVMValidator.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Validators\\VideoValidators\\VideoUpdateVMValidator.cs",
-              "RelativeToolTip": "Validators\\VideoValidators\\VideoUpdateVMValidator.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAQwDYAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-17T13:07:52.574Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "VideoProfile.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Profiles\\VideoProfile.cs",
-              "RelativeDocumentMoniker": "Profiles\\VideoProfile.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Profiles\\VideoProfile.cs",
-              "RelativeToolTip": "Profiles\\VideoProfile.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAiwB4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-14T20:55:05.064Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Video.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\Video.cs",
-              "RelativeDocumentMoniker": "Models\\Video.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\Video.cs",
-              "RelativeToolTip": "Models\\Video.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAA+wBkAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-12T15:29:23.879Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "UserSubscription.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\UserSubscription.cs",
-              "RelativeDocumentMoniker": "Models\\UserSubscription.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\UserSubscription.cs",
-              "RelativeToolTip": "Models\\UserSubscription.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-14T16:52:04.193Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "UserSubscriptionUpdateVM.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\UserSubscriptionViewModels\\UserSubscriptionUpdateVM.cs",
-              "RelativeDocumentMoniker": "ViewModels\\UserSubscriptionViewModels\\UserSubscriptionUpdateVM.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\UserSubscriptionViewModels\\UserSubscriptionUpdateVM.cs",
-              "RelativeToolTip": "ViewModels\\UserSubscriptionViewModels\\UserSubscriptionUpdateVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-14T19:19:57.657Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "UserSubscriptionGetVM.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\UserSubscriptionViewModels\\UserSubscriptionGetVM.cs",
-              "RelativeDocumentMoniker": "ViewModels\\UserSubscriptionViewModels\\UserSubscriptionGetVM.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\UserSubscriptionViewModels\\UserSubscriptionGetVM.cs",
-              "RelativeToolTip": "ViewModels\\UserSubscriptionViewModels\\UserSubscriptionGetVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-14T19:19:40.732Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "UserSubscriptionCreateVM.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\UserSubscriptionViewModels\\UserSubscriptionCreateVM.cs",
-              "RelativeDocumentMoniker": "ViewModels\\UserSubscriptionViewModels\\UserSubscriptionCreateVM.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\UserSubscriptionViewModels\\UserSubscriptionCreateVM.cs",
-              "RelativeToolTip": "ViewModels\\UserSubscriptionViewModels\\UserSubscriptionCreateVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-14T19:19:48.698Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "CommentDetailVM.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\CommentViewModels\\CommentDetailVM.cs",
-              "RelativeDocumentMoniker": "ViewModels\\CommentViewModels\\CommentDetailVM.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\CommentViewModels\\CommentDetailVM.cs",
-              "RelativeToolTip": "ViewModels\\CommentViewModels\\CommentDetailVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-15T16:52:05.688Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 13,
-              "Title": "GenreCreateVM.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\GenreViewModels\\GenreCreateVM.cs",
-              "RelativeDocumentMoniker": "ViewModels\\GenreViewModels\\GenreCreateVM.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\GenreViewModels\\GenreCreateVM.cs",
-              "RelativeToolTip": "ViewModels\\GenreViewModels\\GenreCreateVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Title": "VideoCreateVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\VideoViewModels\\VideoCreateVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\VideoViewModels\\VideoCreateVM.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\VideoViewModels\\VideoCreateVM.cs",
+              "RelativeToolTip": "ViewModels\\VideoViewModels\\VideoCreateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBMAAAA+AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-14T19:13:14.448Z"
+              "WhenOpened": "2025-06-14T19:07:24.718Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 14,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\DataAccesLayer\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "DataAccesLayer\\AppDbContext.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\DataAccesLayer\\AppDbContext.cs",
-              "RelativeToolTip": "DataAccesLayer\\AppDbContext.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAwB8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-14T17:24:27.154Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "Create.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Views\\Video\\Create.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Video\\Create.cshtml",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Views\\Video\\Create.cshtml",
-              "RelativeToolTip": "Areas\\Admin\\Views\\Video\\Create.cshtml",
-              "ViewState": "AgIAACkAAAAAAAAAAAAiwEQAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-06-18T15:13:58.236Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
               "Title": "VideoCreateVMValidator.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Validators\\VideoValidators\\VideoCreateVMValidator.cs",
               "RelativeDocumentMoniker": "Validators\\VideoValidators\\VideoCreateVMValidator.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Validators\\VideoValidators\\VideoCreateVMValidator.cs",
               "RelativeToolTip": "Validators\\VideoValidators\\VideoCreateVMValidator.cs",
-              "ViewState": "AgIAACYAAAAAAAAAAAAiwEEAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAABoAAAAAAAAAAAAkwDAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-17T12:47:43.283Z"
+              "WhenOpened": "2025-06-17T12:47:43.283Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-06-13T13:06:14.828Z"
+              "DocumentIndex": 15,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\AppUser.cs",
+              "RelativeDocumentMoniker": "Models\\AppUser.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\AppUser.cs",
+              "RelativeToolTip": "Models\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T16:50:41.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CloudinaryService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Services\\CloudinaryService.cs",
+              "RelativeDocumentMoniker": "Services\\CloudinaryService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Services\\CloudinaryService.cs",
+              "RelativeToolTip": "Services\\CloudinaryService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAYwCQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T13:27:50.656Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 18,
-              "Title": "_LoginPartial.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Views\\Shared\\_LoginPartial.cshtml",
-              "RelativeDocumentMoniker": "Views\\Shared\\_LoginPartial.cshtml",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Views\\Shared\\_LoginPartial.cshtml",
-              "RelativeToolTip": "Views\\Shared\\_LoginPartial.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-06-16T14:23:04.488Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "_AccountLayout.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Views\\Shared\\_AccountLayout.cshtml",
-              "RelativeDocumentMoniker": "Views\\Shared\\_AccountLayout.cshtml",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Views\\Shared\\_AccountLayout.cshtml",
-              "RelativeToolTip": "Views\\Shared\\_AccountLayout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-06-16T15:39:35.924Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAH8AAAAAAAAAAAAqwI0AAAB9AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-06-12T13:23:04.422Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Views\\Video\\Index.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Video\\Index.cshtml",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Views\\Video\\Index.cshtml",
-              "RelativeToolTip": "Areas\\Admin\\Views\\Video\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-06-14T21:56:27.02Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
               "Title": "appsettings.Development.json",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\appsettings.Development.json",
               "RelativeDocumentMoniker": "appsettings.Development.json",
               "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\appsettings.Development.json",
               "RelativeToolTip": "appsettings.Development.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-06-16T20:47:46.62Z"
+              "WhenOpened": "2025-06-16T20:47:46.62Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "CloudinaryOptionsVM.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\CloudinaryViewModels\\CloudinaryOptionsVM.cs",
-              "RelativeDocumentMoniker": "ViewModels\\CloudinaryViewModels\\CloudinaryOptionsVM.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\CloudinaryViewModels\\CloudinaryOptionsVM.cs",
-              "RelativeToolTip": "ViewModels\\CloudinaryViewModels\\CloudinaryOptionsVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-18T13:26:00.96Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 19,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\appsettings.json",
               "RelativeDocumentMoniker": "appsettings.json",
@@ -684,131 +636,12 @@
               "RelativeToolTip": "appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-06-14T18:03:38.175Z"
+              "WhenOpened": "2025-06-14T18:03:38.175Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAB8AAAAAAAAAAAAQwAkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-12T09:53:29.557Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAACgAAAAAAAAAAAAowEAAAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-06-15T13:31:49.852Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Views\\Genre\\Index.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Genre\\Index.cshtml",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Views\\Genre\\Index.cshtml",
-              "RelativeToolTip": "Areas\\Admin\\Views\\Genre\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-06-16T21:01:15.772Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "Update.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Views\\Genre\\Update.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Genre\\Update.cshtml",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Views\\Genre\\Update.cshtml",
-              "RelativeToolTip": "Areas\\Admin\\Views\\Genre\\Update.cshtml",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-06-16T23:20:50.334Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "20250618150633_Init.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Migrations\\20250618150633_Init.cs",
-              "RelativeDocumentMoniker": "Migrations\\20250618150633_Init.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Migrations\\20250618150633_Init.cs",
-              "RelativeToolTip": "Migrations\\20250618150633_Init.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAowA0AAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-18T15:06:34.195Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 38,
-              "Title": "VideoGenre.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\VideoGenre.cs",
-              "RelativeDocumentMoniker": "Models\\VideoGenre.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\VideoGenre.cs",
-              "RelativeToolTip": "Models\\VideoGenre.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-14T16:03:35.156Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 35,
-              "Title": "VideoTag.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\VideoTag.cs",
-              "RelativeDocumentMoniker": "Models\\VideoTag.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\VideoTag.cs",
-              "RelativeToolTip": "Models\\VideoTag.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-13T14:04:21.882Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 34,
-              "Title": "VideoWatchList.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\VideoWatchList.cs",
-              "RelativeDocumentMoniker": "Models\\VideoWatchList.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\VideoWatchList.cs",
-              "RelativeToolTip": "Models\\VideoWatchList.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-18T14:28:54.509Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "20250618145404_AddedVideoWatchListTable.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Migrations\\20250618145404_AddedVideoWatchListTable.cs",
-              "RelativeDocumentMoniker": "Migrations\\20250618145404_AddedVideoWatchListTable.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Migrations\\20250618145404_AddedVideoWatchListTable.cs",
-              "RelativeToolTip": "Migrations\\20250618145404_AddedVideoWatchListTable.cs",
-              "ViewState": "AgIAABYAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-18T14:54:05.205Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "GenreController.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Controllers\\GenreController.cs",
-              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\GenreController.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Controllers\\GenreController.cs",
-              "RelativeToolTip": "Areas\\Admin\\Controllers\\GenreController.cs",
-              "ViewState": "AgIAAEEAAAAAAAAAAAAswFsAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-16T20:58:26.257Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 20,
               "Title": "GlobalUsing.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\GlobalUsing.cs",
               "RelativeDocumentMoniker": "GlobalUsing.cs",
@@ -816,19 +649,181 @@
               "RelativeToolTip": "GlobalUsing.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-14T18:32:38.699Z"
+              "WhenOpened": "2025-06-14T18:32:38.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAQwFgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T09:53:29.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CloudinaryOptionsVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\CloudinaryViewModels\\CloudinaryOptionsVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\CloudinaryViewModels\\CloudinaryOptionsVM.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\CloudinaryViewModels\\CloudinaryOptionsVM.cs",
+              "RelativeToolTip": "ViewModels\\CloudinaryViewModels\\CloudinaryOptionsVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T13:26:00.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "GenreController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Controllers\\GenreController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\GenreController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Controllers\\GenreController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\GenreController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAswFsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T20:58:26.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "VideoGetVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\VideoViewModels\\VideoGetVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\VideoViewModels\\VideoGetVM.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\VideoViewModels\\VideoGetVM.cs",
+              "RelativeToolTip": "ViewModels\\VideoViewModels\\VideoGetVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T19:07:03.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "VideoDetailVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\VideoViewModels\\VideoDetailVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\VideoViewModels\\VideoDetailVM.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\VideoViewModels\\VideoDetailVM.cs",
+              "RelativeToolTip": "ViewModels\\VideoViewModels\\VideoDetailVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T14:13:41.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "TagUpdateVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\TagViewModels\\TagUpdateVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\TagViewModels\\TagUpdateVM.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\TagViewModels\\TagUpdateVM.cs",
+              "RelativeToolTip": "ViewModels\\TagViewModels\\TagUpdateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T19:18:49.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "TagGetVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\TagViewModels\\TagGetVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\TagViewModels\\TagGetVM.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\TagViewModels\\TagGetVM.cs",
+              "RelativeToolTip": "ViewModels\\TagViewModels\\TagGetVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T19:18:23.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "TagCreateVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\TagViewModels\\TagCreateVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\TagViewModels\\TagCreateVM.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\TagViewModels\\TagCreateVM.cs",
+              "RelativeToolTip": "ViewModels\\TagViewModels\\TagCreateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T19:18:38.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "TagProfile.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Profiles\\TagProfile.cs",
+              "RelativeDocumentMoniker": "Profiles\\TagProfile.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Profiles\\TagProfile.cs",
+              "RelativeToolTip": "Profiles\\TagProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T13:06:20.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "GenreProfile.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Profiles\\GenreProfile.cs",
+              "RelativeDocumentMoniker": "Profiles\\GenreProfile.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Profiles\\GenreProfile.cs",
+              "RelativeToolTip": "Profiles\\GenreProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T22:19:08.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "GenreCreateVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\GenreViewModels\\GenreCreateVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\GenreViewModels\\GenreCreateVM.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\GenreViewModels\\GenreCreateVM.cs",
+              "RelativeToolTip": "ViewModels\\GenreViewModels\\GenreCreateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T19:13:14.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "GenreUpdateVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\GenreViewModels\\GenreUpdateVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\GenreViewModels\\GenreUpdateVM.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\GenreViewModels\\GenreUpdateVM.cs",
+              "RelativeToolTip": "ViewModels\\GenreViewModels\\GenreUpdateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T19:13:37.683Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 32,
-              "Title": "WatchList.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\WatchList.cs",
-              "RelativeDocumentMoniker": "Models\\WatchList.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\WatchList.cs",
-              "RelativeToolTip": "Models\\WatchList.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABgAAAAAAAAAA==",
+              "Title": "GenreGetVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\GenreViewModels\\GenreGetVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\GenreViewModels\\GenreGetVM.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\GenreViewModels\\GenreGetVM.cs",
+              "RelativeToolTip": "ViewModels\\GenreViewModels\\GenreGetVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-12T16:20:18.635Z"
+              "WhenOpened": "2025-06-19T12:42:06.899Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -840,83 +835,302 @@
               "RelativeToolTip": "Models\\Tag.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-13T14:04:13.486Z"
+              "WhenOpened": "2025-06-13T14:04:13.486Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 34,
+              "Title": "UserSubscription.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\UserSubscription.cs",
+              "RelativeDocumentMoniker": "Models\\UserSubscription.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\UserSubscription.cs",
+              "RelativeToolTip": "Models\\UserSubscription.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T16:52:04.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
               "Title": "FileValidator.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Helpers\\FileValidator.cs",
               "RelativeDocumentMoniker": "Helpers\\FileValidator.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Helpers\\FileValidator.cs",
               "RelativeToolTip": "Helpers\\FileValidator.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-18T14:20:44.953Z"
+              "WhenOpened": "2025-06-18T14:20:44.953Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
-              "Title": "VideoActor.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\VideoActor.cs",
-              "RelativeDocumentMoniker": "Models\\VideoActor.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\VideoActor.cs",
-              "RelativeToolTip": "Models\\VideoActor.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAYwAQAAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-12T16:31:12.149Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 40,
-              "Title": "VideoGetVM.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\VideoViewModels\\VideoGetVM.cs",
-              "RelativeDocumentMoniker": "ViewModels\\VideoViewModels\\VideoGetVM.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\VideoViewModels\\VideoGetVM.cs",
-              "RelativeToolTip": "ViewModels\\VideoViewModels\\VideoGetVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-14T19:07:03.855Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 41,
-              "Title": "CloudinaryService.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Services\\CloudinaryService.cs",
-              "RelativeDocumentMoniker": "Services\\CloudinaryService.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Services\\CloudinaryService.cs",
-              "RelativeToolTip": "Services\\CloudinaryService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-18T13:27:50.656Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 43,
-              "Title": "HomeLocalizer.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Localizers\\HomeLocalizer.cs",
-              "RelativeDocumentMoniker": "Localizers\\HomeLocalizer.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Localizers\\HomeLocalizer.cs",
-              "RelativeToolTip": "Localizers\\HomeLocalizer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-17T14:58:15.385Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 36,
               "Title": "SeedService.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Services\\SeedService.cs",
               "RelativeDocumentMoniker": "Services\\SeedService.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Services\\SeedService.cs",
               "RelativeToolTip": "Services\\SeedService.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA8AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-06-15T20:52:08.723Z"
             },
             {
               "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "HomeLocalizer.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Localizers\\HomeLocalizer.cs",
+              "RelativeDocumentMoniker": "Localizers\\HomeLocalizer.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Localizers\\HomeLocalizer.cs",
+              "RelativeToolTip": "Localizers\\HomeLocalizer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T14:58:15.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "VideoUpdateVMValidator.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Validators\\VideoValidators\\VideoUpdateVMValidator.cs",
+              "RelativeDocumentMoniker": "Validators\\VideoValidators\\VideoUpdateVMValidator.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Validators\\VideoValidators\\VideoUpdateVMValidator.cs",
+              "RelativeToolTip": "Validators\\VideoValidators\\VideoUpdateVMValidator.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwDYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T13:07:52.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "VideoUpdateVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\VideoViewModels\\VideoUpdateVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\VideoViewModels\\VideoUpdateVM.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\VideoViewModels\\VideoUpdateVM.cs",
+              "RelativeToolTip": "ViewModels\\VideoViewModels\\VideoUpdateVM.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwA0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T19:07:16.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Video.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\Video.cs",
+              "RelativeDocumentMoniker": "Models\\Video.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\Video.cs",
+              "RelativeToolTip": "Models\\Video.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA+wBkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T15:29:23.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "UserSubscriptionUpdateVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\UserSubscriptionViewModels\\UserSubscriptionUpdateVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\UserSubscriptionViewModels\\UserSubscriptionUpdateVM.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\UserSubscriptionViewModels\\UserSubscriptionUpdateVM.cs",
+              "RelativeToolTip": "ViewModels\\UserSubscriptionViewModels\\UserSubscriptionUpdateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T19:19:57.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "UserSubscriptionGetVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\UserSubscriptionViewModels\\UserSubscriptionGetVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\UserSubscriptionViewModels\\UserSubscriptionGetVM.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\UserSubscriptionViewModels\\UserSubscriptionGetVM.cs",
+              "RelativeToolTip": "ViewModels\\UserSubscriptionViewModels\\UserSubscriptionGetVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T19:19:40.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "UserSubscriptionCreateVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\UserSubscriptionViewModels\\UserSubscriptionCreateVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\UserSubscriptionViewModels\\UserSubscriptionCreateVM.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\UserSubscriptionViewModels\\UserSubscriptionCreateVM.cs",
+              "RelativeToolTip": "ViewModels\\UserSubscriptionViewModels\\UserSubscriptionCreateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T19:19:48.698Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 44,
+              "Title": "CommentDetailVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\CommentViewModels\\CommentDetailVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\CommentViewModels\\CommentDetailVM.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\CommentViewModels\\CommentDetailVM.cs",
+              "RelativeToolTip": "ViewModels\\CommentViewModels\\CommentDetailVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T16:52:05.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\DataAccesLayer\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "DataAccesLayer\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\DataAccesLayer\\AppDbContext.cs",
+              "RelativeToolTip": "DataAccesLayer\\AppDbContext.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T17:24:27.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-13T13:06:14.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-16T14:23:04.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "_AccountLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Views\\Shared\\_AccountLayout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_AccountLayout.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Views\\Shared\\_AccountLayout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_AccountLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-16T15:39:35.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAqwI0AAAB9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-12T13:23:04.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Views\\Genre\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Genre\\Index.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Views\\Genre\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Genre\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-16T21:01:15.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Views\\Genre\\Update.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Genre\\Update.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Views\\Genre\\Update.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Genre\\Update.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-16T23:20:50.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "20250618150633_Init.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Migrations\\20250618150633_Init.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250618150633_Init.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Migrations\\20250618150633_Init.cs",
+              "RelativeToolTip": "Migrations\\20250618150633_Init.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAowA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T15:06:34.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "VideoGenre.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\VideoGenre.cs",
+              "RelativeDocumentMoniker": "Models\\VideoGenre.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\VideoGenre.cs",
+              "RelativeToolTip": "Models\\VideoGenre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T16:03:35.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "VideoTag.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\VideoTag.cs",
+              "RelativeDocumentMoniker": "Models\\VideoTag.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\VideoTag.cs",
+              "RelativeToolTip": "Models\\VideoTag.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T14:04:21.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "VideoWatchList.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\VideoWatchList.cs",
+              "RelativeDocumentMoniker": "Models\\VideoWatchList.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\VideoWatchList.cs",
+              "RelativeToolTip": "Models\\VideoWatchList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T14:28:54.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "20250618145404_AddedVideoWatchListTable.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Migrations\\20250618145404_AddedVideoWatchListTable.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250618145404_AddedVideoWatchListTable.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Migrations\\20250618145404_AddedVideoWatchListTable.cs",
+              "RelativeToolTip": "Migrations\\20250618145404_AddedVideoWatchListTable.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T14:54:05.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "WatchList.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\WatchList.cs",
+              "RelativeDocumentMoniker": "Models\\WatchList.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\WatchList.cs",
+              "RelativeToolTip": "Models\\WatchList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T16:20:18.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
               "Title": "AccountController.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Controllers\\AccountController.cs",
               "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
@@ -928,7 +1142,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 59,
               "Title": "HomeController.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
@@ -940,7 +1154,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 49,
+              "DocumentIndex": 63,
               "Title": "RegisterValidator.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Validators\\AccountValidators\\RegisterValidator.cs",
               "RelativeDocumentMoniker": "Validators\\AccountValidators\\RegisterValidator.cs",
@@ -952,7 +1166,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 61,
               "Title": "FinalProject.csproj",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\FinalProject.csproj",
               "RelativeDocumentMoniker": "FinalProject.csproj",
@@ -964,7 +1178,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 60,
               "Title": "banner1.webp",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\images\\movies\\banner1.webp",
               "RelativeDocumentMoniker": "wwwroot\\images\\movies\\banner1.webp",
@@ -975,7 +1189,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 62,
               "Title": "style.css",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\css\\style.css",
               "RelativeDocumentMoniker": "wwwroot\\css\\style.css",
@@ -987,7 +1201,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 50,
+              "DocumentIndex": 64,
               "Title": "LoginValidator.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Validators\\AccountValidators\\LoginValidator.cs",
               "RelativeDocumentMoniker": "Validators\\AccountValidators\\LoginValidator.cs",
@@ -999,7 +1213,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 52,
+              "DocumentIndex": 65,
               "Title": "ActorCreateVMValidator.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Validators\\ActorValidators\\ActorCreateVMValidator.cs",
               "RelativeDocumentMoniker": "Validators\\ActorValidators\\ActorCreateVMValidator.cs",
@@ -1011,19 +1225,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 51,
-              "Title": "GenreProfile.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Profiles\\GenreProfile.cs",
-              "RelativeDocumentMoniker": "Profiles\\GenreProfile.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Profiles\\GenreProfile.cs",
-              "RelativeToolTip": "Profiles\\GenreProfile.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-16T22:19:08.308Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 53,
+              "DocumentIndex": 66,
               "Title": "BaseVM.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\CommonViewModel\\BaseVM.cs",
               "RelativeDocumentMoniker": "ViewModels\\CommonViewModel\\BaseVM.cs",
@@ -1035,7 +1237,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 54,
+              "DocumentIndex": 67,
               "Title": "DashboardController.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Controllers\\DashboardController.cs",
               "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\DashboardController.cs",
@@ -1047,7 +1249,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 55,
+              "DocumentIndex": 68,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
               "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
@@ -1059,7 +1261,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 56,
+              "DocumentIndex": 69,
               "Title": "launchSettings.json",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "Properties\\launchSettings.json",
@@ -1071,7 +1273,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 57,
+              "DocumentIndex": 70,
               "Title": "FinalProject",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\FinalProject.csproj",
               "RelativeDocumentMoniker": "FinalProject.csproj",
@@ -1082,19 +1284,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 62,
-              "Title": "GenreUpdateVM.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\GenreViewModels\\GenreUpdateVM.cs",
-              "RelativeDocumentMoniker": "ViewModels\\GenreViewModels\\GenreUpdateVM.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\GenreViewModels\\GenreUpdateVM.cs",
-              "RelativeToolTip": "ViewModels\\GenreViewModels\\GenreUpdateVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-14T19:13:37.683Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 61,
+              "DocumentIndex": 74,
               "Title": "_ViewImports.cshtml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Views\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
@@ -1106,7 +1296,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 60,
+              "DocumentIndex": 73,
               "Title": "_ViewImports.cshtml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Views\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "Areas\\Admin\\Views\\_ViewImports.cshtml",
@@ -1118,7 +1308,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 58,
+              "DocumentIndex": 71,
               "Title": "Create.cshtml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Views\\Genre\\Create.cshtml",
               "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Genre\\Create.cshtml",
@@ -1130,7 +1320,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 59,
+              "DocumentIndex": 72,
               "Title": "Delete.cshtml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Views\\Genre\\Delete.cshtml",
               "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Genre\\Delete.cshtml",
@@ -1142,19 +1332,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 63,
-              "Title": "GenreGetVM.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\GenreViewModels\\GenreGetVM.cs",
-              "RelativeDocumentMoniker": "ViewModels\\GenreViewModels\\GenreGetVM.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\GenreViewModels\\GenreGetVM.cs",
-              "RelativeToolTip": "ViewModels\\GenreViewModels\\GenreGetVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-14T19:13:01.666Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 64,
+              "DocumentIndex": 75,
               "Title": "Genre.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\Genre.cs",
               "RelativeDocumentMoniker": "Models\\Genre.cs",
@@ -1166,7 +1344,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 65,
+              "DocumentIndex": 76,
               "Title": "RegisterVM.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\AccountViewModels\\RegisterVM.cs",
               "RelativeDocumentMoniker": "ViewModels\\AccountViewModels\\RegisterVM.cs",
@@ -1178,7 +1356,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 66,
+              "DocumentIndex": 77,
               "Title": "Register.cshtml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Views\\Account\\Register.cshtml",
               "RelativeDocumentMoniker": "Views\\Account\\Register.cshtml",
@@ -1190,7 +1368,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 67,
+              "DocumentIndex": 78,
               "Title": "Login.cshtml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Views\\Account\\Login.cshtml",
               "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
@@ -1202,7 +1380,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 68,
+              "DocumentIndex": 79,
               "Title": "LoginVM.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\AccountViewModels\\LoginVM.cs",
               "RelativeDocumentMoniker": "ViewModels\\AccountViewModels\\LoginVM.cs",
@@ -1214,7 +1392,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 69,
+              "DocumentIndex": 80,
               "Title": "account.css",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\css\\account.css",
               "RelativeDocumentMoniker": "wwwroot\\css\\account.css",
@@ -1226,7 +1404,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 70,
+              "DocumentIndex": 81,
               "Title": "ChangePasswordVM.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\AccountViewModels\\ChangePasswordVM.cs",
               "RelativeDocumentMoniker": "ViewModels\\AccountViewModels\\ChangePasswordVM.cs",
@@ -1238,7 +1416,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 71,
+              "DocumentIndex": 82,
               "Title": "SubscriptionPlan.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\SubscriptionPlan.cs",
               "RelativeDocumentMoniker": "Models\\SubscriptionPlan.cs",
@@ -1250,7 +1428,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 72,
+              "DocumentIndex": 83,
               "Title": "SubscriptionPlanUpdateVM.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\SubscriptionPlanViewModels\\SubscriptionPlanUpdateVM.cs",
               "RelativeDocumentMoniker": "ViewModels\\SubscriptionPlanViewModels\\SubscriptionPlanUpdateVM.cs",
@@ -1262,7 +1440,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 73,
+              "DocumentIndex": 84,
               "Title": "SubscriptionPlanGetVM.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\SubscriptionPlanViewModels\\SubscriptionPlanGetVM.cs",
               "RelativeDocumentMoniker": "ViewModels\\SubscriptionPlanViewModels\\SubscriptionPlanGetVM.cs",
@@ -1274,7 +1452,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 74,
+              "DocumentIndex": 85,
               "Title": "SubscriptionPlanCreateVM.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\SubscriptionPlanViewModels\\SubscriptionPlanCreateVM.cs",
               "RelativeDocumentMoniker": "ViewModels\\SubscriptionPlanViewModels\\SubscriptionPlanCreateVM.cs",
@@ -1286,19 +1464,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 75,
-              "Title": "ActorDetailVM.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\ActorViewModels\\ActorDetailVM.cs",
-              "RelativeDocumentMoniker": "ViewModels\\ActorViewModels\\ActorDetailVM.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\ActorViewModels\\ActorDetailVM.cs",
-              "RelativeToolTip": "ViewModels\\ActorViewModels\\ActorDetailVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-15T16:56:48.481Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 76,
+              "DocumentIndex": 86,
               "Title": "Comment.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\Comment.cs",
               "RelativeDocumentMoniker": "Models\\Comment.cs",
@@ -1310,31 +1476,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 77,
-              "Title": "Actor.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\Actor.cs",
-              "RelativeDocumentMoniker": "Models\\Actor.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\Actor.cs",
-              "RelativeToolTip": "Models\\Actor.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-12T16:27:56.531Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 78,
-              "Title": "AppUser.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\AppUser.cs",
-              "RelativeDocumentMoniker": "Models\\AppUser.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\AppUser.cs",
-              "RelativeToolTip": "Models\\AppUser.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-12T16:50:41.912Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 79,
+              "DocumentIndex": 87,
               "Title": "CommentGetVM.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\CommentViewModels\\CommentGetVM.cs",
               "RelativeDocumentMoniker": "ViewModels\\CommentViewModels\\CommentGetVM.cs",
@@ -1346,7 +1488,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 80,
+              "DocumentIndex": 88,
               "Title": "VideoConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Configurations\\VideoConfiguration.cs",
               "RelativeDocumentMoniker": "Configurations\\VideoConfiguration.cs",
@@ -1358,7 +1500,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 81,
+              "DocumentIndex": 89,
               "Title": "SubscriptionPlanConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Configurations\\SubscriptionPlanConfiguration.cs",
               "RelativeDocumentMoniker": "Configurations\\SubscriptionPlanConfiguration.cs",
@@ -1370,7 +1512,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 82,
+              "DocumentIndex": 90,
               "Title": "_ViewStart.cshtml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Areas\\Admin\\Views\\_ViewStart.cshtml",
               "RelativeDocumentMoniker": "Areas\\Admin\\Views\\_ViewStart.cshtml",
@@ -1382,79 +1524,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 83,
-              "Title": "ActorCreateVM.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\ActorViewModels\\ActorCreateVM.cs",
-              "RelativeDocumentMoniker": "ViewModels\\ActorViewModels\\ActorCreateVM.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\ActorViewModels\\ActorCreateVM.cs",
-              "RelativeToolTip": "ViewModels\\ActorViewModels\\ActorCreateVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-14T19:17:33.23Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 84,
-              "Title": "ActorUpdateVM.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\ActorViewModels\\ActorUpdateVM.cs",
-              "RelativeDocumentMoniker": "ViewModels\\ActorViewModels\\ActorUpdateVM.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\ActorViewModels\\ActorUpdateVM.cs",
-              "RelativeToolTip": "ViewModels\\ActorViewModels\\ActorUpdateVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAxAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-14T19:17:44.683Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 85,
-              "Title": "ActorGetVM.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\ActorViewModels\\ActorGetVM.cs",
-              "RelativeDocumentMoniker": "ViewModels\\ActorViewModels\\ActorGetVM.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\ActorViewModels\\ActorGetVM.cs",
-              "RelativeToolTip": "ViewModels\\ActorViewModels\\ActorGetVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-14T19:16:53.455Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 86,
-              "Title": "TagCreateVM.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\TagViewModels\\TagCreateVM.cs",
-              "RelativeDocumentMoniker": "ViewModels\\TagViewModels\\TagCreateVM.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\TagViewModels\\TagCreateVM.cs",
-              "RelativeToolTip": "ViewModels\\TagViewModels\\TagCreateVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-14T19:18:38.614Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 87,
-              "Title": "TagUpdateVM.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\TagViewModels\\TagUpdateVM.cs",
-              "RelativeDocumentMoniker": "ViewModels\\TagViewModels\\TagUpdateVM.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\TagViewModels\\TagUpdateVM.cs",
-              "RelativeToolTip": "ViewModels\\TagViewModels\\TagUpdateVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-14T19:18:49.712Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 88,
-              "Title": "TagGetVM.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\TagViewModels\\TagGetVM.cs",
-              "RelativeDocumentMoniker": "ViewModels\\TagViewModels\\TagGetVM.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\ViewModels\\TagViewModels\\TagGetVM.cs",
-              "RelativeToolTip": "ViewModels\\TagViewModels\\TagGetVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-14T19:18:23.098Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 89,
+              "DocumentIndex": 91,
               "Title": "20250614183446_AddedEntityTables.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Migrations\\20250614183446_AddedEntityTables.cs",
               "RelativeDocumentMoniker": "Migrations\\20250614183446_AddedEntityTables.cs",
@@ -1465,7 +1535,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 90,
+              "DocumentIndex": 92,
               "Title": "20250614183005_AddedEntityTables.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Migrations\\20250614183005_AddedEntityTables.cs",
               "RelativeDocumentMoniker": "Migrations\\20250614183005_AddedEntityTables.cs",
@@ -1476,7 +1546,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 91,
+              "DocumentIndex": 93,
               "Title": "BaseEntity.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Models\\Common\\BaseEntity.cs",
               "RelativeDocumentMoniker": "Models\\Common\\BaseEntity.cs",
@@ -1488,7 +1558,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 92,
+              "DocumentIndex": 94,
               "Title": "_ViewStart.cshtml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\Views\\_ViewStart.cshtml",
               "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
@@ -1497,10 +1567,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-06-12T13:25:25.348Z"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
             }
           ]
         }

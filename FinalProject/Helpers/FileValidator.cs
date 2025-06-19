@@ -7,5 +7,6 @@
 
         public static bool CheckType(this IFormFile file, string type = "image")
             => file.ContentType.Contains(type);
+
     }
 }

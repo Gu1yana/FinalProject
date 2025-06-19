@@ -12,7 +12,7 @@ namespace FinalProject.Profiles
                 .ForMember(x => x.Tags, x => x.MapFrom(x => x.VideoTags.Select(x => x.Tag.Name)))
                 .ForMember(x => x.Actors, x => x.MapFrom(x => x.VideoActors.Select(x => new ActorDetailVM()
                 {
-                    Fullname = x.Actor.FullName,
+                    FullName = x.Actor.FullName,
                     ImageUrl = x.Actor.ImageUrl
                 })))
                 .ReverseMap();

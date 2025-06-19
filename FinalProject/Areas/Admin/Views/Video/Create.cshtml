@@ -1,69 +1,138 @@
 ﻿@model VideoCreateVM
 
-
-<h4>VideoCreateVM</h4>
+<h4>Add New Video</h4>
 <hr />
 <div class="row">
-    <div class="col-md-4">
+    <div class="col-md-6">
         <form asp-action="Create" method="post" enctype="multipart/form-data">
             <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
             <div class="form-group">
-                <label asp-for="Title" class="control-label"></label>
+                <label asp-for="Title"></label>
                 <input asp-for="Title" class="form-control" />
                 <span asp-validation-for="Title" class="text-danger"></span>
             </div>
+
             <div class="form-group">
-                <label asp-for="ThumbnailImageFile" class="control-label"></label>
-                <input asp-for="ThumbnailImageFile" class="form-control" />
+                <label asp-for="ThumbnailImageFile"></label>
+                <input asp-for="ThumbnailImageFile" type="file" class="form-control" />
                 <span asp-validation-for="ThumbnailImageFile" class="text-danger"></span>
             </div>
+
             <div class="form-group">
-                <label asp-for="VideoFile" class="control-label"></label>
-                <input asp-for="VideoFile" class="form-control" />
+                <label asp-for="VideoFile"></label>
+                <input asp-for="VideoFile" type="file" class="form-control" />
                 <span asp-validation-for="VideoFile" class="text-danger"></span>
             </div>
+
             <div class="form-group">
-                <label asp-for="TrailerFile" class="control-label"></label>
-                <input asp-for="TrailerFile" class="form-control" />
+                <label asp-for="TrailerFile"></label>
+                <input asp-for="TrailerFile" type="file" class="form-control" />
                 <span asp-validation-for="TrailerFile" class="text-danger"></span>
             </div>
+
             <div class="form-group">
-                <label asp-for="Description" class="control-label"></label>
-                <input asp-for="Description" class="form-control" />
+                <label asp-for="Description"></label>
+                <textarea asp-for="Description" class="form-control"></textarea>
                 <span asp-validation-for="Description" class="text-danger"></span>
             </div>
+
             <div class="form-group">
-                <label asp-for="Duration"></label>
-                <input asp-for="Duration" name="DurationString" type="time" step="1" class="form-control" placeholder="hh:mm:ss" />
+                <label>Duration (hh:mm:ss)</label>
+                <input name="DurationString" type="text" class="form-control" placeholder="hh:mm:ss" />
                 <span asp-validation-for="Duration" class="text-danger"></span>
             </div>
+
             <div class="form-group">
-                <label asp-for="ReleaseDate" class="control-label"></label>
-                <input asp-for="ReleaseDate" class="form-control" />
+                <label asp-for="ReleaseDate"></label>
+                <input asp-for="ReleaseDate" type="date" class="form-control" />
                 <span asp-validation-for="ReleaseDate" class="text-danger"></span>
             </div>
+
             <div class="form-group">
-                <label asp-for="Language" class="control-label"></label>
+                <label asp-for="Language"></label>
                 <input asp-for="Language" class="form-control" />
                 <span asp-validation-for="Language" class="text-danger"></span>
             </div>
+
             <div class="form-group">
-                <label asp-for="AgeRestriction" class="control-label"></label>
+                <label asp-for="AgeRestriction"></label>
                 <input asp-for="AgeRestriction" class="form-control" />
                 <span asp-validation-for="AgeRestriction" class="text-danger"></span>
             </div>
+
             <div class="form-group form-check">
-                <label class="form-check-label">
-                    <input class="form-check-input" asp-for="IsSlider" /> @Html.DisplayNameFor(model => model.IsSlider)
-                </label>
+                <input asp-for="IsSlider" class="form-check-input" />
+                <label asp-for="IsSlider" class="form-check-label"></label>
             </div>
+
+            <!-- Genres -->
             <div class="form-group">
+                <label>Genres</label>
+                <select asp-for="GenreIds" asp-items="new MultiSelectList(ViewBag.Genres, nameof(GenreGetVM.Id), nameof(GenreGetVM.Name))" class="form-control" multiple></select>
+                <span asp-validation-for="GenreIds" class="text-danger"></span>
+            </div>
+
+            <!-- Tags -->
+            <div class="form-group">
+                <label>Tags</label>
+                <select asp-for="TagIds" asp-items="new MultiSelectList(ViewBag.Tags, nameof(TagGetVM.Id), nameof(TagGetVM.Name))" class="form-control" multiple></select>
+                <span asp-validation-for="TagIds" class="text-danger"></span>
+            </div>
+
+            <!-- Actors seçimi -->
+            <div class="form-group">
+                <label>Actors</label>
+                <select id="actorsSelect" asp-for="ActorIds" asp-items="new MultiSelectList(ViewBag.Actors, nameof(ActorGetVM.Id), nameof(ActorGetVM.FullName))" class="form-control" multiple></select>
+                <span asp-validation-for="ActorIds" class="text-danger"></span>
+            </div>
+
+            <!-- Burada hər seçilmiş actor üçün rolename inputları göstəriləcək -->
+            <div id="actorRolesContainer"></div>
+
+            <div class="form-group mt-3">
                 <button type="submit" class="btn btn-primary">Create</button>
+                <a asp-action="Index" class="btn btn-secondary">Back</a>
             </div>
         </form>
     </div>
 </div>
 
-<div>
-    <a asp-action="Index">Back to List</a>
-</div>
+<script>
+    const actorsSelect = document.getElementById('actorsSelect');
+    const rolesContainer = document.getElementById('actorRolesContainer');
+
+    function updateRoleInputs() {
+        rolesContainer.innerHTML = ''; // əvvəlkiləri təmizlə
+        for (const option of actorsSelect.selectedOptions) {
+            const actorId = option.value;
+            const actorName = option.text;
+
+            // input üçün unikal name lazım: ActorRoleNames
+            // çünki form postda list olaraq gələcək
+            const div = document.createElement('div');
+            div.className = 'form-group';
+
+            const label = document.createElement('label');
+            label.textContent = `Role Name for ${actorName}`;
+            label.htmlFor = `roleName_${actorId}`;
+
+            const input = document.createElement('input');
+            input.type = 'text';
+            input.name = 'ActorRoleNames';
+            input.id = `roleName_${actorId}`;
+            input.className = 'form-control';
+            input.placeholder = `Role name for ${actorName}`;
+
+            div.appendChild(label);
+            div.appendChild(input);
+
+            rolesContainer.appendChild(div);
+        }
+    }
+
+    actorsSelect.addEventListener('change', updateRoleInputs);
+
+    // Səhifə yüklənəndə inputları yaradaq əgər artıq seçim varsa
+    document.addEventListener('DOMContentLoaded', updateRoleInputs);
+</script>

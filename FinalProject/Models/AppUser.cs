@@ -4,5 +4,6 @@ namespace FinalProject.Models
 {
     public class AppUser:IdentityUser
     {
+
     }
 }

@@ -117,12 +117,32 @@ public class VideoController : Controller
         foreach (var tagId in vm.TagIds)
             video.VideoTags.Add(new VideoTag { TagId = tagId, Video = video });
 
-        foreach (var actorId in vm.ActorIds)
-            video.VideoActors.Add(new VideoActor { ActorId = actorId, Video = video });
+        for (int i = 0; i < vm.ActorIds.Count; i++)
+        {
+            var actorId = vm.ActorIds[i];
+            var roleName = vm.ActorRoleNames.ElementAtOrDefault(i);
 
-        video.ThumbnailImage = await _cloudinaryService.FileCreateAsync(vm.ThumbnailImageFile);
-        video.VideoUrl = await _cloudinaryService.FileCreateAsync(vm.VideoFile);
-        video.TrailerUrl = await _cloudinaryService.FileCreateAsync(vm.TrailerFile);
+            if (string.IsNullOrWhiteSpace(roleName))
+            {
+                ModelState.AddModelError($"ActorRoleNames[{i}]", "Role name is required for each actor.");
+                await _setViewBagItemsAsync();
+                return View(vm);
+            }
+
+            video.VideoActors.Add(new VideoActor
+            {
+                ActorId = actorId,
+                Video = video,
+                RoleName = roleName
+            });
+        }
+
+        if (vm.ThumbnailImageFile != null)
+            video.ThumbnailImage = await _cloudinaryService.FileCreateAsync(vm.ThumbnailImageFile);
+        if (vm.VideoFile != null)
+            video.VideoUrl = await _cloudinaryService.FileCreateAsync(vm.VideoFile);
+        if (vm.TrailerFile != null)
+            video.TrailerUrl = await _cloudinaryService.FileCreateAsync(vm.TrailerFile);
 
         await _context.Videos.AddAsync(video);
         await _context.SaveChangesAsync();
