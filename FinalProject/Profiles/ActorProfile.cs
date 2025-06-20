@@ -10,6 +10,7 @@ public class ActorProfile:Profile
         CreateMap<Actor, ActorGetVM>().ReverseMap();
         CreateMap<Actor, ActorCreateVM>().ReverseMap();
         CreateMap<Actor,ActorUpdateVM>().ReverseMap();
+        CreateMap<Actor, ActorDetailVM>().ReverseMap();
         CreateMap<VideoActor, ActorDetailVM>()
             .ForMember(x => x.FullName, x => x.MapFrom(x => x.Actor.FullName))
             .ForMember(x => x.RoleName, x => x.MapFrom(x => x.RoleName))

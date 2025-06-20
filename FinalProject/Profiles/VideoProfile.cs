@@ -13,7 +13,15 @@ namespace FinalProject.Profiles
                 .ForMember(x => x.Actors, x => x.MapFrom(x => x.VideoActors.Select(x => new ActorDetailVM()
                 {
                     FullName = x.Actor.FullName,
-                    ImageUrl = x.Actor.ImageUrl
+                    ImageUrl = x.Actor.ImageUrl,
+                    RoleName=x.RoleName,
+                })))
+                .ForMember(x=>x.Comments, x=>x.MapFrom(x=>x.Comments.Select(x=>new CommentDetailVM()
+                {
+                    UserName=x.AppUser.UserName,
+                    CreatedAt=x.CreatedAt,
+                    Rating=x.Rating,
+                    Text=x.Text
                 })))
                 .ReverseMap();
 

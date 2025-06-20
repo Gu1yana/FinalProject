@@ -55,14 +55,25 @@ namespace FinalProject.Validators
                 .InclusiveBetween((byte)0, (byte)18)
                 .WithMessage("Age restriction must be between 0 and 18.");
 
-            RuleFor(x => x.TagIds)
-                .NotEmpty().WithMessage("Select at least one tag");
+            RuleFor(x => x.Tags)
+                .Must(tags => tags.Any(t => t.IsSelected))
+                .WithMessage("Select at least one tag");
 
-            RuleFor(x => x.GenreIds)
-                .NotEmpty().WithMessage("Select at least one genre");
+            RuleFor(x => x.Genres)
+                .Must(genres => genres.Any(g => g.IsSelected))
+                .WithMessage("Select at least one genre");
 
-            RuleFor(x => x.ActorIds)
-                .NotEmpty().WithMessage("Select at least one actor");
+            RuleFor(x => x.Actors)
+                .Must(actors => actors.Any(a => a.IsSelected))
+                .WithMessage("Select at least one actor");
+
+            RuleForEach(x => x.Actors)
+                .Where(a => a.IsSelected)
+                .ChildRules(actor =>
+                {
+                    actor.RuleFor(x => x.RoleName)
+                         .NotEmpty().WithMessage("Role name is required for selected actors.");
+                });
         }
     }
 }

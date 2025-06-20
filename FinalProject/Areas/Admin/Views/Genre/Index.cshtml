@@ -24,8 +24,12 @@
                 <td>@genre.Name</td>
                 <td>@genre.VideosCount</td>
                 <td>
-                    <a asp-action="Update" asp-route-id="@genre.Id" class="btn btn-sm btn-warning">Update</a>
-                    <a asp-action="Delete" asp-route-id="@genre.Id" class="btn btn-sm btn-danger">Delete</a>
+                    <a asp-action="Update" asp-route-id="@genre.Id" class="btn btn-outline-warning btn-sm">
+                            <i class="fas fa-pen fa-xs"></i>
+                        </a>
+                        <a asp-action="Delete" asp-route-id="@genre.Id" class="btn btn-outline-danger btn-sm">
+                            <i class="fas fa-trash fa-xs"></i>
+                            </a>
                 </td>
             </tr>
         }

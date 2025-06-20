@@ -1,0 +1,81 @@
+﻿@model List<ActorGetVM>
+
+<h2>Actors List</h2>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Create New Actor</a>
+</p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>No</th>
+            <th>Full Name</th>
+            <th>Image</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (Model != null && Model.Count > 0)
+        {
+            int i = 1;
+            foreach (var actor in Model)
+            {
+                <tr>
+                    <td>@i</td>
+                    <td>@actor.FullName</td>
+                    <td>
+                        <img src="@actor.ImageUrl" width="75" alt="Actor image" class="img-thumbnail" />
+                    </td>
+                    <td>
+                        <a asp-action="Update" asp-route-id="@actor.Id" class="btn btn-outline-warning btn-sm">
+                            <i class="fas fa-pen fa-xs"></i>
+                        </a>
+                        <!-- Delete button triggers modal -->
+                        <button class="btn btn-outline-danger btn-sm" data-bs-toggle="modal" data-bs-target="#deleteModal-@actor.Id">
+                            <i class="fas fa-trash fa-xs"></i>
+                        </button>
+                        <a asp-action="Detail" asp-route-id="@actor.Id" class="btn btn-outline-info btn-sm">
+                            <i class="fas fa-eye fa-xs"></i>
+                        </a>
+                    </td>
+                </tr>
+
+                i++;
+            }
+        }
+        else
+        {
+            <tr>
+                <td colspan="4" class="text-center">No actors found.</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+
+@if (Model != null && Model.Count > 0)
+{
+    foreach (var actor in Model)
+    {
+        <div class="modal fade" id="deleteModal-@actor.Id" tabindex="-1" aria-labelledby="deleteModalLabel-@actor.Id" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header bg-danger text-white">
+                        <h5 class="modal-title" id="deleteModalLabel-@actor.Id">Confirm Deletion</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        Are you sure you want to delete <strong>@actor.FullName</strong>? <br />
+                        This action will remove the actor from all related videos. <br />
+                        <em>Consider hiding instead of deleting.</em>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                        <a asp-action="Delete" asp-route-id="@actor.Id" class="btn btn-danger">Yes, Delete</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+}

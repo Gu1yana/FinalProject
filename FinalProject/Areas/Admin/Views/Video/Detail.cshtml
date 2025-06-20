@@ -1,0 +1,81 @@
+﻿@model VideoDetailVM
+
+@{
+    ViewData["Title"] = Model.Title;
+}
+
+<div class="container mt-4">
+    <h2>@Model.Title</h2>
+
+    <div class="row">
+        <div class="col-md-4">
+            <img src="@Model.ThumbnailImage" class="img-fluid rounded shadow" alt="@Model.Title poster" />
+        </div>
+
+        <div class="col-md-8">
+            <p><strong>Description:</strong> @Model.Description</p>
+            <p><strong>Release Date:</strong> @Model.ReleaseDate.ToString("yyyy-MM-dd")</p>
+            <p><strong>Duration:</strong> @Model.Duration.ToString(@"hh\:mm\:ss")</p>
+            <p><strong>Language:</strong> @Model.Language</p>
+            <p><strong>Age Restriction:</strong> @(Model.AgeRestriction.HasValue ? Model.AgeRestriction.Value.ToString() : "None")+</p>
+            <p><strong>View Count:</strong> @Model.ViewCount</p>
+            <p><strong>Rating:</strong> @Model.Rating</p>
+            <p><strong>Is in Slider:</strong> @(Model.IsSlider ? "Yes" : "No")</p>
+        </div>
+    </div>
+
+    <hr />
+
+    <h4>🎬 Genres</h4>
+    <ul>
+        @foreach (var genre in Model.Genres)
+        {
+            <li>@genre</li>
+        }
+    </ul>
+
+    <h4>🏷️ Tags</h4>
+    <ul>
+        @foreach (var tag in Model.Tags)
+        {
+            <li>@tag</li>
+        }
+    </ul>
+
+    <h4>🎭 Actors & Roles</h4>
+    <div class="row">
+        @foreach (var actor in Model.Actors)
+        {
+            <div class="col-md-3 text-center mb-3">
+                <img src="@actor.ImageUrl" class="img-thumbnail" alt="@actor.FullName" />
+                <p>@actor.FullName</p>
+                @* Əgər RoleName-i ViewModel-ə əlavə etsən, onu da göstərmək olar *@
+            </div>
+        }
+    </div>
+
+    <hr />
+
+    <h4>💬 Comments</h4>
+    @if (Model.Comments.Count == 0)
+    {
+        <p>No comments yet.</p>
+    }
+    else
+    {
+        <ul class="list-group">
+            @foreach (var comment in Model.Comments)
+            {
+                <li class="list-group-item">
+                    <strong>@comment.UserName</strong>: @comment.Text <br />
+                    <small class="text-muted">@comment.CreatedAt.ToString("g")</small>
+                </li>
+            }
+        </ul>
+    }
+    <div class="form-group mt-3">
+        <a asp-action="Index" class="btn btn-link text-decoration-none">
+            <i class="bi bi-arrow-left"></i> Back to list
+        </a>
+    </div>
+</div>

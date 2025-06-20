@@ -1,0 +1,45 @@
+﻿@model List<TagGetVM>
+
+<h2>Tags List</h2>
+
+<p>
+	<a asp-action="Create" class="btn btn-primary">Create New Tag</a>
+</p>
+
+<table class="table table-striped">
+	<thead>
+		<tr>
+			<th>No</th>
+			<th>Name</th>
+			<th>Actions</th>
+		</tr>
+	</thead>
+	<tbody>
+		@if (Model != null && Model.Count > 0)
+		{
+			int i = 1;
+			foreach (var tag in Model)
+			{
+				<tr>
+					<td>@i</td>
+					<td>@tag.Name</td>
+					<td>
+						<a asp-action="Update" asp-route-id="@tag.Id" class="btn btn-outline-warning btn-sm">
+							<i class="fas fa-pen fa-xs"></i>
+						</a>
+						<a asp-action="Delete" asp-route-id="@tag.Id" class="btn btn-outline-danger btn-sm">
+							<i class="fas fa-trash fa-xs"></i>
+						</a>
+					</td>
+				</tr>
+				i++;
+			}
+		}
+		else
+		{
+			<tr>
+				<td colspan="3" class="text-center">No tags found.</td>
+			</tr>
+		}
+	</tbody>
+</table>

@@ -14,8 +14,6 @@ public class VideoController : Controller
 {
     public readonly AppDbContext _context;
     public readonly IMapper _mapper;
-
-
     public readonly CloudinaryService _cloudinaryService;
     public VideoController(AppDbContext context, IMapper mapper, CloudinaryService cloudinaryServices)
     {
@@ -26,18 +24,69 @@ public class VideoController : Controller
     public async Task<IActionResult> Index()
     {
         var videos = await _context.Videos
-            .Include(x=>x.VideoGenres).ThenInclude(x=>x.Genre)
-            .Include(x=>x.VideoActors).ThenInclude(x=>x.Actor)
-            .Include(x=>x.VideoTags).ThenInclude(x=>x.Tag)
+            .Include(x => x.VideoGenres).ThenInclude(x => x.Genre)
+            .Include(x => x.VideoActors).ThenInclude(x => x.Actor)
+            .Include(x => x.VideoTags).ThenInclude(x => x.Tag)
             .ToListAsync();
         var vms = _mapper.Map<List<VideoGetVM>>(videos);
         return View(vms);
     }
     public async Task<IActionResult> Create()
     {
-        await _setViewBagItemsAsync();
-        return View();
+        var vm = new VideoCreateVM
+        {
+            Actors = await _context.Actors
+             .Select(a => new SelectableItemVM
+             {
+                 Id = a.Id,
+                 DisplayName = a.FullName
+             }).ToListAsync(),
+            Genres = await _context.Genres
+             .Select(g => new SelectableItemVM
+             {
+                 Id = g.Id,
+                 DisplayName = g.Name
+             }).ToListAsync(),
+            Tags = await _context.Tags
+             .Select(t => new SelectableItemVM
+             {
+                 Id = t.Id,
+                 DisplayName = t.Name
+             }).ToListAsync()
+        };
+
+        return View(vm);
     }
+    private async Task<VideoCreateVM> _prepareVMAsync(VideoCreateVM vm)
+    {
+        vm.Genres = await _context.Genres
+            .Select(g => new SelectableItemVM
+            {
+                Id = g.Id,
+                DisplayName = g.Name,
+                IsSelected = vm.Genres.Any(x => x.Id == g.Id && x.IsSelected)
+            }).ToListAsync();
+
+        vm.Tags = await _context.Tags
+            .Select(t => new SelectableItemVM
+            {
+                Id = t.Id,
+                DisplayName = t.Name,
+                IsSelected = vm.Tags.Any(x => x.Id == t.Id && x.IsSelected)
+            }).ToListAsync();
+
+        vm.Actors = await _context.Actors
+            .Select(a => new SelectableItemVM
+            {
+                Id = a.Id,
+                DisplayName = a.FullName,
+                IsSelected = vm.Actors.Any(x => x.Id == a.Id && x.IsSelected),
+                RoleName = vm.Actors.FirstOrDefault(x => x.Id == a.Id)!.RoleName
+            }).ToListAsync();
+
+        return vm;
+    }
+
     private async Task _setViewBagItemsAsync()
     {
         var genres = await _context.Genres.ToListAsync();
@@ -53,6 +102,11 @@ public class VideoController : Controller
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Create(VideoCreateVM vm, string DurationString)
     {
+        if (!ModelState.IsValid)
+        {
+            vm = await _prepareVMAsync(vm);
+            return View(vm);
+        }
         if (TimeSpan.TryParse(DurationString, out var duration))
         {
             vm.Duration = duration;
@@ -63,80 +117,91 @@ public class VideoController : Controller
         }
 
         #region Validations
+        // Thumbnail yoxlamaları
+        if (vm.ThumbnailImageFile is not null)
+        {
+            if (!vm.ThumbnailImageFile.CheckSize(2))
+            {
+                ModelState.AddModelError("ThumbnailImageFile", "Thumbnail image size must be less than 2 MB");
+            }
+            if (!vm.ThumbnailImageFile.CheckType("image"))
+            {
+                ModelState.AddModelError("ThumbnailImageFile", "Thumbnail must be an image");
+            }
+        }
+
+        // Seçilmiş janrların mövcudluğunu yoxla
+        foreach (var genre in vm.Genres.Where(g => g.IsSelected))
+        {
+            if (!await _context.Genres.AnyAsync(g => g.Id == genre.Id))
+            {
+                ModelState.AddModelError("Genres", $"Genre with ID {genre.Id} does not exist");
+            }
+        }
+
+        // Seçilmiş tag-lərin mövcudluğunu yoxla
+        foreach (var tag in vm.Tags.Where(t => t.IsSelected))
+        {
+            if (!await _context.Tags.AnyAsync(tg => tg.Id == tag.Id))
+            {
+                ModelState.AddModelError("Tags", $"Tag with ID {tag.Id} does not exist");
+            }
+        }
+
+        // Seçilmiş aktyorların və onların rolu olub olmadığını yoxla
+        foreach (var actor in vm.Actors.Where(a => a.IsSelected))
+        {
+            if (!await _context.Actors.AnyAsync(a => a.Id == actor.Id))
+            {
+                ModelState.AddModelError("Actors", $"Actor with ID {actor.Id} does not exist");
+            }
+            if (string.IsNullOrWhiteSpace(actor.RoleName))
+            {
+                ModelState.AddModelError($"Actors[{actor.Id}].RoleName", $"Role name is required for actor {actor.DisplayName}.");
+            }
+        }
+
         if (!ModelState.IsValid)
         {
-            await _setViewBagItemsAsync();
-            return View(vm);
-        }
-        foreach (var genreId in vm.GenreIds)
-        {
-            if (!await _context.Genres.AnyAsync(g => g.Id == genreId))
-            {
-                ModelState.AddModelError("GenreIds", $"Genre with ID {genreId} does not exist");
-                await _setViewBagItemsAsync();
-                return View(vm);
-            }
-        }
-        foreach (var tagId in vm.TagIds)
-        {
-            if (!await _context.Tags.AnyAsync(t => t.Id == tagId))
-            {
-                ModelState.AddModelError("TagIds", $"Tag with ID {tagId} does not exist");
-                await _setViewBagItemsAsync();
-                return View(vm);
-            }
-        }
-        foreach (var actorId in vm.ActorIds)
-        {
-            if (!await _context.Actors.AnyAsync(a => a.Id == actorId))
-            {
-                ModelState.AddModelError("ActorIds", $"Actor with ID {actorId} does not exist");
-                await _setViewBagItemsAsync();
-                return View(vm);
-            }
-        }
-        if (!vm.ThumbnailImageFile.CheckSize(2))
-        {
-            ModelState.AddModelError("ThumbnailImageFile", "Thumbnail image size must be less than 2 MB");
-            await _setViewBagItemsAsync();
-            return View(vm);
-        }
-        if (!vm.ThumbnailImageFile.CheckType("image"))
-        {
-            ModelState.AddModelError("ThumbnailImageFile", "Thumbnail must be an image");
-            await _setViewBagItemsAsync();
+            vm = await _prepareVMAsync(vm);
             return View(vm);
         }
         #endregion
 
         var video = _mapper.Map<Video>(vm);
 
-        foreach (var genreId in vm.GenreIds)
-            video.VideoGenres.Add(new VideoGenre { GenreId = genreId, Video = video });
-
-        foreach (var tagId in vm.TagIds)
-            video.VideoTags.Add(new VideoTag { TagId = tagId, Video = video });
-
-        for (int i = 0; i < vm.ActorIds.Count; i++)
+        // Genres
+        foreach (var genre in vm.Genres.Where(g => g.IsSelected))
         {
-            var actorId = vm.ActorIds[i];
-            var roleName = vm.ActorRoleNames.ElementAtOrDefault(i);
-
-            if (string.IsNullOrWhiteSpace(roleName))
+            video.VideoGenres.Add(new VideoGenre
             {
-                ModelState.AddModelError($"ActorRoleNames[{i}]", "Role name is required for each actor.");
-                await _setViewBagItemsAsync();
-                return View(vm);
-            }
-
-            video.VideoActors.Add(new VideoActor
-            {
-                ActorId = actorId,
-                Video = video,
-                RoleName = roleName
+                GenreId = genre.Id,
+                Video = video
             });
         }
 
+        // Tags
+        foreach (var tag in vm.Tags.Where(t => t.IsSelected))
+        {
+            video.VideoTags.Add(new VideoTag
+            {
+                TagId = tag.Id,
+                Video = video
+            });
+        }
+
+        // Actors
+        foreach (var actor in vm.Actors.Where(a => a.IsSelected))
+        {
+            video.VideoActors.Add(new VideoActor
+            {
+                ActorId = actor.Id,
+                Video = video,
+                RoleName = actor.RoleName!
+            });
+        }
+
+        // Upload files
         if (vm.ThumbnailImageFile != null)
             video.ThumbnailImage = await _cloudinaryService.FileCreateAsync(vm.ThumbnailImageFile);
         if (vm.VideoFile != null)
@@ -158,12 +223,12 @@ public class VideoController : Controller
             .FirstOrDefaultAsync(x => x.Id == id);
         if (video is null) return NotFound();
         var vm = _mapper.Map<VideoUpdateVM>(video);
-        await _setViewBagItemsAsync();
+        //await _prepareVMAsync(vm);
         return View(vm);
     }
     [HttpPost]
     [ValidateAntiForgeryToken]
-    public async Task<IActionResult> Update(int id, VideoUpdateVM vm,string DurationString)
+    public async Task<IActionResult> Update(int id, VideoUpdateVM vm, string DurationString)
     {
         if (id != vm.Id)
             return BadRequest();
@@ -289,4 +354,26 @@ public class VideoController : Controller
         await _context.SaveChangesAsync();
         return RedirectToAction(nameof(Index));
     }
+
+
+
+    public async Task<IActionResult> Detail(int id)
+    {
+        var video = await _context.Videos
+       .Include(v => v.VideoGenres).ThenInclude(vg => vg.Genre)
+       .Include(v => v.VideoTags).ThenInclude(vt => vt.Tag)
+       .Include(v => v.VideoActors).ThenInclude(va => va.Actor)
+       .Include(v => v.Comments).ThenInclude(vc=>vc.AppUser)
+       .FirstOrDefaultAsync(v => v.Id == id);
+
+        if (video == null)
+            return NotFound();
+
+        var vm = _mapper.Map<VideoDetailVM>(video);
+        return View(vm);
+    }
+    
 }
+
+
+
