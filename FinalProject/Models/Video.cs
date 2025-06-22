@@ -3,7 +3,7 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion.Internal;
 using System.Security.Cryptography.Xml;
 
 namespace FinalProject.Models;
-public class Video : BaseEntity
+public class Video : BaseAuditableEntity
 {
     public string Title { get; set; } = null!;
     public string Description { get; set; } = null!;

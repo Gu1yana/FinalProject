@@ -100,7 +100,8 @@ public class ActorController : Controller
 		var actor = await _context.Actors.FirstOrDefaultAsync(x => x.Id == id);
 		if (actor is null) return NotFound();
 
-		_context.Remove(actor);
+		actor.IsDeleted = true;
+
 		await _context.SaveChangesAsync();
 
 		return RedirectToAction(nameof(Index));

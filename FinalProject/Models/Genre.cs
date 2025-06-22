@@ -2,7 +2,7 @@
 
 namespace FinalProject.Models
 {
-    public class Genre:BaseEntity
+    public class Genre: BaseAuditableEntity
     {
         public string Name { get; set; } = null!;
         public ICollection<VideoGenre>? VideoGenres { get; set; }

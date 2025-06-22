@@ -64,8 +64,20 @@ public class TagController : Controller
     {
         var tag = await _context.Tags.FindAsync(id);
         if (tag is null) return NotFound();
-        _context.Remove(tag);
+
+        tag.IsDeleted = true;
+
         await _context.SaveChangesAsync();
+        return RedirectToAction(nameof(Index));
+    }
+    public async Task<IActionResult> Restore(int id)
+    {
+        var tag = await _context.Tags.FirstOrDefaultAsync(t => t.Id == id);
+        if (tag == null) return NotFound();
+
+        tag.IsDeleted = false;
+        await _context.SaveChangesAsync();
+
         return RedirectToAction(nameof(Index));
     }
 }

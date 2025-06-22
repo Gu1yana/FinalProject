@@ -1,4 +1,5 @@
 using FinalProject.DataAccesLayer;
+using FinalProject.Interceptors;
 using FinalProject.Localizers;
 using FinalProject.Services;
 using FinalProject.Validators;
@@ -22,6 +23,7 @@ namespace FinalProject
             builder.Services.AddScoped<CloudinaryService>();
             builder.Services.AddScoped<HomeLocalizer>(); 
             builder.Services.AddScoped<SeedService>();
+            builder.Services.AddScoped<BaseAuditableInterceptor>();
 
             builder.Services.AddLocalization(options => options.ResourcesPath = "Resources");
             builder.Services.AddControllersWithViews().AddViewLocalization(LanguageViewLocationExpanderFormat.Suffix).AddDataAnnotationsLocalization();

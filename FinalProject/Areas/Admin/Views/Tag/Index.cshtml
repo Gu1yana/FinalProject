@@ -3,43 +3,88 @@
 <h2>Tags List</h2>
 
 <p>
-	<a asp-action="Create" class="btn btn-primary">Create New Tag</a>
+    <a asp-action="Create" class="btn btn-primary">Create New Tag</a>
 </p>
 
 <table class="table table-striped">
-	<thead>
-		<tr>
-			<th>No</th>
-			<th>Name</th>
-			<th>Actions</th>
-		</tr>
-	</thead>
-	<tbody>
-		@if (Model != null && Model.Count > 0)
-		{
-			int i = 1;
-			foreach (var tag in Model)
-			{
-				<tr>
-					<td>@i</td>
-					<td>@tag.Name</td>
-					<td>
-						<a asp-action="Update" asp-route-id="@tag.Id" class="btn btn-outline-warning btn-sm">
-							<i class="fas fa-pen fa-xs"></i>
-						</a>
-						<a asp-action="Delete" asp-route-id="@tag.Id" class="btn btn-outline-danger btn-sm">
-							<i class="fas fa-trash fa-xs"></i>
-						</a>
-					</td>
-				</tr>
-				i++;
-			}
-		}
-		else
-		{
-			<tr>
-				<td colspan="3" class="text-center">No tags found.</td>
-			</tr>
-		}
-	</tbody>
+    <thead>
+        <tr>
+            <th>No</th>
+            <th>Name</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (Model != null && Model.Count > 0)
+        {
+            int i = 1;
+            foreach (var tag in Model)
+            {
+                <tr>
+                    <td>@i</td>
+                    <td>@tag.Name</td>
+                    @if (tag.IsDeleted)
+                    {
+                        <span class="text-muted">@tag.Name</span>
+                        <a asp-action="Restore" asp-route-id="@tag.Id" class="btn btn-sm btn-success ms-2">Restore</a>
+                    }
+                    else
+                    {
+                    <td>
+                        <a asp-action="Update" asp-route-id="@tag.Id" class="btn btn-outline-warning btn-sm">
+                            <i class="fas fa-pen fa-xs"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-danger btn-sm delete-btn" data-id="@tag.Id" data-name="@tag.Name">
+                            <i class="fas fa-trash fa-xs"></i>
+                        </a>
+                    </td>
+                    }
+                </tr>
+                i++;
+            }
+        }
+        else
+        {
+            <tr>
+                <td colspan="3" class="text-center">No tags found.</td>
+            </tr>
+        }
+    </tbody>
 </table>
+
+@section Scripts {
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script>
+        const swalWithBootstrapButtons = Swal.mixin({
+            customClass: {
+                confirmButton: 'btn btn-success me-2',
+                cancelButton: 'btn btn-danger'
+            },
+            buttonsStyling: false
+        });
+
+        document.querySelectorAll('.delete-btn').forEach(btn => {
+            btn.addEventListener('click', function (e) {
+                e.preventDefault();
+                const id = this.getAttribute('data-id');
+                const name = this.getAttribute('data-name');
+
+                swalWithBootstrapButtons.fire({
+                    title: `Are you sure to delete "${name}"?`,
+                    icon: 'warning',
+                    showCancelButton: true,
+                    confirmButtonText: 'Yes, delete it!',
+                    cancelButtonText: 'No, cancel!',
+                    reverseButtons: true
+                }).then((result) => {
+                    if (result.isConfirmed) {
+                        // Redirect to Delete action in Admin area Tag controller
+                        window.location.href = `/Admin/Tag/Delete/${id}`;
+                    }
+                });
+            });
+        });
+    </script>
+}

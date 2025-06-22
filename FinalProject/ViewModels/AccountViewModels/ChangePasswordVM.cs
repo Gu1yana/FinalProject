@@ -1,4 +1,4 @@
-﻿namespace FinalProject.ViewModels.AccountViewModels
+﻿namespace FinalProject.ViewModels
 {
     public class ChangePasswordVM
     {

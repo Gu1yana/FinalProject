@@ -1,4 +1,5 @@
-﻿using FinalProject.Models;
+﻿using FinalProject.Interceptors;
+using FinalProject.Models;
 using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore;
@@ -7,14 +8,32 @@ namespace FinalProject.DataAccesLayer
 {
     public class AppDbContext : IdentityDbContext
     {
-        public AppDbContext(DbContextOptions<AppDbContext> option) : base(option) { }
+        private readonly BaseAuditableInterceptor _baseAuditableInterceptor;
+        public AppDbContext(DbContextOptions<AppDbContext> options, BaseAuditableInterceptor baseAuditableInterceptor)
+            : base(options)
+        {
+            _baseAuditableInterceptor = baseAuditableInterceptor;
+        }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             base.OnModelCreating(modelBuilder);
 
+            modelBuilder.Entity<Actor>().HasQueryFilter(a => !a.IsDeleted);
+            modelBuilder.Entity<Tag>().HasQueryFilter(t => !t.IsDeleted);
+            modelBuilder.Entity<Genre>().HasQueryFilter(g => !g.IsDeleted);
+            modelBuilder.Entity<Video>().HasQueryFilter(v => !v.IsDeleted);
+            modelBuilder.Entity<Comment>().HasQueryFilter(c => !c.IsDeleted);
+
+
             modelBuilder.ApplyConfigurationsFromAssembly(typeof(AppDbContext).Assembly);
         }
+        protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
+        {
+            optionsBuilder.AddInterceptors(_baseAuditableInterceptor);
+            base.OnConfiguring(optionsBuilder);
+        }
+
         public required DbSet<Video> Videos { get; set; }
         public required DbSet<Actor> Actors { get; set; }
         public required DbSet<Comment> Comments { get; set; }

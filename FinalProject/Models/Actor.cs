@@ -2,7 +2,7 @@
 
 namespace FinalProject.Models
 {
-    public class Actor:BaseEntity
+    public class Actor:BaseAuditableEntity
     {
         public string FullName { get; set; } = null!;
         public string ImageUrl { get; set; } = null!;

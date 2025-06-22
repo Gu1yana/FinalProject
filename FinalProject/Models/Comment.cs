@@ -1,7 +1,7 @@
 ﻿using FinalProject.Models.Common;
 namespace FinalProject.Models
 {
-    public class Comment:BaseEntity
+    public class Comment:BaseAuditableEntity
     {
         public double Rating { get; set; }
         public string Text { get; set; } = null!;
