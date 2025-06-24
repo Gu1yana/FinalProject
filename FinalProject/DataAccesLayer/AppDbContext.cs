@@ -25,6 +25,11 @@ namespace FinalProject.DataAccesLayer
             modelBuilder.Entity<Video>().HasQueryFilter(v => !v.IsDeleted);
             modelBuilder.Entity<Comment>().HasQueryFilter(c => !c.IsDeleted);
 
+            modelBuilder.Entity<VideoGenre>().HasQueryFilter(vg => !vg.IsDeleted);
+            modelBuilder.Entity<VideoActor>().HasQueryFilter(va => !va.IsDeleted);
+            modelBuilder.Entity<VideoTag>().HasQueryFilter(vt => !vt.IsDeleted);
+
+
 
             modelBuilder.ApplyConfigurationsFromAssembly(typeof(AppDbContext).Assembly);
         }

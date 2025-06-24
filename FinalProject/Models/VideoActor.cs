@@ -2,7 +2,7 @@
 
 namespace FinalProject.Models
 {
-    public class VideoActor:BaseEntity
+    public class VideoActor: BaseAuditableEntity
     {
         public int VideoId { get; set; }
         public Video Video { get; set; } = null!;

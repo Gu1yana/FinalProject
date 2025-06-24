@@ -86,17 +86,22 @@ public class VideoController : Controller
 
         return vm;
     }
+	public async Task<VideoUpdateVM> PrepareUpdateVMAsync(VideoUpdateVM vm)
+	{
+		var allGenres = await _context.Genres.ToListAsync();
+		var allTags = await _context.Tags.ToListAsync();
+		var allActors = await _context.Actors.ToListAsync();
 
-    private async Task _setViewBagItemsAsync()
-    {
-        var genres = await _context.Genres.ToListAsync();
-        var actors = await _context.Actors.ToListAsync();
-        var tags = await _context.Tags.ToListAsync();
+		vm.GenreIds = vm.GenreIds ?? new List<int>();
+		vm.TagIds = vm.TagIds ?? new List<int>();
+		vm.ActorIds = vm.ActorIds ?? new List<int>();
 
-        ViewBag.Genres = _mapper.Map<List<GenreGetVM>>(genres);
-        ViewBag.Tags = _mapper.Map<List<TagGetVM>>(tags);
-        ViewBag.Actors = _mapper.Map<List<ActorGetVM>>(actors);
-    }
+		vm.GenreIds = allGenres.Where(g => vm.GenreIds.Contains(g.Id)).Select(g => g.Id).ToList();
+		vm.TagIds = allTags.Where(t => vm.TagIds.Contains(t.Id)).Select(t => t.Id).ToList();
+		vm.ActorIds = allActors.Where(a => vm.ActorIds.Contains(a.Id)).Select(a => a.Id).ToList();
+
+		return vm;
+	}
 
     [HttpPost]
     [ValidateAntiForgeryToken]
@@ -214,19 +219,25 @@ public class VideoController : Controller
 
         return RedirectToAction(nameof(Index));
     }
-    public async Task<IActionResult> Update(int id)
-    {
-        var video = await _context.Videos
-            .Include(x => x.VideoGenres)
-            .Include(x => x.VideoActors)
-            .Include(x => x.VideoTags)
-            .FirstOrDefaultAsync(x => x.Id == id);
-        if (video is null) return NotFound();
-        var vm = _mapper.Map<VideoUpdateVM>(video);
-        //await _prepareVMAsync(vm);
-        return View(vm);
-    }
-    [HttpPost]
+	public async Task<IActionResult> Update(int id)
+	{
+		var video = await _context.Videos
+			.Include(x => x.VideoGenres)
+			.Include(x => x.VideoActors)
+			.Include(x => x.VideoTags)
+			.FirstOrDefaultAsync(x => x.Id == id);
+
+		if (video is null) return NotFound();
+
+		var vm = _mapper.Map<VideoUpdateVM>(video);
+
+		// Sadəcə seçilmiş ID-ləri yenidən yoxlayıb təmizləmək üçün
+		vm = await PrepareUpdateVMAsync(vm);
+
+		return View(vm);
+	}
+
+	[HttpPost]
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Update(int id, VideoUpdateVM vm, string DurationString)
     {
@@ -251,55 +262,56 @@ public class VideoController : Controller
             ModelState.AddModelError("Duration", "Duration is not valid.");
         }
 
-        #region Validations
-        if (!ModelState.IsValid)
-        {
-            await _setViewBagItemsAsync();
-            return View(vm);
-        }
+		#region Validations
+		if (!ModelState.IsValid)
+		{
+			vm = await PrepareUpdateVMAsync(vm);
+			return View(vm);
+		}
 
-        foreach (var genreId in vm.GenreIds)
-            if (!await _context.Genres.AnyAsync(g => g.Id == genreId))
-            {
-                ModelState.AddModelError("GenreIds", $"Genre with ID {genreId} does not exist");
-                await _setViewBagItemsAsync();
-                return View(vm);
-            }
+		foreach (var genreId in vm.GenreIds)
+			if (!await _context.Genres.AnyAsync(g => g.Id == genreId))
+			{
+				ModelState.AddModelError("GenreIds", $"Genre with ID {genreId} does not exist.");
+				vm = await PrepareUpdateVMAsync(vm);
+				return View(vm);
+			}
 
-        foreach (var tagId in vm.TagIds)
-            if (!await _context.Tags.AnyAsync(t => t.Id == tagId))
-            {
-                ModelState.AddModelError("TagIds", $"Tag with ID {tagId} does not exist");
-                await _setViewBagItemsAsync();
-                return View(vm);
-            }
+		foreach (var tagId in vm.TagIds)
+			if (!await _context.Tags.AnyAsync(t => t.Id == tagId))
+			{
+				ModelState.AddModelError("TagIds", $"Tag with ID {tagId} does not exist.");
+				vm = await PrepareUpdateVMAsync(vm);
+				return View(vm);
+			}
 
-        foreach (var actorId in vm.ActorIds)
-            if (!await _context.Actors.AnyAsync(a => a.Id == actorId))
-            {
-                ModelState.AddModelError("ActorIds", $"Actor with ID {actorId} does not exist");
-                await _setViewBagItemsAsync();
-                return View(vm);
-            }
+		foreach (var actorId in vm.ActorIds)
+			if (!await _context.Actors.AnyAsync(a => a.Id == actorId))
+			{
+				ModelState.AddModelError("ActorIds", $"Actor with ID {actorId} does not exist.");
+				vm = await PrepareUpdateVMAsync(vm);
+				return View(vm);
+			}
 
-        if (vm.ThumbnailImageFile != null)
-        {
-            if (!vm.ThumbnailImageFile.CheckSize(2))
-            {
-                ModelState.AddModelError("ThumbnailImageFile", "Thumbnail image size must be less than 2 MB");
-                await _setViewBagItemsAsync();
-                return View(vm);
-            }
-            if (!vm.ThumbnailImageFile.CheckType("image"))
-            {
-                ModelState.AddModelError("ThumbnailImageFile", "Thumbnail must be an image");
-                await _setViewBagItemsAsync();
-                return View(vm);
-            }
-        }
-        #endregion
+		if (vm.ThumbnailImageFile != null)
+		{
+			if (!vm.ThumbnailImageFile.CheckSize(2))
+			{
+				ModelState.AddModelError("ThumbnailImageFile", "Thumbnail image size must be less than 2 MB");
+				vm = await PrepareUpdateVMAsync(vm);
+				return View(vm);
+			}
 
-        _mapper.Map(vm, video);
+			if (!vm.ThumbnailImageFile.CheckType("image"))
+			{
+				ModelState.AddModelError("ThumbnailImageFile", "Thumbnail must be an image.");
+				vm = await PrepareUpdateVMAsync(vm);
+				return View(vm);
+			}
+		}
+		#endregion
+
+		_mapper.Map(vm, video);
 
         if (vm.Duration.HasValue)
             video.Duration = vm.Duration.Value;
@@ -354,9 +366,6 @@ public class VideoController : Controller
         await _context.SaveChangesAsync();
         return RedirectToAction(nameof(Index));
     }
-
-
-
     public async Task<IActionResult> Detail(int id)
     {
         var video = await _context.Videos
@@ -372,8 +381,29 @@ public class VideoController : Controller
         var vm = _mapper.Map<VideoDetailVM>(video);
         return View(vm);
     }
+    public async Task<IActionResult> Delete(int id)
+    {
+        var video = await _context.Videos.FindAsync(id);
+
+        if (video is null) return NotFound();
+
+        video.IsDeleted = true;
+        video.DeletedAt = DateTime.UtcNow;
+
+        await _context.SaveChangesAsync();
+        return RedirectToAction(nameof(Index));
+    }
+    public async Task<IActionResult> Restore(int id)
+    {
+        var video = await _context.Videos.IgnoreQueryFilters().FirstOrDefaultAsync(x => x.Id == id);
+
+        if (video is null) return NotFound();
+
+        video.IsDeleted = false;
+        video.DeletedAt = null;
+
+        await _context.SaveChangesAsync();
+        return RedirectToAction(nameof(Index));
+    }
     
 }
-
-
-

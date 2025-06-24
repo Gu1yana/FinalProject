@@ -32,30 +32,41 @@ public class ActorController : Controller
 	{
 		return View();
 	}
-	[HttpPost]
-	[ValidateAntiForgeryToken]
-	public async Task<IActionResult> Create(ActorCreateVM vm)
-	{
-		if (!ModelState.IsValid) return View(vm);
+    [HttpPost]
+    [ValidateAntiForgeryToken]
+    public async Task<IActionResult> Create(ActorCreateVM vm)
+    {
+        if (!ModelState.IsValid)
+            return View(vm);
 
-		var actor = _mapper.Map<Actor>(vm);
-		actor.ImageUrl = await _cloudinaryService.FileCreateAsync(vm.ImageFile);
-		if (!vm.ImageFile.CheckSize(2))
-		{
-			ModelState.AddModelError("ImageFile", "Image size must be at most 2Mb.");
-			return View(vm);
-		}
-		if (!vm.ImageFile.CheckType("image"))
-		{
-			ModelState.AddModelError("ImageFile", "Only image files are allowed.");
-			return View(vm);
-		}
-		await _context.Actors.AddAsync(actor);
-		await _context.SaveChangesAsync();
+        if (vm.ImageFile == null)
+        {
+            ModelState.AddModelError("ImageFile", "Image file is required.");
+            return View(vm);
+        }
 
-		return RedirectToAction(nameof(Index));
-	}
-	public async Task<IActionResult> Update(int id)
+        if (!vm.ImageFile.CheckSize(2))
+        {
+            ModelState.AddModelError("ImageFile", "Image size must be at most 2Mb.");
+            return View(vm);
+        }
+        if (!vm.ImageFile.CheckType("image"))
+        {
+            ModelState.AddModelError("ImageFile", "Only image files are allowed.");
+            return View(vm);
+        }
+        var imageUrl = await _cloudinaryService.FileCreateAsync(vm.ImageFile);
+
+        var actor = _mapper.Map<Actor>(vm);
+        actor.ImageUrl = imageUrl;
+
+        await _context.Actors.AddAsync(actor);
+        await _context.SaveChangesAsync();
+
+        return RedirectToAction(nameof(Index));
+    }
+
+    public async Task<IActionResult> Update(int id)
 	{
 		var actor = await _context.Actors.FirstOrDefaultAsync(x => x.Id == id);
 		if (actor is null) return NotFound();

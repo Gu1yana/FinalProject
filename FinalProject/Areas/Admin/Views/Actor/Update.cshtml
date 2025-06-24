@@ -1,34 +1,35 @@
-﻿@model ActorUpdateVM
+﻿@model FinalProject.ViewModels.ActorUpdateVM
 
-<h2>Update Tag</h2>
+<h2>Update Actor</h2>
 
 <form asp-action="Update" method="post" enctype="multipart/form-data">
     <input type="hidden" asp-for="Id" />
 
     <div asp-validation-summary="ModelOnly" class="text-danger"></div>
 
-    <div class="form-group">
-        <label asp-for="FullName"></label>
+    <div class="mb-3">
+        <label asp-for="FullName" class="form-label"></label>
         <input asp-for="FullName" class="form-control" />
         <span asp-validation-for="FullName" class="text-danger"></span>
     </div>
-    <div class="form-group">
-        <label asp-for="ImageFile"></label>
-        <input asp-for="ImageFile" class="form-control" />
-        <span asp-validation-for="ImageFile" class="text-danger"></span>
-    </div>
-    @if (!string.IsNullOrEmpty(Model.ImageUrl))
-    {
-        <div class="form-group">
-            <label>Current Image</label><br />
-            <img src="@Model.ImageUrl" alt="Current image" width="100" class="img-thumbnail" />
-        </div>
-    }
-    <div class="form-group">
-        <label asp-for="Biography"></label>
-        <input asp-for="Biography" class="form-control" />
+
+    <div class="mb-3">
+        <label asp-for="Biography" class="form-label"></label>
+        <textarea asp-for="Biography" class="form-control" rows="4"></textarea>
         <span asp-validation-for="Biography" class="text-danger"></span>
     </div>
+
+    <div class="mb-3">
+        <label>Current Image</label><br />
+        <img src="@Model.ImageUrl" alt="@Model.FullName" width="150" class="img-thumbnail" />
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="ImageFile" class="form-label">Change Image (optional)</label>
+        <input asp-for="ImageFile" type="file" class="form-control" />
+        <span asp-validation-for="ImageFile" class="text-danger"></span>
+    </div>
+
     <button type="submit" class="btn btn-primary">Update</button>
-    <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+    <a asp-action="Index" class="btn btn-secondary">Back</a>
 </form>

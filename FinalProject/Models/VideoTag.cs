@@ -1,8 +1,9 @@
-﻿using FinalProject.Models.Common;
+﻿using FinalProject.Interceptors;
+using FinalProject.Models.Common;
 
 namespace FinalProject.Models
 {
-    public class VideoTag:BaseEntity
+    public class VideoTag:BaseAuditableEntity   
     {
         public int VideoId { get; set; }
         public Video Video { get; set; } = null!;

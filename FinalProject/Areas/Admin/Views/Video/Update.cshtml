@@ -1,75 +1,105 @@
 ﻿@model VideoUpdateVM
 
+<h1>Update Video</h1>
 
-<h1>Update</h1>
+<form asp-action="Update" method="post" enctype="multipart/form-data">
+    <input asp-for="Id" type="hidden" />
 
-<hr />
-<div class="row">
-    <div class="col-md-4">
-        <form asp-action="Update" method="post" enctype="multipart/form-data">
-            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
-            <div class="form-group">
-                <label asp-for="Title" class="control-label"></label>
-                <input asp-for="Title" class="form-control" />
-                <span asp-validation-for="Title" class="text-danger"></span>
-            </div>
-            <div class="form-group">
-                <label asp-for="Description" class="control-label"></label>
-                <input asp-for="Description" class="form-control" />
-                <span asp-validation-for="Description" class="text-danger"></span>
-            </div>
-            <div class="form-group">
-                <label asp-for="CurrentVideoUrl" class="control-label"></label>
-                <input asp-for="CurrentVideoUrl" class="form-control" />
-                <span asp-validation-for="CurrentVideoUrl" class="text-danger"></span>
-            </div>
-            <div class="form-group">
-                <label asp-for="CurrentTrailerUrl" class="control-label"></label>
-                <input asp-for="CurrentTrailerUrl" class="form-control" />
-                <span asp-validation-for="CurrentTrailerUrl" class="text-danger"></span>
-            </div>
-            <div class="form-group">
-                <label asp-for="CurrentThumbnailImage" class="control-label"></label>
-                <input asp-for="CurrentThumbnailImage" class="form-control" />
-                <span asp-validation-for="CurrentThumbnailImage" class="text-danger"></span>
-            </div>
-            <div class="form-group">
-                <label asp-for="Duration" class="control-label"></label>
-                <input asp-for="Duration" class="form-control" />
-                <span asp-validation-for="Duration" class="text-danger"></span>
-            </div>
-            <div class="form-group">
-                <label asp-for="ReleaseDate" class="control-label"></label>
-                <input asp-for="ReleaseDate" class="form-control" />
-                <span asp-validation-for="ReleaseDate" class="text-danger"></span>
-            </div>
-            <div class="form-group">
-                <label asp-for="Language" class="control-label"></label>
-                <input asp-for="Language" class="form-control" />
-                <span asp-validation-for="Language" class="text-danger"></span>
-            </div>
-            <div class="form-group">
-                <label asp-for="AgeRestriction" class="control-label"></label>
-                <input asp-for="AgeRestriction" class="form-control" />
-                <span asp-validation-for="AgeRestriction" class="text-danger"></span>
-            </div>
-            <div class="form-group">
-                <label asp-for="IsSlider" class="control-label"></label>
-                <input asp-for="IsSlider" class="form-control" />
-                <span asp-validation-for="IsSlider" class="text-danger"></span>
-            </div>
-            <div class="form-group">
-                <label asp-for="Id" class="control-label"></label>
-                <input asp-for="Id" class="form-control" />
-                <span asp-validation-for="Id" class="text-danger"></span>
-            </div>
-            <div class="form-group">
-                <input type="submit" value="Save" class="btn btn-primary" />
-            </div>
-        </form>
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+    <div class="form-group">
+        <label asp-for="Title"></label>
+        <input asp-for="Title" class="form-control" />
+        <span asp-validation-for="Title" class="text-danger"></span>
     </div>
-</div>
 
-<div>
-    <a asp-action="Index">Back to List</a>
-</div>
+    <div class="form-group">
+        <label asp-for="Description"></label>
+        <textarea asp-for="Description" class="form-control"></textarea>
+        <span asp-validation-for="Description" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label>Current Thumbnail</label><br />
+        @if (!string.IsNullOrEmpty(Model.CurrentThumbnailImage))
+        {
+            <img src="@Model.CurrentThumbnailImage" alt="Thumbnail" style="max-width: 150px;" />
+        }
+        <input asp-for="ThumbnailImageFile" type="file" class="form-control" />
+        <span asp-validation-for="ThumbnailImageFile" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label>Current Video URL</label>
+        <input asp-for="CurrentVideoUrl" class="form-control" readonly />
+        <input asp-for="VideoFile" type="file" class="form-control mt-1" />
+        <span asp-validation-for="VideoFile" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label>Current Trailer URL</label>
+        <input asp-for="CurrentTrailerUrl" class="form-control" readonly />
+        <input asp-for="TrailerFile" type="file" class="form-control mt-1" />
+        <span asp-validation-for="TrailerFile" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Duration"></label>
+        <input asp-for="Duration" class="form-control" />
+        <span asp-validation-for="Duration" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="ReleaseDate"></label>
+        <input asp-for="ReleaseDate" type="date" class="form-control" />
+        <span asp-validation-for="ReleaseDate" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Language"></label>
+        <input asp-for="Language" class="form-control" />
+        <span asp-validation-for="Language" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="AgeRestriction"></label>
+        <input asp-for="AgeRestriction" type="number" min="0" max="21" class="form-control" />
+        <span asp-validation-for="AgeRestriction" class="text-danger"></span>
+    </div>
+
+    <div class="form-check mb-3">
+        <input asp-for="IsSlider" class="form-check-input" type="checkbox" />
+        <label asp-for="IsSlider" class="form-check-label"></label>
+    </div>
+
+    <div class="form-group">
+        <label>Genres</label>
+        @foreach (var genreId in Model.GenreIds)
+        {
+            <input type="hidden" name="GenreIds" value="@genreId" />
+        }
+        <!-- Better: render checkboxes here for all genres with proper IsSelected -->
+        <!-- You may need to pass full genre list with IsSelected flag from controller -->
+    </div>
+
+    <div class="form-group">
+        <label>Tags</label>
+        @foreach (var tagId in Model.TagIds)
+        {
+            <input type="hidden" name="TagIds" value="@tagId" />
+        }
+        <!-- Same as genres, render checkboxes or multi-select -->
+    </div>
+
+    <div class="form-group">
+        <label>Actors</label>
+        @foreach (var actorId in Model.ActorIds)
+        {
+            <input type="hidden" name="ActorIds" value="@actorId" />
+        }
+        <!-- Same as above for actor selection and role input -->
+    </div>
+
+    <button type="submit" class="btn btn-primary">Save</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>

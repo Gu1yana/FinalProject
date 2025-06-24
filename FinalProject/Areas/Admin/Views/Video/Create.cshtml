@@ -7,7 +7,6 @@
         <form asp-action="Create" method="post" enctype="multipart/form-data">
             <div asp-validation-summary="ModelOnly" class="text-danger"></div>
 
-            @* Əsas məlumatlar *@
             <div class="form-group">
                 <label asp-for="Title"></label>
                 <input asp-for="Title" class="form-control" />
@@ -67,7 +66,6 @@
                 <label asp-for="IsSlider" class="form-check-label"></label>
             </div>
 
-            @* Genres *@
             <div class="form-group">
                 <label>Genres</label><br />
                 @for (int i = 0; i < Model.Genres.Count; i++)
@@ -82,7 +80,6 @@
                 <span asp-validation-for="Genres" class="text-danger"></span>
             </div>
 
-            @* Tags *@
             <div class="form-group">
                 <label>Tags</label><br />
                 @for (int i = 0; i < Model.Tags.Count; i++)
@@ -97,7 +94,6 @@
                 <span asp-validation-for="Tags" class="text-danger"></span>
             </div>
 
-            @* Actors və RoleName *@
             <div class="form-group">
                 <label>Actors</label><br />
                 @for (int i = 0; i < Model.Actors.Count; i++)
