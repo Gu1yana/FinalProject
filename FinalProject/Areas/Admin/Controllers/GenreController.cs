@@ -66,29 +66,19 @@ public class GenreController : Controller
 
 		return RedirectToAction(nameof(Index));
 	}
-	public async Task<IActionResult> Delete(int id)
-	{
-		var genre = await _context.Genres
-			.Include(g=>g.VideoGenres)
-			.FirstOrDefaultAsync(g => g.Id == id);
-		if (genre is null) return NotFound();
-		var vm = _mapper.Map<GenreGetVM>(genre);
-		return View(vm);
-	}
 
-	[HttpPost]
-	[ValidateAntiForgeryToken]
-	public async Task<IActionResult> Delete(GenreGetVM vm)
-	{
-		var genre = await _context.Genres
-			.Include(g => g.VideoGenres)
-			.FirstOrDefaultAsync(g => g.Id == vm.Id);
+    public async Task<IActionResult> Delete(int id)
+    {
+        var genre = await _context.Genres
+            .Include(g => g.VideoGenres)
+            .FirstOrDefaultAsync(g => g.Id == id);
 
-		if (genre is null) return NotFound();
+        if (genre is null) return NotFound();
 
-		_context.Genres.Remove(genre);
-		await _context.SaveChangesAsync();
+        genre.IsDeleted = true;
+        await _context.SaveChangesAsync();
 
-		return RedirectToAction(nameof(Index));
-	}
+        return RedirectToAction(nameof(Index));
+    }
+
 }

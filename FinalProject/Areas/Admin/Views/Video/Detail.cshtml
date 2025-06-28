@@ -43,7 +43,7 @@
         @foreach (var actor in Model.Actors)
         {
             <div class="col-md-3 text-center mb-3">
-                <img src="@actor.ImageUrl" class="img-thumbnail" alt="@actor.FullName" />
+                <img src="@actor.ImageUrl" class="img-thumbnail" alt="@actor.FullName" style="width:60px; height:70px; object-fit:cover;" />
                 <p>@actor.FullName</p>
                 <p><em>@actor.RoleName</em></p>
             </div>

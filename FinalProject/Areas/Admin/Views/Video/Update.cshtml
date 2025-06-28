@@ -7,61 +7,73 @@
 
     <div asp-validation-summary="ModelOnly" class="text-danger"></div>
 
-    <div class="form-group">
+    <div class="form-group mb-3">
         <label asp-for="Title"></label>
         <input asp-for="Title" class="form-control" />
         <span asp-validation-for="Title" class="text-danger"></span>
     </div>
 
-    <div class="form-group">
+    <div class="form-group mb-3">
         <label asp-for="Description"></label>
-        <textarea asp-for="Description" class="form-control"></textarea>
+        <textarea asp-for="Description" class="form-control" rows="4"></textarea>
         <span asp-validation-for="Description" class="text-danger"></span>
     </div>
 
-    <div class="form-group">
+    <div class="form-group mb-3">
         <label>Current Thumbnail</label><br />
         @if (!string.IsNullOrEmpty(Model.CurrentThumbnailImage))
         {
-            <img src="@Model.CurrentThumbnailImage" alt="Thumbnail" style="max-width: 150px;" />
+            <img src="@Model.CurrentThumbnailImage" alt="Thumbnail" style="max-width: 150px; height: auto;" />
         }
-        <input asp-for="ThumbnailImageFile" type="file" class="form-control" />
+        <input asp-for="ThumbnailImageFile" type="file" class="form-control mt-2" />
         <span asp-validation-for="ThumbnailImageFile" class="text-danger"></span>
     </div>
 
-    <div class="form-group">
-        <label>Current Video URL</label>
-        <input asp-for="CurrentVideoUrl" class="form-control" readonly />
-        <input asp-for="VideoFile" type="file" class="form-control mt-1" />
+    <div class="form-group mb-3">
+        <label>Current Video</label><br />
+        @if (!string.IsNullOrEmpty(Model.CurrentVideoUrl))
+        {
+            <video width="320" height="240" controls class="img-thumbnail mb-2">
+                <source src="@Model.CurrentVideoUrl" type="video/mp4" />
+                Your browser does not support the video tag.
+            </video>
+        }
+        <input asp-for="VideoFile" type="file" class="form-control" />
         <span asp-validation-for="VideoFile" class="text-danger"></span>
     </div>
 
-    <div class="form-group">
-        <label>Current Trailer URL</label>
-        <input asp-for="CurrentTrailerUrl" class="form-control" readonly />
-        <input asp-for="TrailerFile" type="file" class="form-control mt-1" />
+    <div class="form-group mb-3">
+        <label>Current Trailer</label><br />
+        @if (!string.IsNullOrEmpty(Model.CurrentTrailerUrl))
+        {
+            <video width="320" height="240" controls class="img-thumbnail mb-2">
+                <source src="@Model.CurrentTrailerUrl" type="video/mp4" />
+                Your browser does not support the video tag.
+            </video>
+        }
+        <input asp-for="TrailerFile" type="file" class="form-control" />
         <span asp-validation-for="TrailerFile" class="text-danger"></span>
     </div>
 
-    <div class="form-group">
+    <div class="form-group mb-3">
         <label asp-for="Duration"></label>
-        <input asp-for="Duration" class="form-control" />
+        <input asp-for="Duration" class="form-control" placeholder="hh:mm:ss" />
         <span asp-validation-for="Duration" class="text-danger"></span>
     </div>
 
-    <div class="form-group">
+    <div class="form-group mb-3">
         <label asp-for="ReleaseDate"></label>
         <input asp-for="ReleaseDate" type="date" class="form-control" />
         <span asp-validation-for="ReleaseDate" class="text-danger"></span>
     </div>
 
-    <div class="form-group">
+    <div class="form-group mb-3">
         <label asp-for="Language"></label>
         <input asp-for="Language" class="form-control" />
         <span asp-validation-for="Language" class="text-danger"></span>
     </div>
 
-    <div class="form-group">
+    <div class="form-group mb-3">
         <label asp-for="AgeRestriction"></label>
         <input asp-for="AgeRestriction" type="number" min="0" max="21" class="form-control" />
         <span asp-validation-for="AgeRestriction" class="text-danger"></span>
@@ -72,34 +84,61 @@
         <label asp-for="IsSlider" class="form-check-label"></label>
     </div>
 
-    <div class="form-group">
+    <div class="form-group mb-3">
         <label>Genres</label>
-        @foreach (var genreId in Model.GenreIds)
-        {
-            <input type="hidden" name="GenreIds" value="@genreId" />
-        }
-        <!-- Better: render checkboxes here for all genres with proper IsSelected -->
-        <!-- You may need to pass full genre list with IsSelected flag from controller -->
+        <div>
+            @foreach (var genre in Model.AllGenres)
+            {
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox"
+                           name="GenreIds" value="@genre.Id"
+                    @(Model.GenreIds.Contains(genre.Id) ? "checked" : "") />
+                    <label class="form-check-label">@genre.Name</label>
+                </div>
+            }
+        </div>
     </div>
 
-    <div class="form-group">
+    <div class="form-group mb-3">
         <label>Tags</label>
-        @foreach (var tagId in Model.TagIds)
-        {
-            <input type="hidden" name="TagIds" value="@tagId" />
-        }
-        <!-- Same as genres, render checkboxes or multi-select -->
+        <div>
+            @foreach (var tag in Model.AllTags)
+            {
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox"
+                           name="TagIds" value="@tag.Id"
+                    @(Model.TagIds.Contains(tag.Id) ? "checked" : "") />
+                    <label class="form-check-label">@tag.Name</label>
+                </div>
+            }
+        </div>
     </div>
 
     <div class="form-group">
-        <label>Actors</label>
-        @foreach (var actorId in Model.ActorIds)
+        <label>Actors</label><br />
+        @for (int i = 0; i < Model.Actors.Count; i++)
         {
-            <input type="hidden" name="ActorIds" value="@actorId" />
+            <div class="mb-2">
+                <div class="form-check">
+                    <input type="checkbox" asp-for="@Model.Actors[i].IsSelected" class="form-check-input" id="actorCheck_@i" />
+                    <input type="hidden" asp-for="@Model.Actors[i].Id" />
+                    <input type="hidden" asp-for="@Model.Actors[i].DisplayName" />
+                    <label class="form-check-label" for="actorCheck_@i">@Model.Actors[i].DisplayName</label>
+                </div>
+                <div class="mt-1">
+                    <input asp-for="@Model.Actors[i].RoleName" class="form-control" placeholder="Role name for @Model.Actors[i].DisplayName" />
+                    <span asp-validation-for="@Model.Actors[i].RoleName" class="text-danger"></span>
+                </div>
+            </div>
         }
-        <!-- Same as above for actor selection and role input -->
     </div>
+
+
 
     <button type="submit" class="btn btn-primary">Save</button>
-    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+    <a asp-action="Index" class="btn btn-secondary ms-2">Cancel</a>
 </form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

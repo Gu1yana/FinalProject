@@ -11,5 +11,6 @@
         public List<string> Tags { get; set; } = new();
         public List<string> Actors { get; set; } = new();
         public List<string> Genres { get; set; } = new();
+        public bool IsDeleted { get; set; }
     }
 }

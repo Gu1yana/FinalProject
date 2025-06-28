@@ -24,10 +24,12 @@ public class VideoController : Controller
     public async Task<IActionResult> Index()
     {
         var videos = await _context.Videos
+            .IgnoreQueryFilters() // soft delete edilmişləri də göstərmək üçün
             .Include(x => x.VideoGenres).ThenInclude(x => x.Genre)
             .Include(x => x.VideoActors).ThenInclude(x => x.Actor)
             .Include(x => x.VideoTags).ThenInclude(x => x.Tag)
             .ToListAsync();
+
         var vms = _mapper.Map<List<VideoGetVM>>(videos);
         return View(vms);
     }
@@ -57,52 +59,6 @@ public class VideoController : Controller
 
         return View(vm);
     }
-    private async Task<VideoCreateVM> _prepareVMAsync(VideoCreateVM vm)
-    {
-        vm.Genres = await _context.Genres
-            .Select(g => new SelectableItemVM
-            {
-                Id = g.Id,
-                DisplayName = g.Name,
-                IsSelected = vm.Genres.Any(x => x.Id == g.Id && x.IsSelected)
-            }).ToListAsync();
-
-        vm.Tags = await _context.Tags
-            .Select(t => new SelectableItemVM
-            {
-                Id = t.Id,
-                DisplayName = t.Name,
-                IsSelected = vm.Tags.Any(x => x.Id == t.Id && x.IsSelected)
-            }).ToListAsync();
-
-        vm.Actors = await _context.Actors
-            .Select(a => new SelectableItemVM
-            {
-                Id = a.Id,
-                DisplayName = a.FullName,
-                IsSelected = vm.Actors.Any(x => x.Id == a.Id && x.IsSelected),
-                RoleName = vm.Actors.FirstOrDefault(x => x.Id == a.Id)!.RoleName
-            }).ToListAsync();
-
-        return vm;
-    }
-	public async Task<VideoUpdateVM> PrepareUpdateVMAsync(VideoUpdateVM vm)
-	{
-		var allGenres = await _context.Genres.ToListAsync();
-		var allTags = await _context.Tags.ToListAsync();
-		var allActors = await _context.Actors.ToListAsync();
-
-		vm.GenreIds = vm.GenreIds ?? new List<int>();
-		vm.TagIds = vm.TagIds ?? new List<int>();
-		vm.ActorIds = vm.ActorIds ?? new List<int>();
-
-		vm.GenreIds = allGenres.Where(g => vm.GenreIds.Contains(g.Id)).Select(g => g.Id).ToList();
-		vm.TagIds = allTags.Where(t => vm.TagIds.Contains(t.Id)).Select(t => t.Id).ToList();
-		vm.ActorIds = allActors.Where(a => vm.ActorIds.Contains(a.Id)).Select(a => a.Id).ToList();
-
-		return vm;
-	}
-
     [HttpPost]
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Create(VideoCreateVM vm, string DurationString)
@@ -219,25 +175,86 @@ public class VideoController : Controller
 
         return RedirectToAction(nameof(Index));
     }
-	public async Task<IActionResult> Update(int id)
+    private async Task<VideoCreateVM> _prepareVMAsync(VideoCreateVM vm)
+    {
+        vm.Genres = await _context.Genres
+            .Select(g => new SelectableItemVM
+            {
+                Id = g.Id,
+                DisplayName = g.Name,
+                IsSelected = vm.Genres.Any(x => x.Id == g.Id && x.IsSelected)
+            }).ToListAsync();
+
+        vm.Tags = await _context.Tags
+            .Select(t => new SelectableItemVM
+            {
+                Id = t.Id,
+                DisplayName = t.Name,
+                IsSelected = vm.Tags.Any(x => x.Id == t.Id && x.IsSelected)
+            }).ToListAsync();
+
+        vm.Actors = await _context.Actors
+            .Select(a => new SelectableItemVM
+            {
+                Id = a.Id,
+                DisplayName = a.FullName,
+                IsSelected = vm.Actors.Any(x => x.Id == a.Id && x.IsSelected),
+                RoleName = vm.Actors.FirstOrDefault(x => x.Id == a.Id)!.RoleName
+            }).ToListAsync();
+
+        return vm;
+    }
+	private async Task<VideoUpdateVM> PrepareUpdateVMAsync(VideoUpdateVM vm)
 	{
-		var video = await _context.Videos
-			.Include(x => x.VideoGenres)
-			.Include(x => x.VideoActors)
-			.Include(x => x.VideoTags)
-			.FirstOrDefaultAsync(x => x.Id == id);
+		var allGenres = await _context.Genres.ToListAsync();
+		var allTags = await _context.Tags.ToListAsync();
+		var allActors = await _context.Actors.ToListAsync();
 
-		if (video is null) return NotFound();
+		vm.GenreIds = vm.GenreIds ?? new List<int>();
+		vm.TagIds = vm.TagIds ?? new List<int>();
+		vm.ActorIds = vm.ActorIds ?? new List<int>();
 
-		var vm = _mapper.Map<VideoUpdateVM>(video);
+		vm.GenreIds = allGenres.Where(g => vm.GenreIds.Contains(g.Id)).Select(g => g.Id).ToList();
+		vm.TagIds = allTags.Where(t => vm.TagIds.Contains(t.Id)).Select(t => t.Id).ToList();
+		vm.ActorIds = allActors.Where(a => vm.ActorIds.Contains(a.Id)).Select(a => a.Id).ToList();
 
-		// Sadəcə seçilmiş ID-ləri yenidən yoxlayıb təmizləmək üçün
-		vm = await PrepareUpdateVMAsync(vm);
-
-		return View(vm);
+		return vm;
 	}
+    public async Task<IActionResult> Update(int id)
+    {
+        var video = await _context.Videos
+            .Include(x => x.VideoGenres)
+            .Include(x => x.VideoTags)
+            .Include(x => x.VideoActors)
+            .FirstOrDefaultAsync(x => x.Id == id);
 
-	[HttpPost]
+        if (video is null) return NotFound();
+
+        var vm = _mapper.Map<VideoUpdateVM>(video);
+
+        vm.AllGenres = await _context.Genres.ToListAsync();
+        vm.AllTags = await _context.Tags.ToListAsync();
+        vm.AllActors = await _context.Actors.ToListAsync();
+
+        vm.GenreIds = video.VideoGenres.Select(g => g.GenreId).ToList();
+        vm.TagIds = video.VideoTags.Select(t => t.TagId).ToList();
+
+        // Burada Actors listini SelectableItemVM tipində hazırlayırıq
+        vm.Actors = vm.AllActors.Select(actor =>
+        {
+            var videoActor = video.VideoActors.FirstOrDefault(va => va.ActorId == actor.Id);
+            return new SelectableItemVM
+            {
+                Id = actor.Id,
+                DisplayName = actor.FullName,
+                IsSelected = videoActor != null,
+                RoleName = videoActor?.RoleName
+            };
+        }).ToList();
+
+        return View(vm);
+    }
+    [HttpPost]
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Update(int id, VideoUpdateVM vm, string DurationString)
     {
@@ -260,6 +277,7 @@ public class VideoController : Controller
         else if (!string.IsNullOrEmpty(DurationString))
         {
             ModelState.AddModelError("Duration", "Duration is not valid.");
+            return View(vm);
         }
 
 		#region Validations
@@ -317,41 +335,44 @@ public class VideoController : Controller
             video.Duration = vm.Duration.Value;
 
         #region Update VideoGenres
-        var existingGenreIds = video.VideoGenres.Select(x => x.GenreId).ToList();
+        video.VideoGenres.Clear();
 
-        var genresToRemove = video.VideoGenres.Where(x => !vm.GenreIds.Contains(x.GenreId)).ToList();
-        foreach (var vg in genresToRemove)
-            video.VideoGenres.Remove(vg);
-
-        var genresToAdd = vm.GenreIds.Except(existingGenreIds).ToList();
-        foreach (var genreId in genresToAdd)
-            video.VideoGenres.Add(new VideoGenre { GenreId = genreId, VideoId = video.Id });
+        foreach (var genreId in vm.GenreIds)
+        {
+            video.VideoGenres.Add(new VideoGenre
+            {
+                GenreId = genreId,
+                VideoId = video.Id
+            });
+        }
         #endregion
 
         #region Update VideoTags
-        var existingTagIds = video.VideoTags.Select(x => x.TagId).ToList();
+        video.VideoTags.Clear();
 
-        var tagsToRemove = video.VideoTags.Where(x => !vm.TagIds.Contains(x.TagId)).ToList();
-        foreach (var vt in tagsToRemove)
-            video.VideoTags.Remove(vt);
-
-        var tagsToAdd = vm.TagIds.Except(existingTagIds).ToList();
-        foreach (var tagId in tagsToAdd)
-            video.VideoTags.Add(new VideoTag { TagId = tagId, VideoId = video.Id });
+        foreach (var tagId in vm.TagIds)
+        {
+            video.VideoTags.Add(new VideoTag
+            {
+                TagId = tagId,
+                VideoId = video.Id
+            });
+        }
         #endregion
 
-        #region Update VideoActors
-        var existingActorIds = video.VideoActors.Select(x => x.ActorId).ToList();
 
-        var actorsToRemove = video.VideoActors.Where(x => !vm.ActorIds.Contains(x.ActorId)).ToList();
-        foreach (var va in actorsToRemove)
-            video.VideoActors.Remove(va);
+        // Remove all previous actors and add updated ones with RoleName
+        video.VideoActors.Clear();
 
-        var actorsToAdd = vm.ActorIds.Except(existingActorIds).ToList();
-        foreach (var actorId in actorsToAdd)
-            video.VideoActors.Add(new VideoActor { ActorId = actorId, VideoId = video.Id });
-        #endregion
-
+        foreach (var actor in vm.Actors.Where(a => a.IsSelected))
+        {
+            video.VideoActors.Add(new VideoActor
+            {
+                ActorId = actor.Id,
+                VideoId = video.Id,
+                RoleName = actor.RoleName ?? ""
+            });
+        }
         #region Upload New Files (Optional)
         if (vm.ThumbnailImageFile != null)
             video.ThumbnailImage = await _cloudinaryService.FileCreateAsync(vm.ThumbnailImageFile);
@@ -384,7 +405,6 @@ public class VideoController : Controller
     public async Task<IActionResult> Delete(int id)
     {
         var video = await _context.Videos.FindAsync(id);
-
         if (video is null) return NotFound();
 
         video.IsDeleted = true;
@@ -393,10 +413,10 @@ public class VideoController : Controller
         await _context.SaveChangesAsync();
         return RedirectToAction(nameof(Index));
     }
+
     public async Task<IActionResult> Restore(int id)
     {
         var video = await _context.Videos.IgnoreQueryFilters().FirstOrDefaultAsync(x => x.Id == id);
-
         if (video is null) return NotFound();
 
         video.IsDeleted = false;
@@ -405,5 +425,4 @@ public class VideoController : Controller
         await _context.SaveChangesAsync();
         return RedirectToAction(nameof(Index));
     }
-    
 }

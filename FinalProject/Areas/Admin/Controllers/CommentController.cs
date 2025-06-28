@@ -16,11 +16,11 @@ public class CommentController : Controller
         _context = context;
         _mapper = mapper;
     }
-
     public async Task<IActionResult> Index()
     {
         var comments = await _context.Comments.ToListAsync();
         var vm = _mapper.Map<List<CommentGetVM>>(comments);
         return View(vm);
     }
+
 }

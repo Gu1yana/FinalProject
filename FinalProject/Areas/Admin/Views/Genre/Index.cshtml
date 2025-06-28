@@ -3,6 +3,7 @@
 @{
     int num = 0;
 }
+
 <h2>Genre List</h2>
 
 <a asp-action="Create" class="btn btn-primary mb-3">Add New Genre</a>
@@ -19,19 +20,56 @@
     <tbody>
         @foreach (var genre in Model)
         {
-            <tr> 
+            <tr>
                 <td>@(++num)</td>
                 <td>@genre.Name</td>
                 <td>@genre.VideosCount</td>
                 <td>
                     <a asp-action="Update" asp-route-id="@genre.Id" class="btn btn-outline-warning btn-sm">
-                            <i class="fas fa-pen fa-xs"></i>
-                        </a>
-                        <a asp-action="Delete" asp-route-id="@genre.Id" class="btn btn-outline-danger btn-sm">
-                            <i class="fas fa-trash fa-xs"></i>
-                            </a>
+                        <i class="fas fa-pen fa-xs"></i>
+                    </a>
+                    <button type="button" class="btn btn-outline-danger btn-sm" onclick="confirmDelete(@genre.Id, '@genre.Name')">
+                        <i class="fas fa-trash fa-xs"></i>
+                    </button>
                 </td>
             </tr>
         }
     </tbody>
 </table>
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script>
+        function confirmDelete(id, name) {
+            Swal.fire({
+                title: `"${name}" janrını silmək istədiyinizə əminsiniz?`,
+                icon: "warning",
+                showCancelButton: true,
+                confirmButtonColor: "#3085d6",
+                cancelButtonColor: "#d33",
+                confirmButtonText: "Bəli, sil",
+                cancelButtonText: "Ləğv et"
+            }).then((result) => {
+                if (result.isConfirmed) {
+                    const form = document.createElement("form");
+                    form.method = "POST";
+                    form.action = `/Admin/Genre/Delete/${id}`;
+
+                    // Antiforgery token əlavə et
+                    const token = document.querySelector('input[name="__RequestVerificationToken"]');
+                    if (token) {
+                        const hiddenToken = document.createElement("input");
+                        hiddenToken.type = "hidden";
+                        hiddenToken.name = "__RequestVerificationToken";
+                        hiddenToken.value = token.value;
+                        form.appendChild(hiddenToken);
+                    }
+
+                    document.body.appendChild(form);
+                    form.submit();
+                }
+            });
+        }
+    </script>
+}
