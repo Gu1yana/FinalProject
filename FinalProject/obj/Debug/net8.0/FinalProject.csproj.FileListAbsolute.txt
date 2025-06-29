@@ -55,7 +55,6 @@ C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\Microsoft.VisualStud
 C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
 C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
 C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
-C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
 C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\Mono.TextTemplating.dll
 C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\Newtonsoft.Json.dll
 C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\NuGet.Common.dll
@@ -75,15 +74,12 @@ C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\System.Composition.H
 C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\System.Composition.Runtime.dll
 C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\System.Composition.TypedParts.dll
 C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
-C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\System.Drawing.Common.dll
 C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\System.Formats.Asn1.dll
 C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
 C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\System.Memory.Data.dll
 C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
 C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\System.Runtime.Caching.dll
 C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
-C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\System.Security.Permissions.dll
-C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\System.Windows.Extensions.dll
 C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\af\Humanizer.resources.dll
 C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\ar\Humanizer.resources.dll
 C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\az\Humanizer.resources.dll
@@ -229,11 +225,7 @@ C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\runtimes\win-arm\nat
 C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
 C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
 C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
-C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\runtimes\win\lib\net7.0\Microsoft.Win32.SystemEvents.dll
-C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Drawing.Common.dll
 C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
-C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Security.Cryptography.ProtectedData.dll
-C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Windows.Extensions.dll
 C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\FinalProject.csproj.AssemblyReference.cache
 C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\FinalProject.GeneratedMSBuildEditorConfig.editorconfig
 C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\FinalProject.AssemblyInfoInputs.cache
@@ -287,3 +279,4 @@ C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\FinalProject.Resourc
 C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\FinalProject.Resources.Genres.en.resources
 C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\FinalProject.Resources.Genres.ru.resources
 C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\CloudinaryDotNet.dll
+C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\Stripe.net.dll

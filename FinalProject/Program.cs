@@ -2,6 +2,7 @@ using FinalProject.DataAccesLayer;
 using FinalProject.Interceptors;
 using FinalProject.Localizers;
 using FinalProject.Services;
+using FinalProject.Settings;
 using FinalProject.Validators;
 using FluentValidation;
 using FluentValidation.AspNetCore;
@@ -31,6 +32,10 @@ namespace FinalProject
 
 
             builder.Services.AddControllersWithViews();
+
+            builder.Services.Configure<StripeSettings>(builder.Configuration.GetSection("Stripe"));
+            Stripe.StripeConfiguration.ApiKey = builder.Configuration["Stripe:SecretKey"];
+
 
             builder.Services.AddDbContext<AppDbContext>(opt =>
             {

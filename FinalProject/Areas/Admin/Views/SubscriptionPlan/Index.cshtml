@@ -1,0 +1,33 @@
+﻿@model List<SubscriptionPlanGetVM>
+
+<h1>Subscription Plans</h1>
+
+<a asp-action="Create" class="btn btn-primary mb-3">Create New Plan</a>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Description</th>
+            <th>Price ($)</th>
+            <th>Duration (days)</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var plan in Model)
+        {
+            <tr>
+                <td>@plan.Name</td>
+                <td>@plan.Description</td>
+                <td>@plan.Price</td>
+                <td>@plan.DurationInDays</td>
+                <td>
+@*                     <a asp-action="Detail" asp-route-id="@plan.Id" class="btn btn-info btn-sm">Detail</a>
+ *@                    <a asp-action="Update" asp-route-id="@plan.Id" class="btn btn-warning btn-sm">Edit</a>
+                    <a asp-action="Delete" asp-route-id="@plan.Id" class="btn btn-danger btn-sm">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
