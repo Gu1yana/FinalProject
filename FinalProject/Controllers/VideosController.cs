@@ -41,7 +41,7 @@ public class VideosController : Controller
 
 		return View(vm);
 	}
-	public async Task<IActionResult> Detail(int id)
+    public async Task<IActionResult> Detail(int id)
     {
 		var video = await _context.Videos
 			.Include(x => x.VideoActors).ThenInclude(x => x.Actor)
