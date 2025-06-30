@@ -185,24 +185,6 @@
 										<li class="menu-item">
 											<a asp-action="Index" asp-controller="Videos">Videos</a>
 										</li>
-										<li class="menu-item">
-											<a href="#">Pages</a>
-											<ul class="sub-menu">
-												<li class="menu-item"><a href="about-us.html">About Us</a></li>
-												<li class="menu-item "><a href="contact.html">Contact</a></li>
-												<li class="menu-item"><a href="faq.html">FAQ</a></li>
-												<li class="menu-item"><a href="privacy-policy.html">Privacy-Policy</a></li>
-												<li class="menu-item">
-													<a href="#">Pricing</a>
-													<ul class="sub-menu">
-														<li class="menu-item"><a href="pricing-plan-1.html">Pricing Plan 1</a></li>
-														<li class="menu-item"><a href="pricing-plan-2.html">Pricing Plan 2</a></li>
-													</ul>
-												</li>
-												<li class="menu-item"><a href="genres.html">Genres</a></li>
-												<li class="menu-item"><a href="~/tags.html">Tags</a></li>
-											</ul>
-										</li>
 										@if (User.IsInRole("Admin"))
 										{
 											<li class="menu-item">
@@ -211,6 +193,18 @@
 										}
 										<li class="menu-item ">
 											<a asp-action="Index" asp-controller="FAQ">FAQ</a>
+										</li>
+										<li class="menu-item">
+											<a href="#">Pages</a>
+											<ul class="sub-menu">
+												<li class="menu-item"><a href="about-us.html">About Us</a></li>
+												<li class="menu-item "><a href="contact.html">Contact</a></li>
+												<li class="menu-item"><a href="faq.html">FAQ</a></li>
+												<li class="menu-item"><a href="privacy-policy.html">Privacy-Policy</a></li>
+												<li class="menu-item "><a asp-action="Index" asp-controller="PricingPlan">Pricing Plan</a></li>
+												<li class="menu-item"><a href="genres.html">Genres</a></li>
+												<li class="menu-item"><a href="~/tags.html">Tags</a></li>
+											</ul>
 										</li>
 									</ul>
 								</div>

@@ -2,8 +2,8 @@
 
 namespace FinalProject.Models
 {
-    public class SubscriptionPlan:BaseEntity
-    {
+    public class SubscriptionPlan: BaseAuditableEntity
+	{
         public string Name { get; set; } = null!;
         public string Description { get; set; } = null!;
         public decimal Price { get; set; }

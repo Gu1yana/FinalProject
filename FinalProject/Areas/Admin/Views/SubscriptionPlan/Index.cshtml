@@ -1,33 +1,36 @@
 ﻿@model List<SubscriptionPlanGetVM>
+@{
+	int num = 1;
+}
+<div class="container mt-5">
+	<div class="d-flex justify-content-between align-items-center mb-3">
+		<h2 class="mb-0">Subscription Plans</h2>
+		<a asp-action="Create" class="btn btn-success">+ Add New Plan</a>
+	</div>
 
-<h1>Subscription Plans</h1>
-
-<a asp-action="Create" class="btn btn-primary mb-3">Create New Plan</a>
-
-<table class="table table-striped">
-    <thead>
-        <tr>
-            <th>Name</th>
-            <th>Description</th>
-            <th>Price ($)</th>
-            <th>Duration (days)</th>
-            <th>Actions</th>
-        </tr>
-    </thead>
-    <tbody>
-        @foreach (var plan in Model)
-        {
-            <tr>
-                <td>@plan.Name</td>
-                <td>@plan.Description</td>
-                <td>@plan.Price</td>
-                <td>@plan.DurationInDays</td>
-                <td>
-@*                     <a asp-action="Detail" asp-route-id="@plan.Id" class="btn btn-info btn-sm">Detail</a>
- *@                    <a asp-action="Update" asp-route-id="@plan.Id" class="btn btn-warning btn-sm">Edit</a>
-                    <a asp-action="Delete" asp-route-id="@plan.Id" class="btn btn-danger btn-sm">Delete</a>
-                </td>
-            </tr>
-        }
-    </tbody>
-</table>
+	<table class="table table-bordered table-striped table-hover">
+		<thead>
+			<tr>
+				<th>No</th>
+				<th>Name</th>
+				<th>Price ($)</th>
+				<th>Actions</th>
+			</tr>
+		</thead>
+		<tbody>
+			@foreach (var plan in Model)
+			{
+				<tr>
+					<td>@(num++)</td>
+					<td>@plan.Name</td>
+					<td>@plan.Price</td>
+					<td>
+						<a asp-action="Detail" asp-route-id="@plan.Id" class="btn btn-info btn-sm"> <i class="fas fa-eye fa-xs"></i></a>
+						<a asp-action="Update" asp-route-id="@plan.Id" class="btn btn-warning btn-sm"> <i class="fas fa-pen fa-xs"></i></a>
+						<a asp-action="Delete" asp-route-id="@plan.Id" class="btn btn-danger btn-sm"><i class="fas fa-trash fa-xs"></i></a>
+					</td>
+				</tr>
+			}
+		</tbody>
+	</table>
+</div>

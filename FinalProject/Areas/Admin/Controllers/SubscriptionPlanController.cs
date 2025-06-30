@@ -23,7 +23,7 @@ public class SubscriptionPlanController : Controller
     // GET: Index
     public async Task<IActionResult> Index()
     {
-        var plans = await _context.SubscriptionPlans.ToListAsync();
+        var plans = await _context.SubscriptionPlans.Where(x=>!x.IsDeleted).ToListAsync();
         var vm = _mapper.Map<List<SubscriptionPlanGetVM>>(plans);
         return View(vm);
     }
@@ -92,7 +92,8 @@ public class SubscriptionPlanController : Controller
         var plan = await _context.SubscriptionPlans.FindAsync(id);
         if (plan == null) return NotFound();
 
-        _context.SubscriptionPlans.Remove(plan);
+
+        plan.IsDeleted = true;
         await _context.SaveChangesAsync();
 
         return RedirectToAction(nameof(Index));

@@ -1,0 +1,86 @@
+﻿@model List<SubscriptionPlanGetVM>
+@{
+	ViewData["Title"] = "Pricing";
+}
+
+<div class="iq-breadcrumb-one  iq-bg-over iq-over-dark-50" style="background-image: url(images/about-us/01.jpg);">
+	<div class="container-fluid">
+		<div class="row align-items-center">
+			<div class="col-sm-12">
+				<nav aria-label="breadcrumb" class="text-center iq-breadcrumb-two">
+					<h2 class="title">Pricing Plan 1</h2>
+					<ol class="breadcrumb main-bg">
+						<li class="breadcrumb-item"><a href="">Home</a></li>
+						<li class="breadcrumb-item active">Pricing Plan </li>
+					</ol>
+				</nav>
+			</div>
+		</div>
+	</div>
+</div>
+<!-- Main container -->
+<main id="main" class="site-main">
+	<div class="container">
+		<div class="row">
+			<div class="col-lg-12 col-sm-12">
+				<div class="iq-pricing-card">
+					<div class="table-responsive iq-pricing pt-2">
+						<table id="my-table" class="table" data-active="premium">
+							<thead>
+								<tr>
+									<th class="text-center iq-price-head"></th>
+									@foreach (var plan in Model)
+									{
+										<th class="text-center iq-price-head @(plan.Name.ToLower())">
+											<div class="iq-price-box @(plan.Name.ToLower() == "premium" ? "active" : "")">
+												<div class="iq-price-rate text-white d-flex align-items-end justify-content-center flex-wrap">
+													<div class="mr-2 h3">$@plan.Price</div>
+													<small> / @plan.DurationInDays days</small>
+												</div>
+												<span class="type">@plan.Name</span>
+											</div>
+										</th>
+									}
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<th class="text-center iq-price-footer"></th>
+									<td class="text-center iq-price-footer">
+										<div class="align-items-center r-mb-23" data-animation-in="fadeInUp" data-delay-in="1.3">
+											<a href="../html/sign-up.html" class="btn btn-hover iq-button">Subscribe</a>
+										</div>
+									</td>
+									<td class="text-center iq-price-footer active">
+										<div class="align-items-center r-mb-23" data-animation-in="fadeInUp" data-delay-in="1.3">
+											<a href="../html/sign-up.html" class="btn btn-hover iq-button">Subscribe</a>
+										</div>
+									</td>
+									<td class="text-center iq-price-footer">
+										<div class="align-items-center r-mb-23" data-animation-in="fadeInUp" data-delay-in="1.3">
+											<a href="../html/sign-up.html" class="btn btn-hover iq-button">Subscribe</a>
+										</div>
+									</td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</main>
+<!-- Main container end -->
+<div class="rtl-box">
+	<button type="button" class="btn btn-light rtl-btn">
+		<svg xmlns="http://www.w3.org/2000/svg" width="30px" height="30px" viewBox="0 0 20 20" fill="white">
+			<path fill-rule="evenodd" d="M11.49 3.17c-.38-1.56-2.6-1.56-2.98 0a1.532 1.532 0 01-2.286.948c-1.372-.836-2.942.734-2.106 2.106.54.886.061 2.042-.947 2.287-1.561.379-1.561 2.6 0 2.978a1.532 1.532 0 01.947 2.287c-.836 1.372.734 2.942 2.106 2.106a1.532 1.532 0 012.287.947c.379 1.561 2.6 1.561 2.978 0a1.533 1.533 0 012.287-.947c1.372.836 2.942-.734 2.106-2.106a1.533 1.533 0 01.947-2.287c1.561-.379 1.561-2.6 0-2.978a1.532 1.532 0 01-.947-2.287c.836-1.372-.734-2.942-2.106-2.106a1.532 1.532 0 01-2.287-.947zM10 13a3 3 0 100-6 3 3 0 000 6z" clip-rule="evenodd" />
+		</svg>
+	</button>
+	<div class="rtl-panel">
+		<ul class="modes">
+			<li class="dir-btn" data-mode="rtl" data-active="false" data-value="ltr"><a href="#">LTR</a></li>
+			<li class="dir-btn" data-mode="rtl" data-active="true" data-value="rtl"><a href="#">RTL</a></li>
+		</ul>
+	</div>
+</div>
