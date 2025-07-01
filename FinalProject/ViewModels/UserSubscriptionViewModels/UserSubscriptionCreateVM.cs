@@ -2,7 +2,6 @@
 {
     public class UserSubscriptionCreateVM
     {
-
-
-    }
+		public int SubscriptionPlanId { get; set; }
+	}
 }
