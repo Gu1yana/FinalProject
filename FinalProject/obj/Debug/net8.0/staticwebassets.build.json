@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "ytrq5eQUSV/YDHnjurpTiu+qLmije3EmgzC+H+4yfYM=",
+  "Hash": "j0nuWcDExib4FB7h6REJuew+GTJs0l+N/Sb4hotC5xk=",
   "Source": "FinalProject",
   "BasePath": "_content/FinalProject",
   "Mode": "Default",
@@ -35488,6 +35488,25 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\css\\owl.carousel.min.css"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\css\\payment-custom.css",
+      "SourceId": "FinalProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\",
+      "BasePath": "_content/FinalProject",
+      "RelativePath": "css/payment-custom.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\payment-custom.css"
     },
     {
       "Identity": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\css\\remixicon.css",

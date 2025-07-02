@@ -1,0 +1,29 @@
+﻿.payment-form-wrapper {
+    margin-top: 0px; 
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 70vh;
+}
+
+.payment-form-card {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    width: 100%;
+    max-width: 600px;
+}
+
+.btn-ode {
+    background-color: #ff6600 !important; 
+    color: #fff !important;
+    border: none;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+    .btn-ode:hover {
+        background-color: #e65500 !important;
+        color: #fff !important;
+    }

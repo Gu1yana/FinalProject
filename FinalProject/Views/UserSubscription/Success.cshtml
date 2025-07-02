@@ -1,3 +1,15 @@
-﻿<h2>Ödəniş uğurla tamamlandı!</h2>
-<p>Abunəliyiniz aktivləşdirildi.</p>
-<a href="/">Ana səhifəyə qayıt</a>
+﻿@{
+    ViewBag.Title = "Ödəniş uğurla tamamlandı";
+}
+
+<div class="container mt-5">
+    <div class="alert alert-success text-center">
+        <i class="bi bi-check-circle" style="font-size:2rem"></i><br />
+        <h3>Ödəniş uğurla tamamlandı!</h3>
+        <p>Abunəliyiniz aktivdir.</p>
+    </div>
+    <div class="text-center mt-4">
+        <a asp-action="Index" asp-controller="Home" class="btn btn-primary">Əsas səhifəyə qayıt</a>
+        <a asp-action="Profile" asp-controller="Account" class="btn btn-outline-secondary ms-2">Profilimə bax</a>
+    </div>
+</div>

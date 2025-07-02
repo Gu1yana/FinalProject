@@ -24,16 +24,16 @@ namespace FinalProject.Controllers
 		}
 
 		[Authorize]
-		public async Task<IActionResult> Payment(int planId)
-		{
-			var plan = await _context.SubscriptionPlans.FirstOrDefaultAsync(p => p.Id == planId && !p.IsDeleted);
-			if (plan == null) return NotFound();
+        public async Task<IActionResult> Payment(int planId, string? returnUrl = null)
+        {
+            var plan = await _context.SubscriptionPlans.FirstOrDefaultAsync(p => p.Id == planId && !p.IsDeleted);
+            if (plan == null) return NotFound();
 
-			var vm = _mapper.Map<UserSubscriptionPaymentVM>(plan);
-			return View(vm);
-		}
-		
-		[Authorize]
+            var vm = _mapper.Map<UserSubscriptionPaymentVM>(plan);
+            ViewBag.ReturnUrl = returnUrl;
+            return View(vm);
+        }
+        [Authorize]
 		[HttpPost]
 		[ValidateAntiForgeryToken]
 		public async Task<IActionResult> ProcessPayment(UserSubscriptionPaymentVM vm)
@@ -106,9 +106,12 @@ namespace FinalProject.Controllers
 		}
 
 		[Authorize]
-		public IActionResult Success()
-		{
-			return View();
-		}
-	}
+        public IActionResult Success(string? returnUrl = null)
+        {
+            if (!string.IsNullOrEmpty(returnUrl))
+                return Redirect(returnUrl);
+
+            return View();
+        }
+    }
 }

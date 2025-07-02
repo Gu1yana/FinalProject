@@ -1,6 +1,10 @@
-﻿using FinalProject.ViewModels;
+﻿using AutoMapper;
+using FinalProject.Services;
+using FinalProject.ViewModels;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
+using System.Security.Claims;
 
 
 namespace FinalProject.Controllers;
@@ -10,13 +14,20 @@ public class AccountController : Controller
     private readonly UserManager<AppUser> _userManager;
     private readonly SignInManager<AppUser> _signInManager;
     private readonly RoleManager<IdentityRole> _roleManager;
+    private readonly IMapper _mapper;
+    private readonly CloudinaryService _cloudinaryService;
+
     public AccountController(UserManager<AppUser> userManager,
         SignInManager<AppUser> signInManager,
-        RoleManager<IdentityRole> roleManager)
+        RoleManager<IdentityRole> roleManager,
+        IMapper mapper,
+        CloudinaryService cloudinaryService)
     {
         _userManager = userManager;
         _signInManager = signInManager;
         _roleManager = roleManager;
+        _mapper = mapper;
+        _cloudinaryService = cloudinaryService;
     }
     public IActionResult Login()
     {
@@ -32,10 +43,12 @@ public class AccountController : Controller
     public async Task<IActionResult> Register(RegisterVM vm)
     {
         if (!ModelState.IsValid) return View(vm);
+
         AppUser user = new()
         {
             UserName = vm.Username,
             Email = vm.Email,
+            ProfileImageUrl = "uploads/users/default.png" // və ya modeldəki default dəyər işləyəcək
         };
         var result = await _userManager.CreateAsync(user, vm.Password);
         if (!result.Succeeded)
@@ -94,5 +107,49 @@ public class AccountController : Controller
     {
         await _signInManager.SignOutAsync();
         return RedirectToAction("Index", "Home");
+    }
+
+    [Authorize]
+    public async Task<IActionResult> Profile()
+    {
+        var userId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+        if (userId == null) return RedirectToAction("Login");
+
+        var user = await _userManager.FindByIdAsync(userId);
+        if (user == null) return NotFound();
+
+        var vm = new UserProfileVM
+        {
+            Username = user.UserName,
+            Email = user.Email,
+            ProfileImageUrl = user.ProfileImageUrl,
+        };
+
+        return View(vm);
+    }
+    [HttpPost]
+    [ValidateAntiForgeryToken]
+    public async Task<IActionResult> Profile(UserProfileVM vm)
+    {
+        var userId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+        var user = await _userManager.FindByIdAsync(userId);
+        if (user == null) return NotFound();
+
+        // Şəkil dəyişirsə və default deyilsə köhnə şəkli sil
+        if (vm.NewImage != null)
+        {
+            if (!string.IsNullOrEmpty(user.ProfileImageUrl) &&
+                user.ProfileImageUrl != "uploads/users/default.png")
+            {
+                await _cloudinaryService.FileDeleteAsync(user.ProfileImageUrl);
+            }
+            var newImageUrl = await _cloudinaryService.FileCreateAsync(vm.NewImage);
+            user.ProfileImageUrl = newImageUrl;
+        }
+
+        // Email və Username dəyişmək istəsən əlavə et, amma adətən dəyişilmir
+
+        await _userManager.UpdateAsync(user);
+        return RedirectToAction(nameof(Profile));
     }
 }

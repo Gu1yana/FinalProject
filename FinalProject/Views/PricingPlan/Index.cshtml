@@ -1,7 +1,5 @@
 ﻿@model List<SubscriptionPlanGetVM>
-@{
-	ViewData["Title"] = "Pricing";
-}
+
 
 <div class="iq-breadcrumb-one  iq-bg-over iq-over-dark-50" style="background-image: url(images/about-us/01.jpg);">
 	<div class="container-fluid">
@@ -46,21 +44,19 @@
 							<tbody>
 								<tr>
 									<th class="text-center iq-price-footer"></th>
-									<td class="text-center iq-price-footer">
-										<div class="align-items-center r-mb-23" data-animation-in="fadeInUp" data-delay-in="1.3">
-											<a href="../html/sign-up.html" class="btn btn-hover iq-button">Subscribe</a>
-										</div>
-									</td>
-									<td class="text-center iq-price-footer active">
-										<div class="align-items-center r-mb-23" data-animation-in="fadeInUp" data-delay-in="1.3">
-											<a href="../html/sign-up.html" class="btn btn-hover iq-button">Subscribe</a>
-										</div>
-									</td>
-									<td class="text-center iq-price-footer">
-										<div class="align-items-center r-mb-23" data-animation-in="fadeInUp" data-delay-in="1.3">
-											<a href="../html/sign-up.html" class="btn btn-hover iq-button">Subscribe</a>
-										</div>
-									</td>
+									@foreach (var plan in Model)
+									{
+										<td class="text-center iq-price-footer @(plan.Name.ToLower() == "premium" ? "active" : "")">
+											<div class="align-items-center r-mb-23" data-animation-in="fadeInUp" data-delay-in="1.3">
+												<a asp-action="Payment"
+												   asp-controller="UserSubscription"
+												   asp-route-planId="@plan.Id"
+												   class="btn btn-hover iq-button">
+													Subscribe
+												</a>
+											</div>
+										</td>
+									}
 								</tr>
 							</tbody>
 						</table>

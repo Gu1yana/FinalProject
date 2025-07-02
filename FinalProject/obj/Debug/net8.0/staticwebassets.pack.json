@@ -7469,6 +7469,10 @@
       "PackagePath": "staticwebassets\\css\\owl.carousel.min.css"
     },
     {
+      "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\css\\payment-custom.css",
+      "PackagePath": "staticwebassets\\css\\payment-custom.css"
+    },
+    {
       "Id": "C:\\Users\\user\\Desktop\\Project\\FinalProject\\wwwroot\\css\\remixicon.css",
       "PackagePath": "staticwebassets\\css\\remixicon.css"
     },

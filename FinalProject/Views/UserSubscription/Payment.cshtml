@@ -1,34 +1,54 @@
 ﻿@model UserSubscriptionPaymentVM
 
-<h2>@Model.PlanName abunəliyi üçün ödəniş</h2>
-<form asp-action="ProcessPayment" method="post">
-    @Html.AntiForgeryToken()
-    <input type="hidden" asp-for="PlanId" />
-    <div>
-        <label>Kart nömrəsi</label>
-        <input asp-for="CardNumber" />
-        @Html.ValidationMessageFor(m => m.CardNumber)
+<link rel="stylesheet" href="~/css/payment-custom.css" />
+
+<div class="payment-form-wrapper">
+    <div class="payment-form-card">
+        <h2 class="mb-4 text-center">@Model.PlanName abunəliyi üçün ödəniş</h2>
+
+        <div class="alert alert-info mb-3">
+            Demo rejimidir. İstənilən formatda kart nömrəsi və CVC daxil edə bilərsiniz.<br />
+            Test üçün nümunə: <b>4111 1111 1111 1111</b> (Ay: 12, İl: 2030, CVC: 123)
+        </div>
+
+        @Html.ValidationSummary(false, "", new { @class = "text-danger" })
+
+        <form asp-action="ProcessPayment" method="post">
+            @Html.AntiForgeryToken()
+            <input type="hidden" asp-for="PlanId" />
+            <input type="hidden" asp-for="PlanName" />
+            <input type="hidden" asp-for="Price" />
+            <input type="hidden" asp-for="DurationInDays" />
+            <input type="hidden" name="ReturnUrl" value="@ViewBag.ReturnUrl" />
+
+            <div class="mb-3">
+                <label class="form-label">Kart nömrəsi</label>
+                <input asp-for="CardNumber" class="form-control" autocomplete="cc-number" />
+                <span class="text-danger" asp-validation-for="CardNumber"></span>
+            </div>
+            <div class="row">
+                <div class="col-6 mb-3">
+                    <label class="form-label">Ay</label>
+                    <input asp-for="ExpMonth" class="form-control" type="number" min="1" max="12" autocomplete="cc-exp-month" />
+                    <span class="text-danger" asp-validation-for="ExpMonth"></span>
+                </div>
+                <div class="col-6 mb-3">
+                    <label class="form-label">İl</label>
+                    <input asp-for="ExpYear" class="form-control" type="number" min="2024" max="2100" autocomplete="cc-exp-year" />
+                    <span class="text-danger" asp-validation-for="ExpYear"></span>
+                </div>
+            </div>
+            <div class="mb-3">
+                <label class="form-label">CVC</label>
+                <input asp-for="Cvc" class="form-control" autocomplete="cc-csc" />
+                <span class="text-danger" asp-validation-for="Cvc"></span>
+            </div>
+            <div class="mb-3">
+                <strong>Qiymət:</strong> @Model.Price USD
+            </div>
+            <div class="d-grid">
+                <button type="submit" class="btn btn-ode">Ödə</button>
+            </div>
+        </form>
     </div>
-    <div>
-        <label>Ay</label>
-        <input asp-for="ExpMonth" type="number" min="1" max="12" />
-        @Html.ValidationMessageFor(m => m.ExpMonth)
-    </div>
-    <div>
-        <label>İl</label>
-        <input asp-for="ExpYear" type="number" min="2024" max="2100" />
-        @Html.ValidationMessageFor(m => m.ExpYear)
-    </div>
-    <div>
-        <label>CVC</label>
-        <input asp-for="Cvc" />
-        @Html.ValidationMessageFor(m => m.Cvc)
-    </div>
-    <div>
-        <button type="submit">Ödə</button>
-    </div>
-</form>
-@if (!String.IsNullOrEmpty(ViewBag.Error))
-{
-    <div style="color:red">@ViewBag.Error</div>
-}
+</div>
