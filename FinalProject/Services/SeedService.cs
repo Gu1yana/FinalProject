@@ -32,6 +32,8 @@ namespace FinalProject.Services
                     UserName = adminUserName,
                     Email = adminEmail,
                     EmailConfirmed = true,
+                    FirstName="Gulyana",
+                    LastName="Khalilova"
                 };
                 var result = await userManager.CreateAsync(user, "Gulyana123");
 

@@ -1,5 +1,6 @@
 ﻿using AutoMapper;
 using FinalProject.DataAccesLayer;
+using FinalProject.Services;
 using FinalProject.Settings;
 using FinalProject.ViewModels;
 using Microsoft.AspNetCore.Authorization;
@@ -10,102 +11,158 @@ using Stripe;
 using System.Security.Claims;
 namespace FinalProject.Controllers
 {
-	public class UserSubscriptionController : Controller
-	{
-		private readonly AppDbContext _context;
-		private readonly IMapper _mapper;
-		private readonly StripeSettings _stripeSettings;
+    public class UserSubscriptionController : Controller
+    {
+        private readonly AppDbContext _context;
+        private readonly IMapper _mapper;
+        private readonly StripeSettings _stripeSettings;
+        private readonly PaymentService _paymentService;
 
-		public UserSubscriptionController(AppDbContext context, IMapper mapper, IOptions<StripeSettings> stripeSettings)
-		{
-			_context = context;
-			_mapper = mapper;
-			_stripeSettings = stripeSettings.Value;
-		}
+        public UserSubscriptionController(AppDbContext context, IMapper mapper, IOptions<StripeSettings> stripeSettings, PaymentService paymentService)
+        {
+            _context = context;
+            _mapper = mapper;
+            _stripeSettings = stripeSettings.Value;
+            _paymentService = paymentService;
+        }
 
-		[Authorize]
+        [Authorize]
         public async Task<IActionResult> Payment(int planId, string? returnUrl = null)
         {
             var plan = await _context.SubscriptionPlans.FirstOrDefaultAsync(p => p.Id == planId && !p.IsDeleted);
             if (plan == null) return NotFound();
 
-            var vm = _mapper.Map<UserSubscriptionPaymentVM>(plan);
-            ViewBag.ReturnUrl = returnUrl;
-            return View(vm);
+
+            var userId = User.FindFirstValue(ClaimTypes.NameIdentifier)!;
+
+            var userSub = new UserSubscription
+            {
+                AppUserId = userId,
+                SubscriptionPlanId = plan.Id,
+                StartDate = DateTime.UtcNow,
+                EndDate = DateTime.UtcNow.AddDays(plan.DurationInDays),
+                IsPaid = false
+            };
+
+            _context.UserSubscriptions.Add(userSub);
+            await _context.SaveChangesAsync();
+
+
+            var payment = await _paymentService.CreateAsync(new()
+            {
+                Amount = plan.Price,
+                Description = $"{plan.Name}",
+                SubscriptionId = userSub.Id
+            });
+
+            var order = payment.Order;
+
+            userSub.PaymentId = order.Id;
+            userSub.Token = payment.Token;
+            await _context.SaveChangesAsync();
+
+            return Redirect($"{order.HppUrl}?id={order.Id}&password={order.Password}");
         }
+
+
+        public async Task<IActionResult> CheckPayment(PaymentCheckVM vm)
+        {
+            var result = await _paymentService.CheckPaymentAsync(vm);
+
+            if (result)
+            {
+                return Ok("Cibiniz dolu olsun");
+            }
+            else
+            {
+                return Ok("Kasif");
+            }
+        }
+
+
+        //[Authorize]
+        //      public async Task<IActionResult> Payment(int planId, string? returnUrl = null)
+        //      {
+        //          var plan = await _context.SubscriptionPlans.FirstOrDefaultAsync(p => p.Id == planId && !p.IsDeleted);
+        //          if (plan == null) return NotFound();
+
+        //          var vm = _mapper.Map<UserSubscriptionPaymentVM>(plan);
+        //          ViewBag.ReturnUrl = returnUrl;
+        //          return View(vm);
+        //      }
         [Authorize]
-		[HttpPost]
-		[ValidateAntiForgeryToken]
-		public async Task<IActionResult> ProcessPayment(UserSubscriptionPaymentVM vm)
-		{
-			var plan = await _context.SubscriptionPlans.FirstOrDefaultAsync(p => p.Id == vm.PlanId && !p.IsDeleted);
-			if (plan == null) return NotFound();
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> ProcessPayment(UserSubscriptionPaymentVM vm)
+        {
+            var plan = await _context.SubscriptionPlans.FirstOrDefaultAsync(p => p.Id == vm.PlanId && !p.IsDeleted);
+            if (plan == null) return NotFound();
 
-			if (!ModelState.IsValid)
-				return View("Payment", vm);
+            if (!ModelState.IsValid)
+                return View("Payment", vm);
 
-			StripeConfiguration.ApiKey = _stripeSettings.SecretKey;
-			
-			var tokenService = new TokenService();
-			var tokenOptions = new TokenCreateOptions
-			{
-				Card = new AnyOf<string, TokenCardOptions>(
-					new TokenCardOptions
-					{
-						Number = vm.CardNumber,
-						ExpMonth = vm.ExpMonth.ToString(),
-						ExpYear = vm.ExpYear.ToString(),
-						Cvc = vm.Cvc
-					}
-				)
-			};
+            StripeConfiguration.ApiKey = _stripeSettings.SecretKey;
 
-			try
-			{
-				var stripeToken = await tokenService.CreateAsync(tokenOptions);
+            var tokenService = new TokenService();
+            var tokenOptions = new TokenCreateOptions
+            {
+                Card = new AnyOf<string, TokenCardOptions>(
+                    new TokenCardOptions
+                    {
+                        Number = vm.CardNumber,
+                        ExpMonth = vm.ExpMonth.ToString(),
+                        ExpYear = vm.ExpYear.ToString(),
+                        Cvc = vm.Cvc
+                    }
+                )
+            };
 
-				var chargeService = new ChargeService();
-				var charge = await chargeService.CreateAsync(new ChargeCreateOptions
-				{
-					Amount = (long)(plan.Price * 100), // Convert to cents
-					Currency = "usd",
-					Description = $"Subscription for {plan.Name}",
-					Source = stripeToken.Id
-				});
+            try
+            {
+                var stripeToken = await tokenService.CreateAsync(tokenOptions);
 
-				if (charge.Status == "succeeded")
-				{
-					var userId = User.FindFirstValue(ClaimTypes.NameIdentifier)!;
+                var chargeService = new ChargeService();
+                var charge = await chargeService.CreateAsync(new ChargeCreateOptions
+                {
+                    Amount = (long)(plan.Price * 100), // Convert to cents
+                    Currency = "usd",
+                    Description = $"Subscription for {plan.Name}",
+                    Source = stripeToken.Id
+                });
 
-					var userSub = new UserSubscription
-					{
-						AppUserId = userId,
-						SubscriptionPlanId = plan.Id,
-						StartDate = DateTime.UtcNow,
-						EndDate = DateTime.UtcNow.AddDays(plan.DurationInDays)
-					};
+                if (charge.Status == "succeeded")
+                {
+                    var userId = User.FindFirstValue(ClaimTypes.NameIdentifier)!;
 
-					_context.UserSubscriptions.Add(userSub);
-					await _context.SaveChangesAsync();
+                    var userSub = new UserSubscription
+                    {
+                        AppUserId = userId,
+                        SubscriptionPlanId = plan.Id,
+                        StartDate = DateTime.UtcNow,
+                        EndDate = DateTime.UtcNow.AddDays(plan.DurationInDays)
+                    };
 
-					return RedirectToAction("Success");
-				}
+                    _context.UserSubscriptions.Add(userSub);
+                    await _context.SaveChangesAsync();
 
-				ModelState.AddModelError("", "Payment failed. Please try again.");
-			}
-			catch (Exception ex)
-			{
-				ModelState.AddModelError("", $"Stripe error: {ex.Message}");
-			}
+                    return RedirectToAction("Success");
+                }
 
-			vm.PlanName = plan.Name;
-			vm.Price = plan.Price;
-			vm.DurationInDays = plan.DurationInDays;
+                ModelState.AddModelError("", "Payment failed. Please try again.");
+            }
+            catch (Exception ex)
+            {
+                ModelState.AddModelError("", $"Stripe error: {ex.Message}");
+            }
 
-			return View("Payment", vm);
-		}
+            vm.PlanName = plan.Name;
+            vm.Price = plan.Price;
+            vm.DurationInDays = plan.DurationInDays;
 
-		[Authorize]
+            return View("Payment", vm);
+        }
+
+        [Authorize]
         public IActionResult Success(string? returnUrl = null)
         {
             if (!string.IsNullOrEmpty(returnUrl))

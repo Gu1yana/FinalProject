@@ -48,7 +48,8 @@ public class AccountController : Controller
         {
             UserName = vm.Username,
             Email = vm.Email,
-            ProfileImageUrl = "uploads/users/default.png" // və ya modeldəki default dəyər işləyəcək
+            FirstName=vm.FirstName,
+            LastName=vm.LastName
         };
         var result = await _userManager.CreateAsync(user, vm.Password);
         if (!result.Succeeded)
@@ -78,7 +79,11 @@ public class AccountController : Controller
         {
             user = await _userManager.FindByNameAsync(vm.UsernameOrEmail);
         }
-
+        if (user == null)
+        {
+            ModelState.AddModelError(string.Empty, "Incorrect email/username or password.");
+            return View(vm);
+        }
         var result = await _signInManager.PasswordSignInAsync(user.UserName, vm.Password, vm.RememberMe,lockoutOnFailure: true);
         if (!result.Succeeded)
         {

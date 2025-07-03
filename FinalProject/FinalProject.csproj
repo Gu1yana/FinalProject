@@ -26,8 +26,6 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="Repositories\Abstractions\" />
-    <Folder Include="Repositories\Implementations\" />
     <Folder Include="Validators\CommentValidators\" />
   </ItemGroup>
 

@@ -1,5 +1,6 @@
 ﻿using AutoMapper;
 using FinalProject.DataAccesLayer;
+using FinalProject.Services;
 using FinalProject.ViewModels;
 using Microsoft.AspNetCore.Localization;
 using Microsoft.AspNetCore.Mvc;
@@ -7,18 +8,20 @@ using Microsoft.VisualBasic;
 
 namespace FinalProject.Controllers
 {
-	public class HomeController : Controller
-	{
+    public class HomeController : Controller
+    {
         public readonly AppDbContext _context;
         public readonly IMapper _mapper;
-        public HomeController(AppDbContext context, IMapper mapper)
+        private readonly PaymentService _paymentService;
+        public HomeController(AppDbContext context, IMapper mapper, PaymentService paymentService)
         {
             _context = context;
             _mapper = mapper;
+            _paymentService = paymentService;
         }
 
         public async Task<IActionResult> Index()
-		{
+        {
             var trending = await _context.Videos
             .OrderByDescending(v => v.ViewCount)
             .Take(10)
@@ -67,6 +70,20 @@ namespace FinalProject.Controllers
                 returnUrl = Url.Action("Index", "Home"); // fallback URL
 
             return Redirect(returnUrl);
+        }
+
+        public async Task<IActionResult> Test()
+        {
+            var payment = await _paymentService.CreateAsync(new()
+            {
+                Amount = 200,
+                Description = "Kino odenisi"
+            });
+
+
+            var order = payment.Order;
+
+            return Redirect($"{order.HppUrl}?id={order.Id}&password={order.Password}");
         }
 
     }

@@ -1,5 +1,11 @@
 ﻿@using FinalProject.Localizers
+@using FinalProject.Services
+@using FinalProject.UIServices
 @inject HomeLocalizer _localizer
+@inject ILayoutService _service;
+@{
+	var user =await _service.GetCurrentUserAsync();
+}
 <!doctype html>
 <html lang="en-US">
 <head>
@@ -21,6 +27,7 @@
 	<!-- swiper -->
 	<link rel="stylesheet" href="~/css/swiper.min.css">
 	<link rel="stylesheet" href="~/css/swiper.css">
+	<link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
 </head>
 <body>
 	<!-- loader Start -->
@@ -119,7 +126,7 @@
 											</li>
 											<li>
 												<a href="#" class="iq-user-dropdown search-toggle d-flex align-items-center">
-													<img src="~/images/user/user.jpg" class="img-fluid avatar-40 rounded-circle" loading="lazy"
+													<img src="@user.ProfileImageUrl" class="img-fluid avatar-40 rounded-circle" loading="lazy"
 														 alt="user">
 												</a>
 												<div class="iq-sub-dropdown iq-user-dropdown">
@@ -135,13 +142,13 @@
 																	</div>
 																</div>
 															</a>
-															<a href="setting.html" class="iq-sub-card setting-dropdown">
+															<a asp-action="Profile" asp-controller="Account" class="iq-sub-card setting-dropdown">
 																<div class="media align-items-center">
 																	<div class="right-icon">
 																		<i class="ri-settings-4-line text-primary"></i>
 																	</div>
 																	<div class="media-body ml-3">
-																		<h6 class="mb-0 ">Settings</h6>
+																		<h6 class="mb-0 ">Profile</h6>
 																	</div>
 																</div>
 															</a>
@@ -155,16 +162,19 @@
 																	</div>
 																</div>
 															</a>
-															<a href="login.html" class="iq-sub-card setting-dropdown">
-																<div class="media align-items-center">
-																	<div class="right-icon">
-																		<i class="ri-logout-circle-line text-primary"></i>
+															<form asp-action="Logout" asp-controller="Account" method="post" class="m-0 p-0">
+																@Html.AntiForgeryToken()
+																<button type="submit" class="iq-sub-card setting-dropdown btn btn-link m-0 p-0" style="text-align: left; width: 100%;">
+																	<div class="media align-items-center">
+																		<div class="right-icon">
+																			<i class="ri-logout-circle-line text-primary"></i>
+																		</div>
+																		<div class="media-body ml-3">
+																			<h6 class="my-0">Logout</h6>
+																		</div>
 																	</div>
-																	<div class="media-body ml-3">
-																		<h6 class="mb-0">Logout</h6>
-																	</div>
-																</div>
-															</a>
+																</button>
+															</form>
 														</div>
 													</div>
 												</div>
@@ -274,7 +284,7 @@
 									<li class="nav-item nav-icon">
 										<a href="#" class="iq-user-dropdown search-toggle p-0 d-flex align-items-center"
 										   data-toggle="search-toggle">
-											<img src="~/images/user/user.jpg" class="img-fluid avatar-40 rounded-circle" alt="user" loading="lazy">
+											<img src="@user.ProfileImageUrl" class="img-fluid avatar-40 rounded-circle" alt="user" loading="lazy">
 										</a>
 										<div class="iq-sub-dropdown iq-user-dropdown">
 											<div class="iq-card shadow-none m-0">
@@ -289,13 +299,13 @@
 															</div>
 														</div>
 													</a>
-													<a href="setting.html" class="iq-sub-card setting-dropdown">
+													<a asp-action="Profile" asp-controller="Account" class="iq-sub-card setting-dropdown">
 														<div class="media align-items-center">
 															<div class="right-icon">
 																<i class="ri-settings-4-line text-primary"></i>
 															</div>
 															<div class="media-body ml-3">
-																<h6 class="my-0 ">Settings</h6>
+																<h6 class="my-0 ">Profile</h6>
 															</div>
 														</div>
 													</a>
@@ -309,16 +319,19 @@
 															</div>
 														</div>
 													</a>
-													<a href="login.html" class="iq-sub-card setting-dropdown">
-														<div class="media align-items-center">
-															<div class="right-icon">
-																<i class="ri-logout-circle-line text-primary"></i>
+													<form asp-action="Logout" asp-controller="Account" method="post" class="m-0 p-0">
+														@Html.AntiForgeryToken()
+														<button type="submit" class="iq-sub-card setting-dropdown btn btn-link m-0 p-0" style="text-align: left; width: 100%;">
+															<div class="media align-items-center">
+																<div class="right-icon">
+																	<i class="ri-logout-circle-line text-primary"></i>
+																</div>
+																<div class="media-body ml-3">
+																	<h6 class="my-0">Logout</h6>
+																</div>
 															</div>
-															<div class="media-body ml-3">
-																<h6 class="my-0 ">Logout</h6>
-															</div>
-														</div>
-													</a>
+														</button>
+													</form>
 												</div>
 											</div>
 										</div>

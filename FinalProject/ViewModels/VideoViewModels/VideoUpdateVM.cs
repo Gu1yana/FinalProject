@@ -26,5 +26,4 @@
 
         public List<SelectableItemVM> Actors { get; set; } = new();
     }
-
 }

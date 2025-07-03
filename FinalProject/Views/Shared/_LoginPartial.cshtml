@@ -1,42 +1,11 @@
-﻿@using Microsoft.AspNetCore.Identity;
-@inject SignInManager<AppUser> signInManager;
+﻿@using Microsoft.AspNetCore.Identity
+@inject SignInManager<AppUser> signInManager
 
-	<ul class="navbar-nav m-sm-auto align-items-center" >
-	@if (signInManager.IsSignedIn(User))
-	{
-		<li class="nav-item">
-			<form asp-controller="Account" asp-action="Logout" method="post"> 
-				@Html.AntiForgeryToken()
-				@if (User.Identity.IsAuthenticated)
-				{
-				<p>@User.Identity.Name</p> <button type="submit" class="btn btn-link nav-link text-danger p-0">Logout</button>
-				}
-			</form>
-		</li>
-	}
-	else
-	{ 
-		<li class="nav-item">
-			<a class="nav-link text-dark" asp-controller="Account" asp-action="Login">
-				Sign in
-			</a>
-			@* <a class="nav-link text-dark" asp-controller="Account" asp-action="Register">
-				Sign Up
-			</a> *@
-		</li>
-	}
-
-	@* @if (User.Identity.IsAuthenticated)
-	{
-		<li class="nav-item">
-			<p>Hello, @User.Identity.Name</p>
-			<a class="btn btn-outline-danger" asp-action="Logout" asp-controller="Account">Logout</a>
-		</li>
-	}
-	else
-	{
-		<li class="nav-item">
-			<a class="nav-link" asp-action="Login" asp-controller="Account">Sign In</a>
-		</li>
-	} *@
-	</ul>
+@if (!signInManager.IsSignedIn(User))
+{
+    <li class="nav-item">
+        <a class="nav-link text-dark" asp-controller="Account" asp-action="Login">
+            Sign in
+        </a>
+    </li>
+}
