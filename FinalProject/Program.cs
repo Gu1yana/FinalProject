@@ -27,8 +27,7 @@ public class Program
         builder.Services.AddScoped<PaymentService>();
         builder.Services.AddScoped<BaseAuditableInterceptor>();
         builder.Services.AddScoped<ILayoutService,LayoutService>();
-
-
+        builder.Services.AddScoped<IEmailSender, EmailSender>();
 
 
 

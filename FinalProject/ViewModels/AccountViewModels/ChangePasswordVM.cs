@@ -2,8 +2,8 @@
 {
     public class ChangePasswordVM
     {
-        public string Email { get; set; } = null!;
-        public string NewPassword { get; set; } = null!;
-        public string RepeatNewPAssword { get; set; } = null!;
-    }
+		public string CurrentPassword { get; set; } = null!;
+		public string NewPassword { get; set; } = null!;
+		public string RepeatNewPassword { get; set; } = null!;
+	}
 }
