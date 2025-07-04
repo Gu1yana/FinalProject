@@ -259,6 +259,9 @@ namespace FinalProject.Migrations
                     b.Property<int>("SubscriptionPlanId")
                         .HasColumnType("int");
 
+                    b.Property<string>("Token")
+                        .HasColumnType("nvarchar(max)");
+
                     b.HasKey("Id");
 
                     b.HasIndex("AppUserId");

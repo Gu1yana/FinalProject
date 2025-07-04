@@ -129,25 +129,33 @@ namespace FinalProject.Controllers
 		[ValidateAntiForgeryToken]
 		public async Task<IActionResult> Profile(UserProfileVM vm)
 		{
-			var userId = User.FindFirstValue(ClaimTypes.NameIdentifier);
-			var user = await _userManager.FindByIdAsync(userId);
-			if (user == null) return NotFound();
+            var userId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+            var user = await _userManager.FindByIdAsync(userId);
+            if (user == null) return NotFound();
 
-			// Şəkil dəyişirsə və default deyilsə köhnə şəkli sil
-			if (vm.NewImage != null)
-			{
-				if (!string.IsNullOrEmpty(user.ProfileImageUrl) &&
-					user.ProfileImageUrl != "uploads/users/default.png")
-				{
-					await _cloudinaryService.FileDeleteAsync(user.ProfileImageUrl);
-				}
-				var newImageUrl = await _cloudinaryService.FileCreateAsync(vm.NewImage);
-				user.ProfileImageUrl = newImageUrl;
-			}
+            // Şəkil dəyişirsə və default deyilsə köhnə şəkli sil
+            if (vm.NewImage != null)
+            {
+                if (!string.IsNullOrEmpty(user.ProfileImageUrl) &&
+                    user.ProfileImageUrl != "uploads/users/default.png")
+                {
+                    await _cloudinaryService.FileDeleteAsync(user.ProfileImageUrl);
+                }
+                var newImageUrl = await _cloudinaryService.FileCreateAsync(vm.NewImage);
+                user.ProfileImageUrl = newImageUrl;
+            }
 
-			await _userManager.UpdateAsync(user);
-			return RedirectToAction(nameof(Profile));
-		}
+            await _userManager.UpdateAsync(user);
+
+            if (RouteData.Values["area"]?.ToString() == "Admin")
+            {
+                return RedirectToAction("Profile", "Dashboard", new { area = "Admin" });
+            }
+            else
+            {
+                return RedirectToAction(nameof(Profile));
+            }
+        }
 
 		// ========== Change Password ==========
 		[Authorize]

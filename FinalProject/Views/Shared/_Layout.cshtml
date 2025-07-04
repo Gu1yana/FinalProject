@@ -1,10 +1,11 @@
-﻿@using FinalProject.Localizers
-@using FinalProject.Services
-@using FinalProject.UIServices
-@inject HomeLocalizer _localizer
+﻿@inject HomeLocalizer _localizer
 @inject ILayoutService _service;
 @{
-	var user =await _service.GetCurrentUserAsync();
+	bool isAdmin = User.IsInRole("Admin");
+}
+
+@{
+	var user = await _service.GetCurrentUserAsync();
 }
 <!doctype html>
 <html lang="en-US">
@@ -78,107 +79,110 @@
 													</form>
 												</div>
 											</li>
-											<li class="nav-item nav-icon">
-												<a href="#" class="search-toggle position-relative">
-													<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22"
-														 height="22" class="noti-svg">
-														<path fill="none" d="M0 0h24v24H0z" />
-														<path d="M18 10a6 6 0 1 0-12 0v8h12v-8zm2 8.667l.4.533a.5.5 0 0 1-.4.8H4a.5.5 0 0 1-.4-.8l.4-.533V10a8 8 0 1 1 16 0v8.667zM9.5 21h5a2.5 2.5 0 1 1-5 0z" />
-													</svg>
-													<span class="bg-danger dots"></span>
-												</a>
-												<div class="iq-sub-dropdown">
-													<div class="iq-card shadow-none m-0">
-														<div class="iq-card-body">
-															<a href="#" class="iq-sub-card">
-																<div class="media align-items-center">
-																	<img src="~/images/notify/thumb-1.jpg" class="img-fluid mr-3" loading="lazy"
-																		 alt="streamit" />
-																	<div class="media-body">
-																		<h6 class="mb-0 ">Boop Bitty</h6>
-																		<small class="font-size-12"> just now</small>
+											@if (!isAdmin)
+											{
+												<li class="nav-item nav-icon">
+													<a href="#" class="search-toggle position-relative">
+														<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22"
+															 height="22" class="noti-svg">
+															<path fill="none" d="M0 0h24v24H0z" />
+															<path d="M18 10a6 6 0 1 0-12 0v8h12v-8zm2 8.667l.4.533a.5.5 0 0 1-.4.8H4a.5.5 0 0 1-.4-.8l.4-.533V10a8 8 0 1 1 16 0v8.667zM9.5 21h5a2.5 2.5 0 1 1-5 0z" />
+														</svg>
+														<span class="bg-danger dots"></span>
+													</a>
+													<div class="iq-sub-dropdown">
+														<div class="iq-card shadow-none m-0">
+															<div class="iq-card-body">
+																<a href="#" class="iq-sub-card">
+																	<div class="media align-items-center">
+																		<img src="~/images/notify/thumb-1.jpg" class="img-fluid mr-3" loading="lazy"
+																			 alt="streamit" />
+																		<div class="media-body">
+																			<h6 class="mb-0 ">Boop Bitty</h6>
+																			<small class="font-size-12"> just now</small>
+																		</div>
 																	</div>
-																</div>
-															</a>
-															<a href="#" class="iq-sub-card">
-																<div class="media align-items-center">
-																	<img src="~/images/notify/thumb-2.jpg" class="img-fluid mr-3" loading="lazy"
-																		 alt="streamit" />
-																	<div class="media-body">
-																		<h6 class="mb-0 ">The Last Breath</h6>
-																		<small class="font-size-12">15 minutes ago</small>
+																</a>
+																<a href="#" class="iq-sub-card">
+																	<div class="media align-items-center">
+																		<img src="~/images/notify/thumb-2.jpg" class="img-fluid mr-3" loading="lazy"
+																			 alt="streamit" />
+																		<div class="media-body">
+																			<h6 class="mb-0 ">The Last Breath</h6>
+																			<small class="font-size-12">15 minutes ago</small>
+																		</div>
 																	</div>
-																</div>
-															</a>
-															<a href="#" class="iq-sub-card">
-																<div class="media align-items-center">
-																	<img src="~/images/notify/thumb-3.jpg" class="img-fluid mr-3" loading="lazy"
-																		 alt="streamit" />
-																	<div class="media-body">
-																		<h6 class="mb-0 ">The Hero Camp</h6>
-																		<small class="font-size-12">1 hour ago</small>
+																</a>
+																<a href="#" class="iq-sub-card">
+																	<div class="media align-items-center">
+																		<img src="~/images/notify/thumb-3.jpg" class="img-fluid mr-3" loading="lazy"
+																			 alt="streamit" />
+																		<div class="media-body">
+																			<h6 class="mb-0 ">The Hero Camp</h6>
+																			<small class="font-size-12">1 hour ago</small>
+																		</div>
 																	</div>
-																</div>
-															</a>
+																</a>
+															</div>
 														</div>
 													</div>
-												</div>
-											</li>
-											<li>
-												<a href="#" class="iq-user-dropdown search-toggle d-flex align-items-center">
-													<img src="@user.ProfileImageUrl" class="img-fluid avatar-40 rounded-circle" loading="lazy"
-														 alt="user">
-												</a>
-												<div class="iq-sub-dropdown iq-user-dropdown">
-													<div class="iq-card shadow-none m-0">
-														<div class="iq-card-body p-0 pl-3 pr-3">
-															<a href="manage-profile.html" class="iq-sub-card setting-dropdown">
-																<div class="media align-items-center">
-																	<div class="right-icon">
-																		<i class="ri-file-user-line text-primary"></i>
-																	</div>
-																	<div class="media-body ml-3">
-																		<h6 class="mb-0 ">Manage Profile</h6>
-																	</div>
-																</div>
-															</a>
-															<a asp-action="Profile" asp-controller="Account" class="iq-sub-card setting-dropdown">
-																<div class="media align-items-center">
-																	<div class="right-icon">
-																		<i class="ri-settings-4-line text-primary"></i>
-																	</div>
-																	<div class="media-body ml-3">
-																		<h6 class="mb-0 ">Profile</h6>
-																	</div>
-																</div>
-															</a>
-															<a href="pricing-plan-1.html" class="iq-sub-card setting-dropdown">
-																<div class="media align-items-center">
-																	<div class="right-icon">
-																		<i class="ri-settings-4-line text-primary"></i>
-																	</div>
-																	<div class="media-body ml-3">
-																		<h6 class="mb-0 ">Pricing Plan</h6>
-																	</div>
-																</div>
-															</a>
-															<form asp-action="Logout" asp-controller="Account" method="post" class="m-0 p-0">
-																@Html.AntiForgeryToken()
-																<button type="submit" class="iq-sub-card setting-dropdown btn btn-link m-0 p-0" style="text-align: left; width: 100%;">
+												</li>
+												<li>
+													<a href="#" class="iq-user-dropdown search-toggle d-flex align-items-center">
+														<img src="@user.ProfileImageUrl" class="img-fluid avatar-40 rounded-circle" loading="lazy"
+															 alt="user">
+													</a>
+													<div class="iq-sub-dropdown iq-user-dropdown">
+														<div class="iq-card shadow-none m-0">
+															<div class="iq-card-body p-0 pl-3 pr-3">
+																<a href="manage-profile.html" class="iq-sub-card setting-dropdown">
 																	<div class="media align-items-center">
 																		<div class="right-icon">
-																			<i class="ri-logout-circle-line text-primary"></i>
+																			<i class="ri-file-user-line text-primary"></i>
 																		</div>
 																		<div class="media-body ml-3">
-																			<h6 class="my-0">Logout</h6>
+																			<h6 class="mb-0 ">Manage Profile</h6>
 																		</div>
 																	</div>
-																</button>
-															</form>
+																</a>
+																<a asp-action="Profile" asp-controller="Account" class="iq-sub-card setting-dropdown">
+																	<div class="media align-items-center">
+																		<div class="right-icon">
+																			<i class="ri-settings-4-line text-primary"></i>
+																		</div>
+																		<div class="media-body ml-3">
+																			<h6 class="mb-0 ">Profile</h6>
+																		</div>
+																	</div>
+																</a>
+																<a href="pricing-plan-1.html" class="iq-sub-card setting-dropdown">
+																	<div class="media align-items-center">
+																		<div class="right-icon">
+																			<i class="ri-settings-4-line text-primary"></i>
+																		</div>
+																		<div class="media-body ml-3">
+																			<h6 class="mb-0 ">Pricing Plan</h6>
+																		</div>
+																	</div>
+																</a>
+																<form asp-action="Logout" asp-controller="Account" method="post" class="m-0 p-0">
+																	@Html.AntiForgeryToken()
+																	<button type="submit" class="iq-sub-card setting-dropdown btn btn-link m-0 p-0" style="text-align: left; width: 100%;">
+																		<div class="media align-items-center">
+																			<div class="right-icon">
+																				<i class="ri-logout-circle-line text-primary"></i>
+																			</div>
+																			<div class="media-body ml-3">
+																				<h6 class="my-0">Logout</h6>
+																			</div>
+																		</div>
+																	</button>
+																</form>
+															</div>
 														</div>
 													</div>
-												</div>
-											</li>
+												</li>
+											}
 										</ul>
 									</div>
 								</div>
@@ -198,7 +202,7 @@
 										@if (User.IsInRole("Admin"))
 										{
 											<li class="menu-item">
-												<a asp-action="Index" asp-controller="Dashboard" asp-area="Admin">Admin</a>
+												<a asp-action="Profile" asp-controller="Dashboard" asp-area="Admin">Admin</a>
 											</li>
 										}
 										<li class="menu-item ">
@@ -235,107 +239,110 @@
 											</form>
 										</div>
 									</li>
-									<li class="nav-item nav-icon">
-										<a href="#" class="search-toggle" data-toggle="search-toggle">
-											<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22"
-												 class="noti-svg">
-												<path fill="none" d="M0 0h24v24H0z" />
-												<path d="M18 10a6 6 0 1 0-12 0v8h12v-8zm2 8.667l.4.533a.5.5 0 0 1-.4.8H4a.5.5 0 0 1-.4-.8l.4-.533V10a8 8 0 1 1 16 0v8.667zM9.5 21h5a2.5 2.5 0 1 1-5 0z" />
-											</svg>
-											<span class="bg-danger dots"></span>
-										</a>
-										<div class="iq-sub-dropdown">
-											<div class="iq-card shadow-none m-0">
-												<div class="iq-card-body">
-													<a href="#" class="iq-sub-card">
-														<div class="media align-items-center">
-															<img src="~/images/notify/thumb-1.jpg" class="img-fluid mr-3" loading="lazy"
-																 alt="streamit" />
-															<div class="media-body">
-																<h6 class="mb-0 ">Boot Bitty</h6>
-																<small class="font-size-12"> just now</small>
+									@if (!isAdmin)
+									{
+										<li class="nav-item nav-icon">
+											<a href="#" class="search-toggle" data-toggle="search-toggle">
+												<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22"
+													 class="noti-svg">
+													<path fill="none" d="M0 0h24v24H0z" />
+													<path d="M18 10a6 6 0 1 0-12 0v8h12v-8zm2 8.667l.4.533a.5.5 0 0 1-.4.8H4a.5.5 0 0 1-.4-.8l.4-.533V10a8 8 0 1 1 16 0v8.667zM9.5 21h5a2.5 2.5 0 1 1-5 0z" />
+												</svg>
+												<span class="bg-danger dots"></span>
+											</a>
+											<div class="iq-sub-dropdown">
+												<div class="iq-card shadow-none m-0">
+													<div class="iq-card-body">
+														<a href="#" class="iq-sub-card">
+															<div class="media align-items-center">
+																<img src="~/images/notify/thumb-1.jpg" class="img-fluid mr-3" loading="lazy"
+																	 alt="streamit" />
+																<div class="media-body">
+																	<h6 class="mb-0 ">Boot Bitty</h6>
+																	<small class="font-size-12"> just now</small>
+																</div>
 															</div>
-														</div>
-													</a>
-													<a href="#" class="iq-sub-card">
-														<div class="media align-items-center">
-															<img src="~/images/notify/thumb-2.jpg" class="img-fluid mr-3" loading="lazy"
-																 alt="streamit" />
-															<div class="media-body">
-																<h6 class="mb-0 ">The Last Breath</h6>
-																<small class="font-size-12">15 minutes ago</small>
+														</a>
+														<a href="#" class="iq-sub-card">
+															<div class="media align-items-center">
+																<img src="~/images/notify/thumb-2.jpg" class="img-fluid mr-3" loading="lazy"
+																	 alt="streamit" />
+																<div class="media-body">
+																	<h6 class="mb-0 ">The Last Breath</h6>
+																	<small class="font-size-12">15 minutes ago</small>
+																</div>
 															</div>
-														</div>
-													</a>
-													<a href="#" class="iq-sub-card">
-														<div class="media align-items-center">
-															<img src="~/images/notify/thumb-3.jpg" class="img-fluid mr-3" loading="lazy"
-																 alt="streamit" />
-															<div class="media-body">
-																<h6 class="mb-0 ">The Hero Camp</h6>
-																<small class="font-size-12">1 hour ago</small>
+														</a>
+														<a href="#" class="iq-sub-card">
+															<div class="media align-items-center">
+																<img src="~/images/notify/thumb-3.jpg" class="img-fluid mr-3" loading="lazy"
+																	 alt="streamit" />
+																<div class="media-body">
+																	<h6 class="mb-0 ">The Hero Camp</h6>
+																	<small class="font-size-12">1 hour ago</small>
+																</div>
 															</div>
-														</div>
-													</a>
+														</a>
+													</div>
 												</div>
 											</div>
-										</div>
-									</li>
-									<li class="nav-item nav-icon">
-										<a href="#" class="iq-user-dropdown search-toggle p-0 d-flex align-items-center"
-										   data-toggle="search-toggle">
-											<img src="@user.ProfileImageUrl" class="img-fluid avatar-40 rounded-circle" alt="user" loading="lazy">
-										</a>
-										<div class="iq-sub-dropdown iq-user-dropdown">
-											<div class="iq-card shadow-none m-0">
-												<div class="iq-card-body p-0 pl-3 pr-3">
-													<a href="manage-profile.html" class="iq-sub-card setting-dropdown">
-														<div class="media align-items-center">
-															<div class="right-icon">
-																<i class="ri-file-user-line text-primary"></i>
-															</div>
-															<div class="media-body ml-3">
-																<h6 class="my-0 ">Manage Profile</h6>
-															</div>
-														</div>
-													</a>
-													<a asp-action="Profile" asp-controller="Account" class="iq-sub-card setting-dropdown">
-														<div class="media align-items-center">
-															<div class="right-icon">
-																<i class="ri-settings-4-line text-primary"></i>
-															</div>
-															<div class="media-body ml-3">
-																<h6 class="my-0 ">Profile</h6>
-															</div>
-														</div>
-													</a>
-													<a href="pricing-plan-1.html" class="iq-sub-card setting-dropdown">
-														<div class="media align-items-center">
-															<div class="right-icon">
-																<i class="ri-settings-4-line text-primary"></i>
-															</div>
-															<div class="media-body ml-3">
-																<h6 class="my-0 ">Pricing Plan</h6>
-															</div>
-														</div>
-													</a>
-													<form asp-action="Logout" asp-controller="Account" method="post" class="m-0 p-0">
-														@Html.AntiForgeryToken()
-														<button type="submit" class="iq-sub-card setting-dropdown btn btn-link m-0 p-0" style="text-align: left; width: 100%;">
+										</li>
+										<li class="nav-item nav-icon">
+											<a href="#" class="iq-user-dropdown search-toggle p-0 d-flex align-items-center"
+											   data-toggle="search-toggle">
+												<img src="@user.ProfileImageUrl" class="img-fluid avatar-40 rounded-circle" alt="user" loading="lazy">
+											</a>
+											<div class="iq-sub-dropdown iq-user-dropdown">
+												<div class="iq-card shadow-none m-0">
+													<div class="iq-card-body p-0 pl-3 pr-3">
+														<a href="manage-profile.html" class="iq-sub-card setting-dropdown">
 															<div class="media align-items-center">
 																<div class="right-icon">
-																	<i class="ri-logout-circle-line text-primary"></i>
+																	<i class="ri-file-user-line text-primary"></i>
 																</div>
 																<div class="media-body ml-3">
-																	<h6 class="my-0">Logout</h6>
+																	<h6 class="my-0 ">Manage Profile</h6>
 																</div>
 															</div>
-														</button>
-													</form>
+														</a>
+														<a asp-action="Profile" asp-controller="Account" class="iq-sub-card setting-dropdown">
+															<div class="media align-items-center">
+																<div class="right-icon">
+																	<i class="ri-settings-4-line text-primary"></i>
+																</div>
+																<div class="media-body ml-3">
+																	<h6 class="my-0 ">Profile</h6>
+																</div>
+															</div>
+														</a>
+														<a href="pricing-plan-1.html" class="iq-sub-card setting-dropdown">
+															<div class="media align-items-center">
+																<div class="right-icon">
+																	<i class="ri-settings-4-line text-primary"></i>
+																</div>
+																<div class="media-body ml-3">
+																	<h6 class="my-0 ">Pricing Plan</h6>
+																</div>
+															</div>
+														</a>
+														<form asp-action="Logout" asp-controller="Account" method="post" class="m-0 p-0">
+															@Html.AntiForgeryToken()
+															<button type="submit" class="iq-sub-card setting-dropdown btn btn-link m-0 p-0" style="text-align: left; width: 100%;">
+																<div class="media align-items-center">
+																	<div class="right-icon">
+																		<i class="ri-logout-circle-line text-primary"></i>
+																	</div>
+																	<div class="media-body ml-3">
+																		<h6 class="my-0">Logout</h6>
+																	</div>
+																</div>
+															</button>
+														</form>
+													</div>
 												</div>
 											</div>
-										</div>
-									</li>
+										</li>
+									}
 									<partial name="_LoginPartial" />
 								</ul>
 							</div>

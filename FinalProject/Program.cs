@@ -124,7 +124,7 @@ public class Program
 
         app.MapControllerRoute(
         name: "areas",
-        pattern: "{area:exists}/{controller=Dashboard}/{action=Index}/{id?}"
+        pattern: "{area:exists}/{controller=Dashboard}/{action=Profile}/{id?}"
       );
         app.MapControllerRoute(
             name: "default",
