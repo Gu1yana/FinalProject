@@ -1,1 +1,81 @@
-﻿
+﻿@model List<CommentGetVM>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11.7.5/dist/sweetalert2.min.css" />
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+<h2>Şərh Siyahısı</h2>
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>İstifadəçi</th>
+            <th>Video</th>
+            <th>Mətn</th>
+            <th>Reytinq</th>
+            <th>Tarix</th>
+            <th>Əməliyyat</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr id="row-@item.Id">
+                <td>@item.FullName</td>
+                <td>@item.VideoTitle</td>
+                <td>@item.Text</td>
+                <td>@item.Rating</td>
+                <td>@item.CreatedAt.ToShortDateString()</td>
+                <td>
+                    <a asp-action="Delete" asp-controller="Comment" asp-route-id="@item.Id" class="btn btn-danger btn-sm delete-btn">Sil</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        document.querySelectorAll('.delete-btn').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                var commentId = this.getAttribute('data-id');
+                Swal.fire({
+                    title: 'Əminsiniz?',
+                    text: "Bu şərh silinəcək!",
+                    icon: 'warning',
+                    showCancelButton: true,
+                    confirmButtonColor: '#d33',
+                    cancelButtonColor: '#3085d6',
+                    confirmButtonText: 'Bəli, sil!',
+                    cancelButtonText: 'İmtina'
+                }).then((result) => {
+                    if (result.isConfirmed) {
+                        fetch('/Comment/Delete', {
+                            method: 'POST',
+                            headers: {
+                                'Content-Type': 'application/json',
+                                'RequestVerificationToken': document.querySelector('input[name="__RequestVerificationToken"]')?.value
+                            },
+                            body: JSON.stringify({ id: commentId })
+                        })
+                            .then(response => response.json())
+                            .then(data => {
+                                if (data.success) {
+                                    Swal.fire(
+                                        'Silindi!',
+                                        'Şərh uğurla silindi.',
+                                        'success'
+                                    );
+                                    document.getElementById('row-' + commentId).remove();
+                                } else {
+                                    Swal.fire(
+                                        'Xəta!',
+                                        'Silinmə zamanı xəta baş verdi.',
+                                        'error'
+                                    );
+                                }
+                            });
+                    }
+                });
+            });
+        });
+    });
+</script>

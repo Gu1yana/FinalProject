@@ -17,6 +17,8 @@
         public List<string> Genres { get; set; } = new();
         public List<string> Tags { get; set; } = new();
         public List<ActorDetailVM> Actors { get; set; } = new();
-        public List<CommentDetailVM> Comments { get; set; } = new();
-    }
+		public List<CommentGetVM> Comments { get; set; } = new(); 
+		public AddCommentVM AddComment { get; set; } = new AddCommentVM();
+
+	}
 }

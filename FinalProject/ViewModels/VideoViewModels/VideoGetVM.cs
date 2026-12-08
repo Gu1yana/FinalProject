@@ -12,5 +12,9 @@
         public List<string> Actors { get; set; } = new();
         public List<string> Genres { get; set; } = new();
         public bool IsDeleted { get; set; }
+        public bool IsSlider { get; set; }
+        public string? Description { get; set; }
+        public string? TrailerUrl { get; set; }
+        public byte? AgeRestriction { get; set; }
     }
 }

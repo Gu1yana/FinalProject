@@ -17,26 +17,28 @@ namespace FinalProject.Controllers
 		private readonly IMapper _mapper;
 		private readonly CloudinaryService _cloudinaryService;
 		private readonly IEmailSender _emailSender;
+		private readonly IAccountService _accountService;
+        // E-poçta kod göndərmə üçün sadə yaddaş (production üçün cache və ya db olmalıdır)
+        private static ConcurrentDictionary<string, (string Code, DateTime Expire)> _resetCodes = new();
 
-		// E-poçta kod göndərmə üçün sadə yaddaş (production üçün cache və ya db olmalıdır)
-		private static readonly ConcurrentDictionary<string, string> _resetCodes = new();
+        public AccountController(UserManager<AppUser> userManager,
+            SignInManager<AppUser> signInManager,
+            RoleManager<IdentityRole> roleManager,
+            IMapper mapper,
+            CloudinaryService cloudinaryService,
+            IEmailSender emailSender,
+            IAccountService accountService )
+        {
+            _userManager = userManager;
+            _signInManager = signInManager;
+            _roleManager = roleManager;
+            _mapper = mapper;
+            _cloudinaryService = cloudinaryService;
+            _emailSender = emailSender;
+            _accountService = accountService;
+        }
 
-		public AccountController(UserManager<AppUser> userManager,
-			SignInManager<AppUser> signInManager,
-			RoleManager<IdentityRole> roleManager,
-			IMapper mapper,
-			CloudinaryService cloudinaryService,
-			IEmailSender emailSender)
-		{
-			_userManager = userManager;
-			_signInManager = signInManager;
-			_roleManager = roleManager;
-			_mapper = mapper;
-			_cloudinaryService = cloudinaryService;
-			_emailSender = emailSender;
-		}
-
-		public IActionResult Login() => View();
+        public IActionResult Login() => View();
 		public IActionResult Register() => View();
 
 		[HttpPost]
@@ -167,108 +169,105 @@ namespace FinalProject.Controllers
 		[ValidateAntiForgeryToken]
 		public async Task<IActionResult> ChangePassword(ChangePasswordVM model)
 		{
-			if (!ModelState.IsValid) return View(model);
+            var userId = User.FindFirstValue(ClaimTypes.NameIdentifier);
 
-			var user = await _userManager.GetUserAsync(User);
-			if (user == null)
-				return RedirectToAction("Login");
+            var result = await _accountService.ChangePasswordAsync(userId, model.CurrentPassword, model.NewPassword, model.RepeatNewPassword);
 
-			var result = await _userManager.ChangePasswordAsync(user, model.CurrentPassword, model.NewPassword);
-			if (result.Succeeded)
-			{
-				TempData["Success"] = "Parol uğurla dəyişdirildi!";
-				return RedirectToAction("Profile");
-			}
-			foreach (var error in result.Errors)
-			{
-				ModelState.AddModelError("", error.Description);
-			}
-			return View(model);
-		}
+            if (result.Success)
+            {
+                TempData["Success"] = "Parol uğurla dəyişdirildi!";
+                return RedirectToAction("Profile");
+            }
 
-		// ========== Forgot Password ==========
-		[HttpGet]
-		public IActionResult ForgotPassword() => View();
+            foreach (var error in result.Errors)
+            {
+                ModelState.AddModelError(error.Key, error.Value);
+            }
+            return View(model);
+        }
+        [HttpGet]
+        public IActionResult ForgotPassword()
+        {
+            return View();
+        }
 
-		[HttpPost]
-		[ValidateAntiForgeryToken]
-		public async Task<IActionResult> ForgotPassword(ForgotPasswordVM model)
-		{
-			if (!ModelState.IsValid)
-				return View(model);
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> ForgotPassword(ForgotPasswordVM model)
+        {
+            if (!ModelState.IsValid) return View(model);
 
-			var user = await _userManager.FindByEmailAsync(model.Email);
-			if (user == null)
-			{
-				ModelState.AddModelError("", "Belə bir istifadəçi yoxdur.");
-				return View(model);
-			}
+            var user = await _userManager.FindByEmailAsync(model.Email);
+            if (user == null)
+            {
+                ModelState.AddModelError("", "Belə bir istifadəçi yoxdur.");
+                return View(model);
+            }
 
-			// Random 6 rəqəmli kod yaradılır
-			var code = GenerateRandomCode(6);
+            var code = GenerateRandomCode(6);
+            _resetCodes[model.Email] = (code, DateTime.UtcNow.AddMinutes(15));
+            await _emailSender.SendEmailAsync(model.Email, "Şifrə sıfırlama kodu", $"Sizin kodunuz: {code}");
 
-			// Kod yadda saxlanılır (email => kod)
-			_resetCodes[model.Email] = code;
+            TempData["Email"] = model.Email;
+            return RedirectToAction("VerifyResetCode");
+        }
 
-			// Email göndər
-			await _emailSender.SendEmailAsync(model.Email, "Doğrulama kodu", $"Sizin şifrə sıfırlama kodunuz: {code}");
+        [HttpGet]
+        public IActionResult VerifyResetCode()
+        {
+            var email = TempData["Email"] as string;
+            if (string.IsNullOrEmpty(email))
+                return RedirectToAction("ForgotPassword");
 
-			TempData["Email"] = model.Email;
-			return RedirectToAction("VerifyResetCode");
-		}
+            return View(new VerifyResetCodeVM { Email = email });
+        }
 
-		// ========== Verify Reset Code ==========
-		[HttpGet]
-		public IActionResult VerifyResetCode()
-		{
-			var email = TempData["Email"] as string;
-			if (string.IsNullOrEmpty(email)) return RedirectToAction("ForgotPassword");
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> VerifyResetCode(VerifyResetCodeVM model)
+        {
+            if (!ModelState.IsValid) return View(model);
 
-			return View(new VerifyResetCodeVM { Email = email });
-		}
+            if (!_resetCodes.TryGetValue(model.Email, out var val) || val.Code != model.Code || val.Expire < DateTime.UtcNow)
+            {
+                ModelState.AddModelError("Code", "Kod düzgün deyil və ya vaxtı keçib.");
+                return View(model);
+            }
 
-		[HttpPost]
-		[ValidateAntiForgeryToken]
-		public async Task<IActionResult> VerifyResetCode(VerifyResetCodeVM model)
-		{
-			if (!ModelState.IsValid) return View(model);
+            if (model.NewPassword != model.RepeatNewPassword)
+            {
+                ModelState.AddModelError("RepeatNewPassword", "Parollar uyğun deyil.");
+                return View(model);
+            }
 
-			if (!_resetCodes.TryGetValue(model.Email, out var code) || code != model.Code)
-			{
-				ModelState.AddModelError("Code", "Kod düzgün deyil və ya vaxtı keçib.");
-				return View(model);
-			}
+            var user = await _userManager.FindByEmailAsync(model.Email);
+            if (user == null)
+            {
+                ModelState.AddModelError("", "İstifadəçi tapılmadı.");
+                return View(model);
+            }
+            var token = await _userManager.GeneratePasswordResetTokenAsync(user);
+            var result = await _userManager.ResetPasswordAsync(user, token, model.NewPassword);
 
-			var user = await _userManager.FindByEmailAsync(model.Email);
-			if (user == null)
-			{
-				ModelState.AddModelError("", "İstifadəçi tapılmadı.");
-				return View(model);
-			}
+            if (result.Succeeded)
+            {
+                _resetCodes.TryRemove(model.Email, out _);
+                TempData["Success"] = "Parol uğurla dəyişdirildi!";
+                return RedirectToAction("Login");
+            }
+            foreach (var error in result.Errors)
+            {
+                ModelState.AddModelError("", error.Description);
+            }
+            return View(model);
+        }
 
-			var token = await _userManager.GeneratePasswordResetTokenAsync(user);
-			var result = await _userManager.ResetPasswordAsync(user, token, model.NewPassword);
-
-			if (result.Succeeded)
-			{
-				_resetCodes.TryRemove(model.Email, out _);
-				TempData["Success"] = "Parol uğurla dəyişdirildi!";
-				return RedirectToAction("Login");
-			}
-			foreach (var error in result.Errors)
-			{
-				ModelState.AddModelError("", error.Description);
-			}
-			return View(model);
-		}
-
-		// Random kod generator
-		private static string GenerateRandomCode(int length = 6)
-		{
-			const string chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789";
-			var random = new Random();
-			return new string(Enumerable.Repeat(chars, length)
-				.Select(s => s[random.Next(s.Length)]).ToArray());
-		}
-	}
+        private static string GenerateRandomCode(int length = 6)
+        {
+            const string chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789";
+            var random = new Random();
+            return new string(Enumerable.Repeat(chars, length)
+                .Select(s => s[random.Next(s.Length)]).ToArray());
+        }
+    }
 }

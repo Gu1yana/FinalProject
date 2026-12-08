@@ -1,24 +1,34 @@
 ﻿@model VerifyResetCodeVM
 
+<div class="container min-vh-100 d-flex align-items-center justify-content-center">
+    <div class="row w-100">
+        <div class="col-md-6 col-lg-5 mx-auto">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h4 class="mb-4 text-center">Şifrəni sıfırla</h4>
+                    <form asp-action="VerifyResetCode" method="post">
+                        @Html.AntiForgeryToken()
+                        <input type="hidden" asp-for="Email" />
 
-<h2>Kod təsdiqi və yeni şifrə</h2>
-
-<form asp-action="VerifyResetCode" method="post">
-    <input type="hidden" asp-for="Email" />
-    <div>
-        <label asp-for="Code">Kodu daxil edin</label>
-        <input asp-for="Code" class="form-control" />
-        <span asp-validation-for="Code" class="text-danger"></span>
+                        <div class="mb-3">
+                            <label asp-for="Code" class="form-label">Kod</label>
+                            <input asp-for="Code" class="form-control" autocomplete="one-time-code" />
+                            <span asp-validation-for="Code" class="text-danger"></span>
+                        </div>
+                        <div class="mb-3">
+                            <label asp-for="NewPassword" class="form-label">Yeni şifrə</label>
+                            <input asp-for="NewPassword" class="form-control" autocomplete="new-password" />
+                            <span asp-validation-for="NewPassword" class="text-danger"></span>
+                        </div>
+                        <div class="mb-3">
+                            <label asp-for="RepeatNewPassword" class="form-label">Yeni şifrə təkrar</label>
+                            <input asp-for="RepeatNewPassword" class="form-control" autocomplete="new-password" />
+                            <span asp-validation-for="RepeatNewPassword" class="text-danger"></span>
+                        </div>
+                        <button type="submit" class="btn btn-danger w-100">Şifrəni dəyiş</button>
+                    </form>
+                </div>
+            </div>
+        </div>
     </div>
-    <div>
-        <label asp-for="NewPassword">Yeni şifrə</label>
-        <input asp-for="NewPassword" type="password" class="form-control" />
-        <span asp-validation-for="NewPassword" class="text-danger"></span>
-    </div>
-    <div>
-        <label asp-for="RepeatNewPassword">Yeni şifrə (təkrar)</label>
-        <input asp-for="RepeatNewPassword" type="password" class="form-control" />
-        <span asp-validation-for="RepeatNewPassword" class="text-danger"></span>
-    </div>
-    <button type="submit" class="btn btn-success mt-2">Təsdiqlə</button>
-</form>
+</div>

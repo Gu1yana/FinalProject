@@ -15,7 +15,7 @@ namespace FinalProject.Validators
 
             RuleFor(x => x.Description)
                 .NotEmpty().WithMessage("Description is required")
-                .MaximumLength(400).WithMessage("Description cannot exceed 400 characters.");
+                .MaximumLength(1000).WithMessage("Description cannot exceed 1000 characters.");
 
             RuleFor(x => x.VideoFile)
                 .NotNull().WithMessage("Please upload the video file")

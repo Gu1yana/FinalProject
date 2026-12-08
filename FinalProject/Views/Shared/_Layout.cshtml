@@ -1,5 +1,8 @@
-﻿@inject HomeLocalizer _localizer
+﻿@using Microsoft.AspNetCore.Identity
+@* @inject HomeLocalizer _localizer *@
 @inject ILayoutService _service;
+
+@inject SignInManager<AppUser> SignInManager
 @{
 	bool isAdmin = User.IsInRole("Admin");
 }
@@ -191,10 +194,7 @@
 								<div class="menu-main-menu-container">
 									<ul id="top-menu" class="navbar-nav ml-auto">
 										<li class="menu-item">
-											<a asp-action="Index" asp-controller="Home">@_localizer.GetValue("HOME")</a>
-										</li>
-										<li class="menu-item ">
-											<a asp-action="Index" asp-controller="Genres">Genres</a>
+											<a asp-action="Index" asp-controller="Home">Home</a>
 										</li>
 										<li class="menu-item">
 											<a asp-action="Index" asp-controller="Videos">Videos</a>
@@ -205,19 +205,14 @@
 												<a asp-action="Profile" asp-controller="Dashboard" asp-area="Admin">Admin</a>
 											</li>
 										}
-										<li class="menu-item ">
-											<a asp-action="Index" asp-controller="FAQ">FAQ</a>
-										</li>
+										
 										<li class="menu-item">
 											<a href="#">Pages</a>
 											<ul class="sub-menu">
-												<li class="menu-item"><a href="about-us.html">About Us</a></li>
-												<li class="menu-item "><a href="contact.html">Contact</a></li>
-												<li class="menu-item"><a href="faq.html">FAQ</a></li>
-												<li class="menu-item"><a href="privacy-policy.html">Privacy-Policy</a></li>
+												
 												<li class="menu-item "><a asp-action="Index" asp-controller="PricingPlan">Pricing Plan</a></li>
-												<li class="menu-item"><a href="genres.html">Genres</a></li>
-												<li class="menu-item"><a href="~/tags.html">Tags</a></li>
+												<li class="menu-item"><a asp-action="Index" asp-controller="Genres">Genres</a></li>
+												<li class="menu-item"><a asp-action="Index" asp-controller="Tags">Tags</a></li>
 											</ul>
 										</li>
 									</ul>
@@ -288,23 +283,17 @@
 											</div>
 										</li>
 										<li class="nav-item nav-icon">
-											<a href="#" class="iq-user-dropdown search-toggle p-0 d-flex align-items-center"
-											   data-toggle="search-toggle">
-												<img src="@user.ProfileImageUrl" class="img-fluid avatar-40 rounded-circle" alt="user" loading="lazy">
-											</a>
+
+											@if (SignInManager.IsSignedIn(User))
+											{
+												
+												<a href="#" class="iq-user-dropdown search-toggle p-0 d-flex align-items-center" data-toggle="search-toggle">
+													<img src="@user.ProfileImageUrl" class="img-fluid avatar-40 rounded-circle" alt="user" loading="lazy">
+												</a>
+											}
 											<div class="iq-sub-dropdown iq-user-dropdown">
 												<div class="iq-card shadow-none m-0">
 													<div class="iq-card-body p-0 pl-3 pr-3">
-														<a href="manage-profile.html" class="iq-sub-card setting-dropdown">
-															<div class="media align-items-center">
-																<div class="right-icon">
-																	<i class="ri-file-user-line text-primary"></i>
-																</div>
-																<div class="media-body ml-3">
-																	<h6 class="my-0 ">Manage Profile</h6>
-																</div>
-															</div>
-														</a>
 														<a asp-action="Profile" asp-controller="Account" class="iq-sub-card setting-dropdown">
 															<div class="media align-items-center">
 																<div class="right-icon">
@@ -315,7 +304,7 @@
 																</div>
 															</div>
 														</a>
-														<a href="pricing-plan-1.html" class="iq-sub-card setting-dropdown">
+														<a asp-action="Index" asp-controller="PricingPlan" class="iq-sub-card setting-dropdown">
 															<div class="media align-items-center">
 																<div class="right-icon">
 																	<i class="ri-settings-4-line text-primary"></i>
@@ -463,5 +452,6 @@
 	<!-- Swiper JS -->
 	<script src="~/js/swiper.min.js"></script>
 	<script src="~/js/swiper.js"></script>
+	@RenderSection("Scripts", required: false)
 </body>
 </html>

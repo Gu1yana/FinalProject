@@ -8,5 +8,8 @@ namespace FinalProject.ViewModels
         public double Rating { get; set; }
         public DateTime CreatedAt { get; set; }
         public string FullName { get; set; } = null!;
-    }
+        public string VideoTitle { get; set; } = null!;
+		public int? ParentCommentId { get; set; } 
+		public List<CommentGetVM> Replies { get; set; } = new();
+	}
 }

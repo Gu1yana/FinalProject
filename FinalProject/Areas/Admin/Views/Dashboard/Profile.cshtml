@@ -2,7 +2,7 @@
 
 <section class="m-profile setting-wrapper">
     <div class="container">
-        <h4 class="main-title mb-4">Account Setting</h4>
+        <h4 class="main-title mb-4" class="btn btn-outline-primary">Admin Profile</h4>
         <div class="row">
             <div class="col-lg-4 mb-3">
                 <div class="sign-user_card text-center">
@@ -49,49 +49,7 @@
                             </div>
                         </div>
                     }
-                    <h5 class="mb-3 mt-4 pb-3 a-border">Billing Details</h5>
-                    <div class="row justify-content-between mb-3">
-                        <div class="col-md-8 r-mb-15">
-                            <p>
-                                @if (Model.PlanEndDate.HasValue)
-                                {
-                                    <span>Your next billing date is @Model.PlanEndDate.Value.ToString("dd MMMM yyyy").</span>
-                                }
-                                else
-                                {
-                                    <span>No active subscription.</span>
-                                }
-                            </p>
-                            <a href="#" class="btn btn-hover @(Model.PlanName==null ? "disabled" : "")">Cancel Membership</a>
-                        </div>
-                        <div class="col-md-4 text-md-right text-left">
-                            <a href="#" class="text-primary @(Model.PlanName==null ? "disabled" : "")">Update Payment info</a>
-                        </div>
-                    </div>
-                    <h5 class="mb-3 mt-4 pb-3 a-border">Plan Details</h5>
-                    @if (!string.IsNullOrEmpty(Model.PlanName))
-                    {
-                        <div class="row justify-content-between mb-3">
-                            <div class="col-md-8">
-                                <p>
-                                    <strong>@Model.PlanName</strong><br />
-                                    Başlama tarixi: @(Model.PlanStartDate?.ToString("dd.MM.yyyy")) <br />
-                                    Bitmə tarixi: @(Model.PlanEndDate?.ToString("dd.MM.yyyy"))
-                                </p>
-                            </div>
-                            <div class="col-md-4 text-md-right text-left">
-                                <a href="#" class="text-primary">Change Plan</a>
-                            </div>
-                        </div>
-                    }
-                    else
-                    {
-                        <div class="row justify-content-between mb-3">
-                            <div class="col-md-8">
-                                <p>Abunəliyiniz yoxdur.</p>
-                            </div>
-                        </div>
-                    }
+                  
                 </div>
             </div>
         </div>

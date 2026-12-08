@@ -74,7 +74,6 @@ C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\System.Composition.H
 C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\System.Composition.Runtime.dll
 C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\System.Composition.TypedParts.dll
 C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
-C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\System.Formats.Asn1.dll
 C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
 C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\System.Memory.Data.dll
 C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
@@ -234,11 +233,6 @@ C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\FinalProject.csproj.
 C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\FinalProject.MvcApplicationPartsAssemblyInfo.cache
 C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\staticwebassets.build.json
 C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\staticwebassets.development.json
-C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\staticwebassets\msbuild.FinalProject.Microsoft.AspNetCore.StaticWebAssets.props
-C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\staticwebassets\msbuild.build.FinalProject.props
-C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.FinalProject.props
-C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.FinalProject.props
-C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\staticwebassets.pack.json
 C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\scopedcss\bundle\FinalProject.styles.css
 C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\FinalPro.8C09D514.Up2Date
 C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\FinalProject.dll
@@ -280,3 +274,12 @@ C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\FinalProject.Resourc
 C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\FinalProject.Resources.Genres.ru.resources
 C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\CloudinaryDotNet.dll
 C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\Stripe.net.dll
+C:\Users\user\Desktop\Project\FinalProject\bin\Debug\net8.0\FinalProject.staticwebassets.endpoints.json
+C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\user\Desktop\Project\FinalProject\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt

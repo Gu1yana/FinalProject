@@ -9,6 +9,7 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using System.Security.AccessControl;
+using System.Security.Claims;
 
 namespace FinalProject.Areas.Admin.Controllers;
 [Area("Admin")]
@@ -19,13 +20,19 @@ public class DashboardController : Controller
     private readonly AppDbContext _context;
     private readonly IMapper _mapper;
     private readonly CloudinaryService _cloudinaryService;
+    private readonly IAccountService _accountService;
 
-    public DashboardController(UserManager<AppUser> userManager, AppDbContext context, IMapper mapper, CloudinaryService cloudinaryService )
+
+    public DashboardController( UserManager<AppUser> userManager, 
+        AppDbContext context, IMapper mapper, 
+        CloudinaryService cloudinaryService, 
+        IAccountService accountService)
     {
         _userManager = userManager;
         _context = context;
         _mapper = mapper;
         _cloudinaryService = cloudinaryService;
+        _accountService = accountService;
     }
 
     [HttpGet]
@@ -61,8 +68,6 @@ public class DashboardController : Controller
 
         return View(vm);
     }
-
-
     [HttpPost]
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Profile(AdminProfileVM vm)
@@ -88,8 +93,28 @@ public class DashboardController : Controller
 
         return RedirectToAction(nameof(Profile));
     }
-    public  IActionResult ChangePassword()
+    public IActionResult ChangePassword() => View();
+
+    [HttpPost]
+    [ValidateAntiForgeryToken]
+    public async Task<IActionResult> ChangePassword(ChangePasswordVM model)
     {
-        return View();
+        var userId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+
+        var result = await _accountService.ChangePasswordAsync(userId, model.CurrentPassword, model.NewPassword, model.RepeatNewPassword);
+
+        if (result.Success)
+        {
+            TempData["Success"] = "Parol uğurla dəyişdirildi!";
+            return RedirectToAction("Profile");
+        }
+
+        foreach (var error in result.Errors)
+        {
+            ModelState.AddModelError(error.Key, error.Value);
+        }
+
+        return View(model);
     }
+
 }

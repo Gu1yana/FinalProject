@@ -1,0 +1,22 @@
+﻿@model CommentGetVM
+
+<div class="comment mb-2 border-bottom pb-2" data-comment-id="@Model.Id">
+    <strong>@Model.FullName</strong>
+    <span class="ml-2 small text-muted">@Model.CreatedAt.ToShortDateString()</span>
+    <div>@Model.Text</div>
+    @if (Model.Rating > 0)
+    {
+        <span>Rating: @Model.Rating</span>
+    }
+    <button class="btn btn-link btn-sm reply-btn" type="button" data-parent-id="@Model.Id">Yanitla</button>
+
+    @if (Model.Replies != null && Model.Replies.Any())
+    {
+        <div class="ml-4">
+            @foreach (var reply in Model.Replies)
+            {
+                @Html.Partial("_CommentPartial", reply)
+            }
+        </div>
+    }
+</div>

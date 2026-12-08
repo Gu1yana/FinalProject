@@ -25,16 +25,17 @@ namespace FinalProject.DataAccesLayer
 			modelBuilder.Entity<Video>().HasQueryFilter(v => !v.IsDeleted);
 			modelBuilder.Entity<Comment>().HasQueryFilter(c => !c.IsDeleted);
 
-			modelBuilder.Entity<VideoGenre>().HasQueryFilter(vg => !vg.IsDeleted);
-			modelBuilder.Entity<VideoActor>().HasQueryFilter(va => !va.IsDeleted);
-			modelBuilder.Entity<VideoTag>().HasQueryFilter(vt => !vt.IsDeleted);
 			modelBuilder.Entity<VideoWatchList>()
 				.HasOne(vwl => vwl.Video)
 				.WithMany(v => v.VideoWatchLists)
 				.HasForeignKey(vwl => vwl.VideoId)
-				.OnDelete(DeleteBehavior.NoAction).IsRequired(false); 
+				.OnDelete(DeleteBehavior.NoAction).IsRequired(false);
 
-
+			modelBuilder.Entity<Comment>()
+				.HasOne(c => c.ParentComment)
+				.WithMany(c => c.Replies)
+				.HasForeignKey(c => c.ParentCommentId)
+				.OnDelete(DeleteBehavior.Restrict);
 
 			modelBuilder.ApplyConfigurationsFromAssembly(typeof(AppDbContext).Assembly);
 		}

@@ -1,75 +1,141 @@
 ﻿@model VideoDetailVM
 
-<div class="container mt-4">
-    <h2>@Model.Title</h2>
-
-    <div class="row">
-        <div class="col-md-4">
-            <img src="@Model.ThumbnailImage" class="img-fluid rounded shadow" alt="@Model.Title poster" />
-        </div>
-
-        <div class="col-md-8">
-            <p><strong>Description:</strong> @Model.Description</p>
-            <p><strong>Release Date:</strong> @Model.ReleaseDate.ToString("yyyy-MM-dd")</p>
-            <p><strong>Duration:</strong> @Model.Duration.ToString(@"hh\:mm\:ss")</p>
-            <p><strong>Language:</strong> @Model.Language</p>
-            <p><strong>Age Restriction:</strong> @(Model.AgeRestriction?.ToString() ?? "None")</p>
-            <p><strong>View Count:</strong> @Model.ViewCount</p>
-            <p><strong>Rating:</strong> @Model.Rating</p>
-            <p><strong>Is in Slider:</strong> @(Model.IsSlider ? "Yes" : "No")</p>
-        </div>
-    </div>
-
-    <hr />
-
-    <h4>Genres</h4>
-    <ul>
-        @foreach (var genre in Model.Genres)
-        {
-            <li>@genre</li>
-        }
-    </ul>
-
-    <h4>Tags</h4>
-    <ul>
-        @foreach (var tag in Model.Tags)
-        {
-            <li>@tag</li>
-        }
-    </ul>
-
-    <h4>Actors & Roles</h4>
-    <div class="row">
-        @foreach (var actor in Model.Actors)
-        {
-            <div class="col-md-3 text-center mb-3">
-                <img src="@actor.ImageUrl" class="img-thumbnail" alt="@actor.FullName" style="width:60px; height:70px; object-fit:cover;" />
-                <p>@actor.FullName</p>
-                <p><em>@actor.RoleName</em></p>
+<div class="container my-5">
+    <div class="card shadow-lg border-0">
+        <div class="row no-gutters">
+            <div class="col-lg-4 col-md-5 bg-dark d-flex align-items-center justify-content-center py-4">
+                <img src="@Model.ThumbnailImage" class="img-fluid rounded shadow-lg border border-3 border-light" alt="@Model.Title poster" style="max-height:340px; object-fit:cover;" />
             </div>
-        }
+            <div class="col-lg-8 col-md-7">
+                <div class="card-body">
+                    <h2 class="card-title mb-3">@Model.Title</h2>
+                    <div class="mb-2">
+                        <span class="badge badge-primary mr-2"><i class="fas fa-calendar-alt"></i> @Model.ReleaseDate.ToString("yyyy-MM-dd")</span>
+                        <span class="badge badge-warning text-dark mr-2"><i class="fas fa-clock"></i> @Model.Duration.ToString(@"hh\:mm\:ss")</span>
+                        <span class="badge badge-info mr-2"><i class="fas fa-language"></i> @Model.Language</span>
+                        <span class="badge badge-danger mr-2"><i class="fas fa-user-shield"></i> @(Model.AgeRestriction?.ToString() ?? "None")</span>
+                        @if (Model.IsSlider)
+                        {
+                            <span class="badge badge-success"><i class="fas fa-star"></i> Slider</span>
+                        }
+                    </div>
+                    <p class="text-muted mt-3 mb-2">@Model.Description</p>
+                    <div class="d-flex flex-wrap align-items-center mb-2">
+                        <div class="mr-3"><i class="fas fa-eye"></i> <strong>@Model.ViewCount</strong> views</div>
+                        <div class="mr-3"><i class="fas fa-star text-warning"></i> <strong>@Model.Rating</strong></div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
 
-    <hr />
+    <div class="row mt-4">
+        <div class="col-md-4 mb-3">
+            <div class="card shadow-sm h-100">
+                <div class="card-header bg-gradient-primary text-white font-weight-bold">Genres</div>
+                <div class="card-body p-2">
+                    @if (Model.Genres.Any())
+                    {
+                        @foreach (var genre in Model.Genres)
+                        {
+                            <span class="badge badge-pill badge-secondary mr-1 mb-1">@genre</span>
+                        }
+                    }
+                    else
+                    {
+                        <span class="text-muted">No genres</span>
+                    }
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="card shadow-sm h-100">
+                <div class="card-header bg-gradient-info text-white font-weight-bold">Tags</div>
+                <div class="card-body p-2">
+                    @if (Model.Tags.Any())
+                    {
+                        @foreach (var tag in Model.Tags)
+                        {
+                            <span class="badge badge-pill badge-info mr-1 mb-1">@tag</span>
+                        }
+                    }
+                    else
+                    {
+                        <span class="text-muted">No tags</span>
+                    }
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="card shadow-sm h-100">
+                <div class="card-header bg-gradient-success text-white font-weight-bold">Actors & Roles</div>
+                <div class="card-body p-2">
+                    <div class="row">
+                        @foreach (var actor in Model.Actors)
+                        {
+                            <div class="col-6 mb-3 d-flex flex-column align-items-center">
+                                <img src="@actor.ImageUrl" class="rounded-circle border shadow" alt="@actor.FullName" style="width:56px; height:56px; object-fit:cover;" />
+                                <div class="small font-weight-bold mt-2">@actor.FullName</div>
+                                <div class="small text-muted">@actor.RoleName</div>
+                            </div>
+                        }
+                        @if (!Model.Actors.Any())
+                        {
+                            <div class="col-12 text-muted">No actors</div>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
-    <h4>Comments</h4>
-    @if (Model.Comments.Count == 0)
-    {
-        <p>No comments yet.</p>
-    }
-    else
-    {
-        <ul class="list-group">
-            @foreach (var comment in Model.Comments)
+    <div class="card mt-4 shadow-sm">
+        <div class="card-header bg-gradient-dark text-white font-weight-bold d-flex align-items-center">
+            <i class="fas fa-comments mr-2"></i> Comments
+        </div>
+        <div class="card-body bg-light">
+            @if (Model.Comments == null || Model.Comments.Count == 0)
             {
-                <li class="list-group-item">
-                    <strong>@comment.UserName</strong>: @comment.Text <br />
-                    <small class="text-muted">@comment.CreatedAt.ToString("g")</small>
-                </li>
+                <p class="text-muted">No comments yet.</p>
             }
-        </ul>
-    }
-    <div class="form-group mt-3">
-        <a asp-action="Index" class="btn btn-link">Back to list</a>
+            else
+            {
+                <ul class="list-group list-group-flush">
+                    @foreach (var comment in Model.Comments)
+                    {
+                        <li class="list-group-item">
+                            <div class="mb-1">
+                                <strong>@comment.FullName</strong>
+                                <span class="ml-2 badge badge-light"><i class="far fa-clock"></i> @comment.CreatedAt.ToString("g")</span>
+                            </div>
+                            <div class="pl-2">@comment.Text</div>
+                        </li>
+                    }
+                </ul>
+            }
+        </div>
+    </div>
+
+    <div class="mt-4">
+        <a asp-action="Index" class="btn btn-outline-primary"><i class="fas fa-arrow-left"></i> Back to list</a>
     </div>
 </div>
+
+<!-- Bootstrap icons və gradient background üçün əlavə stil (istəyə uyğun) -->
+<style>
+    .bg-gradient-primary {
+        background: linear-gradient(90deg,#0062E6,#33AEFF) !important;
+    }
+
+    .bg-gradient-info {
+        background: linear-gradient(90deg,#17a2b8,#63c8df) !important;
+    }
+
+    .bg-gradient-success {
+        background: linear-gradient(90deg,#28a745,#85e085) !important;
+    }
+
+    .bg-gradient-dark {
+        background: linear-gradient(90deg,#232526,#414345) !important;
+    }
+</style>

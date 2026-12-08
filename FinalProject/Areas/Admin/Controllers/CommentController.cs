@@ -18,9 +18,26 @@ public class CommentController : Controller
     }
     public async Task<IActionResult> Index()
     {
-        var comments = await _context.Comments.ToListAsync();
-        var vm = _mapper.Map<List<CommentGetVM>>(comments);
-        return View(vm);
+        var comments = await _context.Comments
+           .Include(c => c.AppUser)
+           .Include(c => c.Video)
+           .OrderByDescending(c => c.CreatedAt)
+           .ToListAsync();
+
+        var commentVMs = _mapper.Map<List<CommentGetVM>>(comments);
+
+        return View(commentVMs);
+    }
+    public async Task<IActionResult> Delete(int id)
+    {
+        var comment = await _context.Comments.FindAsync(id);
+        if (comment == null)
+            return NotFound();
+
+        _context.Comments.Remove(comment);
+        await _context.SaveChangesAsync();
+
+        return Json(new { success = true });
     }
 
 }

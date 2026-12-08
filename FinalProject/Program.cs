@@ -1,4 +1,5 @@
 using FinalProject.DataAccesLayer;
+using FinalProject.Extensions;
 using FinalProject.Interceptors;
 using FinalProject.Localizers;
 using FinalProject.Services;
@@ -22,16 +23,17 @@ public class Program
 
 
         builder.Services.AddScoped<CloudinaryService>();
-        builder.Services.AddScoped<HomeLocalizer>(); 
+       // builder.Services.AddScoped<HomeLocalizer>(); 
         builder.Services.AddScoped<SeedService>();
         builder.Services.AddScoped<PaymentService>();
         builder.Services.AddScoped<BaseAuditableInterceptor>();
         builder.Services.AddScoped<ILayoutService,LayoutService>();
         builder.Services.AddScoped<IEmailSender, EmailSender>();
+        builder.Services.AddScoped<IAccountService, AccountService>();
 
+        builder.Services.AddHostedService<SoftDeleteCleanerService>();
 
-
-		builder.Services.AddHttpClient();
+        builder.Services.AddHttpClient();
         builder.Services.AddSingleton<IActionContextAccessor, ActionContextAccessor>();
         builder.Services.AddHttpContextAccessor();
 
@@ -54,7 +56,7 @@ public class Program
         builder.Services.AddIdentity<AppUser, IdentityRole>(x =>
         {
             x.User.AllowedUserNameCharacters = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_";
-            x.Password.RequireUppercase = false;
+            x.Password.RequireUppercase = true;
             x.Password.RequireNonAlphanumeric = false;
             x.User.RequireUniqueEmail = true;
             x.Password.RequiredLength = 8;
@@ -74,9 +76,10 @@ public class Program
 
         var app = builder.Build();
 
+		if (!app.Environment.IsDevelopment())
+			app.UseMiddleware<GlobalExceptionHandler>();
 
-
-        var supportedCultures = new[] { "az", "en", "ru" };
+		var supportedCultures = new[] { "az", "en", "ru" };
 
         var localizationOptions = new RequestLocalizationOptions()
                                                         .SetDefaultCulture(supportedCultures[0])
@@ -124,7 +127,7 @@ public class Program
 
         app.MapControllerRoute(
         name: "areas",
-        pattern: "{area:exists}/{controller=Dashboard}/{action=Profile}/{id?}"
+        pattern: "{area:exists}/{controller=Dashboard}/{action=Index}/{id?}"
       );
         app.MapControllerRoute(
             name: "default",
